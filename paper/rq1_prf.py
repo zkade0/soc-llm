@@ -11,7 +11,7 @@ import os
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.insert(0, ROOT)
+sys.path[:0] = [os.path.join(ROOT, d) for d in ("pipeline", "models", "experiments", "analysis")]
 from r5 import load_hand  # noqa: E402
 
 

@@ -26,28 +26,31 @@ The hardest problem was the labels: 40 of the 89 events first labeled malicious 
 
 | Path | What |
 |---|---|
-| `soc_pcap.py` | The pipeline on any pcap: Zeek → 60-second events → signatures → local verdicts ([docs/G2-TOOLKIT.md](docs/G2-TOOLKIT.md)) |
-| `events_lib.py`, `build_events.py`, `build_signatures.py`, `ingest.zeek`, `deep/` | Event builder and Zeek scripts (request bodies, inventory, files, TCP/IP + JA4 fingerprints, ARP) |
-| `qclassd.py`, `classify.py` | The one-token debiased classifier server (MLX) and client |
-| `cloud_adjudicate.py` | Cloud reference model calls (OpenAI-compatible; key from `OPENROUTER_API_KEY`) |
-| `rq2.py`, `rq4.py`, `paper/rq1_prf.py` | RQ2 quantization grid, RQ4 load test, RQ1 precision/recall/F1 |
-| `r1.py` … `r5.py`, `a3*.py`, `a5.py`, `a6*.py`, `cascade.py`, `calibrate.py`, `w1_run.py`, `w2.py`, `s*.py`, `host_os.py`, `ad_*.py`, `beacon.py`, `plant.py` | The v8 experiments (planted attacks, baselines, bake-off, verified facts, cascade, calibration, weak supervision, host typing, AD detection) |
-| `stats_ci.py` | Bootstrap CIs and paired DeLong tests |
+| `pipeline/` | Packets to events to signatures: `soc_pcap.py` (the pipeline on any pcap, [docs/G2-TOOLKIT.md](docs/G2-TOOLKIT.md)), `events_lib.py`, `build_events.py`, `build_signatures.py`, day ingest/classify, streaming (`stream.py`), host flow profiles, netmap, zones, timelines, triage queues, visualizations |
+| `models/` | The local one-token debiased classifier server (`qclassd.py`, MLX) and client (`classify.py`), the cloud reference (`cloud_adjudicate.py`, OpenAI-compatible, key from `OPENROUTER_API_KEY`), the model bake-off, labeling and review tools |
+| `experiments/` | Every pre-registered experiment: `rq2.py` (quantization), `rq4.py` (load test), R1–R5 (planted attacks `plant.py`, baselines `r5.py`), A1–A6 (`calibrate.py`, `a3*.py` bake-off, `cascade.py`, `a5.py`/`a6*.py` verified facts), W1/W2 weak supervision, S1–S6, G1, host typing (`host_os.py`), Active Directory (`ad_*.py`), beacons, pivots, deep packet facts |
+| `analysis/` | `stats_ci.py` (bootstrap CIs, paired DeLong), cloud-vs-local comparisons, cross-event analysis, cost reports |
+| `ingest.zeek`, `deep/`, `yara/`, `zones/`, `calibration/` | Zeek scripts (request bodies, inventory, files, TCP/IP + JA4 fingerprints, ARP), YARA rules, network zone files, the saved calibration |
 | `docs/*-PREREG.md`, `docs/*-RESULTS.*` | Every pre-registration (written before the run) and its results |
 | `docs/PIPELINE.md`, `docs/LABELING.md`, `docs/COST.md`, `docs/V8-PLAN.md`, `docs/PROPOSAL-VS-DELIVERED.md` | Method, labeling, cost model, experiment plan with deviations log, proposal reconciliation |
 | `datasets/invitationals5/` | inv5 hand labels (`labels.csv`, `labels_corrected.json`) and saved cloud/model predictions |
-| `multiview/` | Self-hosted dashboard + derived per-day data (netmaps, flow profiles, verdicts, cloud predictions) |
-| `paper/` | Paper source (`build_paper.js`, docx-js), figures (`figures.py`) and the built `.docx` |
+| `multiview/`, `viewer/`, `dashboards/` | Self-hosted dashboards + derived per-day data (netmaps, flow profiles, verdicts, cloud predictions) |
+| `paper/` | Paper source (`build_paper.js`, docx-js), figures (`figures.py`), `rq1_prf.py` and the built `.docx` |
+| `scripts/` | `reproduce.sh` (re-derive offline results), `run_event.sh` (analyze one event), helpers |
+
+Run scripts from the repository root, e.g. `python3 experiments/rq4.py --eval`; they find `datasets/` and `docs/` from
+there and import each other across the four code folders. The pre-registrations and results docs were written when
+every script sat at the top level, so their example commands say `./rq2.py`; the script is now `experiments/rq2.py`.
 
 ## Reproducing
 
 - **Offline results** (no model or cloud calls): `scripts/reproduce.sh` re-derives 18 results from saved scores and
   compares them with `docs/*-RESULTS.txt`. It needs the per-event working data (`datasets/<event>/`: conn logs,
   events, verdicts, flow profiles, ~16 GB), which is not in this repository; it is available from the author on request.
-- **From raw traffic:** download captures from archive.wrccdc.org, then `python3 soc_pcap.py <pcap-or-dir>` (Zeek 8
+- **From raw traffic:** download captures from archive.wrccdc.org, then `python3 pipeline/soc_pcap.py <pcap-or-dir>` (Zeek 8
   with the scripts here; the local model needs an Apple Silicon Mac with `mlx-lm`).
-- **RQ2 / RQ4:** start `qclassd.py` on a Mac (see its docstring), then `rq2.py --run <url>` / `rq4.py --local <url>`;
-  `rq4.py --cloud --provider openrouter` for the cloud arm. `--eval` writes the results files.
+- **RQ2 / RQ4:** start `models/qclassd.py` on a Mac (see its docstring), then `experiments/rq2.py --run <url>` /
+  `experiments/rq4.py --local <url>`; `experiments/rq4.py --cloud --provider openrouter` for the cloud arm. `--eval` writes the results files.
 - Run notes in some docs refer to the original three-Mac setup (`mac1.local` … `mac3.local`); substitute your own hosts.
 
 ## Data

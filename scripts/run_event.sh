@@ -25,25 +25,25 @@ done
 log "PULL done ($(du -sh "$D" | cut -f1))"
 
 # track 1: local 4B over the 3 Macs (resumable; --timeout recovers from half-open sockets after network blips)
-( python3 day_classify.py --out "$D" --urls "$URLS" --menu D --min-events 10 --timeout 120 > "$D/classify.log" 2>&1 \
+( python3 pipeline/day_classify.py --out "$D" --urls "$URLS" --menu D --min-events 10 --timeout 120 > "$D/classify.log" 2>&1 \
     && log "4B done" || log "4B FAIL (rerun the same command: verdicts are cached)" ) &
 
 # track 2: cloud silver labels on the same n>=10 population the 4B scored
-( python3 build_signatures.py "$D" --out "$D/signatures_full.csv" >> "$LOG" 2>&1
+( python3 pipeline/build_signatures.py "$D" --out "$D/signatures_full.csv" >> "$LOG" 2>&1
   python3 - "$D/signatures_full.csv" "$D/signatures.csv" <<'PYEOF'
 import csv, sys
 r = csv.DictReader(open(sys.argv[1])); rows = [x for x in r if int(x["events"]) >= 10]
 w = csv.DictWriter(open(sys.argv[2], "w", newline=""), fieldnames=r.fieldnames); w.writeheader(); w.writerows(rows)
 PYEOF
-  python3 cloud_adjudicate.py "$D" --sample 500 --timeout 180 > "$D/cloud.log" 2>&1 \
+  python3 models/cloud_adjudicate.py "$D" --sample 500 --timeout 180 > "$D/cloud.log" 2>&1 \
     && log "cloud done ($(wc -l < "$D/flash_preds.jsonl") preds)" || log "cloud FAIL (rerun: preds are cached)" ) &
 
 # track 3: LLM-free behaviour + volume / live teams
-( python3 netmap.py --out "$D" > "$D/netmap.json" 2>>"$LOG" && log "netmap ok"
-  python3 flow_profile.py "$D/zeek" --out "$D/flow_profiles.jsonl" --top 25 > "$D/flow_profile.txt" 2>>"$LOG" && log "flow_profile ok"
-  python3 beacon.py --eval "$D/zeek" --netmap "$D/netmap.json" > "$D/beacon.txt" 2>>"$LOG" && log "beacon ok"
-  python3 viz_netflow.py "$D/zeek" --out "$D/netflow.html" --title "$EV netflow" >> "$LOG" 2>&1 && log "viz_netflow ok"
-  python3 viz_flows.py "$D/flow_profiles.jsonl" --out "$D/flows.html" --title "$EV flows" >> "$LOG" 2>&1 && log "viz_flows ok"
+( python3 pipeline/netmap.py --out "$D" > "$D/netmap.json" 2>>"$LOG" && log "netmap ok"
+  python3 pipeline/flow_profile.py "$D/zeek" --out "$D/flow_profiles.jsonl" --top 25 > "$D/flow_profile.txt" 2>>"$LOG" && log "flow_profile ok"
+  python3 experiments/beacon.py --eval "$D/zeek" --netmap "$D/netmap.json" > "$D/beacon.txt" 2>>"$LOG" && log "beacon ok"
+  python3 pipeline/viz_netflow.py "$D/zeek" --out "$D/netflow.html" --title "$EV netflow" >> "$LOG" 2>&1 && log "viz_netflow ok"
+  python3 pipeline/viz_flows.py "$D/flow_profiles.jsonl" --out "$D/flows.html" --title "$EV flows" >> "$LOG" 2>&1 && log "viz_flows ok"
   python3 - "$D" <<'PYEOF' >> "$LOG" 2>&1 && log "volume+teams ok (check span_hours: bad timestamps can inflate it)"
 import glob, gzip, json, re, sys, collections
 D = sys.argv[1]; pat = re.compile(r'^10\.100\.(\d+)\.'); EST = {"SF", "S1", "RSTO", "RSTR"}
