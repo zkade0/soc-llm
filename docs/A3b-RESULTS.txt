@@ -1,0 +1,48 @@
+== A3b on the inv5 hand labels: 199 signatures, 49 malicious (non-HTTP 100) ==
+
+  model                       menu   cov  sample AUC            whole-day AUC          non-HTTP   HTTP  s/sig
+  qwen3.5-4b                  AB    1.00  0.761 [0.676-0.837]   0.974 [0.941-0.990]       0.518  0.865   1.03
+  gpt-oss-20b                 INVALID (coverage < 0.8: D 0.00, AB 0.00)
+  gemma-4-26b-a4b-reap14b     AB    1.00  0.733 [0.642-0.814]   0.975 [0.948-0.990]       0.410  0.889   1.29
+  ministral-3-14b             D     0.99  0.666 [0.587-0.746]   0.887 [0.839-0.924]       0.450  0.867   2.79
+  gemma-3-12b                 AB    1.01  0.631 [0.554-0.711]   0.788 [0.712-0.852]       0.586  0.744   2.76
+  mimo-v2.6-distill-qwen-9b   AB    0.99  0.766 [0.680-0.845]   0.976 [0.943-0.991]       0.492  0.885   1.81
+  gemma-4-e4b                 D     1.01  0.775 [0.694-0.851]   0.981 [0.961-0.993]       0.457  0.891   1.10
+  gemma-4-12b                 AB    1.00  0.795 [0.717-0.862]   0.978 [0.945-0.993]       0.491  0.897   2.84
+  qwen3.5-9b                  AB    1.00  0.760 [0.677-0.830]   0.980 [0.956-0.992]       0.474  0.894   1.87
+  deepseek-v4-pro-qwen3.5-9b  D     0.98  0.795 [0.718-0.863]   0.980 [0.953-0.994]       0.523  0.896   1.84
+  ministral-3-8b              D     0.96  0.633 [0.553-0.713]   0.871 [0.821-0.910]       0.464  0.861   1.77
+  qwen3.5-4b-8bit             AB    1.00  0.754 [0.661-0.828]   0.975 [0.944-0.990]       0.507  0.865   1.02
+  qwen3-4b-2507               AB    1.00  0.662 [0.581-0.739]   0.882 [0.835-0.921]       0.493  0.900   0.96
+  nemotron-3-nano-4b          D     0.99  0.673 [0.583-0.752]   0.924 [0.886-0.952]       0.407  0.895   1.01
+  cloud (DeepSeek-Flash)                  0.868 [0.794-0.931]   0.985 [0.969-0.995]       0.810  0.914
+
+  PRIMARY: each challenger's best menu − qwen3.5-4b AB (paired DeLong, Holm over 12 challengers)
+    gemma-4-12b                 0.795 − 0.761 = +0.034   p 0.098  Holm 0.586   speed 2.7x
+    deepseek-v4-pro-qwen3.5-9b  0.795 − 0.761 = +0.034   p 0.055  Holm 0.382   speed 1.8x
+    gemma-4-e4b                 0.775 − 0.761 = +0.014   p 0.440  Holm 1.000   speed 1.1x
+    mimo-v2.6-distill-qwen-9b   0.766 − 0.761 = +0.006   p 0.740  Holm 1.000   speed 1.7x
+    qwen3.5-9b                  0.760 − 0.761 = -0.000   p 0.987  Holm 1.000   speed 1.8x
+    qwen3.5-4b-8bit             0.754 − 0.761 = -0.007   p 0.526  Holm 1.000   speed 1.0x
+    gemma-4-26b-a4b-reap14b     0.733 − 0.761 = -0.027   p 0.293  Holm 1.000   speed 1.3x
+    nemotron-3-nano-4b          0.673 − 0.761 = -0.088   p 0.001  Holm 0.014   speed 1.0x
+    ministral-3-14b             0.666 − 0.761 = -0.095   p 0.002  Holm 0.017   speed 2.7x
+    qwen3-4b-2507               0.662 − 0.761 = -0.099   p 0.005  Holm 0.039   speed 0.9x
+    ministral-3-8b              0.633 − 0.761 = -0.128   p 0.000  Holm 0.004   speed 1.7x
+    gemma-3-12b                 0.631 − 0.761 = -0.130   p 0.003  Holm 0.024   speed 2.7x
+
+  decision: keep qwen3.5-4b (no challenger beats it after Holm at <= 3x its time)
+
+  secondary: non-HTTP AUC, each challenger vs the reference (unadjusted, descriptive)
+    gemma-3-12b                 0.586 vs 0.518  p 0.134
+    deepseek-v4-pro-qwen3.5-9b  0.523 vs 0.518  p 0.915
+    qwen3.5-4b-8bit             0.507 vs 0.518  p 0.741
+    qwen3-4b-2507               0.493 vs 0.518  p 0.468
+    mimo-v2.6-distill-qwen-9b   0.492 vs 0.518  p 0.638
+    gemma-4-12b                 0.491 vs 0.518  p 0.455
+    qwen3.5-9b                  0.474 vs 0.518  p 0.238
+    ministral-3-8b              0.464 vs 0.518  p 0.211
+    gemma-4-e4b                 0.457 vs 0.518  p 0.107
+    ministral-3-14b             0.450 vs 0.518  p 0.061
+    gemma-4-26b-a4b-reap14b     0.410 vs 0.518  p 0.023
+    nemotron-3-nano-4b          0.407 vs 0.518  p 0.006

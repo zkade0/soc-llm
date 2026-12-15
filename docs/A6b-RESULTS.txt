@@ -1,0 +1,8 @@
+== A6b: agreement with the cloud's call (AUC), FH vs FS (+ AD actions, S6 behaviour) ==
+  quals            n  498 (deep line on 498): FH 0.973  FS 0.981  (+0.008)
+  invitationals2   n  499 (deep line on 498): FH 0.774  FS 0.822  (+0.048)
+  invitationals3   n  500 (deep line on 500): FH 0.941  FS 0.952  (+0.011)
+  invitationals4   n  500 (deep line on 500): FH 0.787  FS 0.770  (-0.017)
+  invitationals6   n  499 (deep line on 499): FH 0.985  FS 0.975  (-0.011)
+
+  PRIMARY pooled FS − FH: 0.917 − 0.918 = -0.001, DeLong p = 0.7185 -> not supported

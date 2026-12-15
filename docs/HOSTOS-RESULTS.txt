@@ -1,0 +1,75 @@
+invitationals2_events_all.jsonl.gz: 1,287,646 events, 335 defended hosts, typed 332
+invitationals3_events_all.jsonl.gz: 12,299,126 events, 402 defended hosts, typed 399
+invitationals4_events_all.jsonl.gz: 5,292,927 events, 609 defended hosts, typed 486
+invitationals5_events_all.jsonl.gz: 2,263,201 events, 269 defended hosts, typed 262
+invitationals6_events_all.jsonl.gz: 6,108,640 events, 527 defended hosts, typed 516
+quals_events_all.jsonl.gz: 4,698,049 events, 414 defended hosts, typed 412
+== invitationals2_events_all.jsonl.gz: 335 defended hosts | {'windows': 103, 'linux': 229, 'unknown': 3} | mismatch flagged 0 (0.0%) ==
+== invitationals3_events_all.jsonl.gz: 402 defended hosts | {'linux': 221, 'windows': 178, 'unknown': 3} | mismatch flagged 6 (1.5%) ==
+  10.100.126.97    windows (0.99; windows: Windows update/cert client (Windows-Update-Agent); windows: Windows update/cert client (Microsoft-CryptoAPI))
+      - Windows box made Go-http-client requests to 167.235.72.200
+      - Windows box made Go-http-client requests to 176.58.92.144
+      - Windows box made Go-http-client requests to 176.58.92.254
+  10.100.102.4     windows (0.99; windows: Windows update/cert client (Windows-Update-Agent); windows: Windows update/cert client (Microsoft-CryptoAPI))
+      - Windows box made Go-http-client requests to 176.58.93.147
+      - Windows box made Go-http-client requests to 176.58.93.154
+      - Windows box made Go-http-client requests to 176.58.93.248
+  10.100.124.113   windows (0.99; windows: Windows update/cert client (Microsoft-CryptoAPI); windows: Windows update/cert client (Microsoft-Delivery-Optimization))
+      - Windows box made curl requests to 172.179.214.166
+  10.100.121.2     windows (0.72; windows: Windows update/cert client (Microsoft-CryptoAPI); linux: SSH server banner OpenSSH_10.0)
+      - Windows box made curl requests to 34.160.111.145
+  10.100.124.37    windows (0.99; windows: serves NTLM; windows: Windows update/cert client (Microsoft-CryptoAPI))
+      - Windows box made curl requests to 172.179.214.166
+  10.100.102.37    windows (0.99; windows: Windows update/cert client (Windows-Update-Agent); windows: serves NTLM)
+      - Windows box made Go-http-client requests to 192.200.0.112
+== invitationals4_events_all.jsonl.gz: 609 defended hosts | {'unknown': 123, 'linux': 223, 'windows': 263} | mismatch flagged 6 (1.0%) ==
+  10.100.139.63    windows (0.99; windows: Windows update/cert client (Microsoft-Delivery-Optimization); windows: Windows update/cert client (Microsoft-CryptoAPI))
+      - Windows box made Go-http-client requests to 103.6.84.152
+      - Windows box made Go-http-client requests to 192.200.0.116
+      - Windows box made Go-http-client requests to 192.73.243.135
+  10.100.139.88    windows (0.99; windows: Windows update/cert client (Microsoft-CryptoAPI); windows: Windows update/cert client (Microsoft BITS))
+      - Windows box made Go-http-client requests to 162.248.221.199
+      - Windows box made Go-http-client requests to 162.248.221.215
+      - Windows box made Go-http-client requests to 162.248.221.248
+  10.100.116.25    windows (0.99; windows: serves NTLM; windows: SSH server banner OpenSSH_for_Windows_8.1)
+      - Windows box made curl requests to 151.101.130.187
+      - Windows box made curl requests to 171.67.215.200
+  10.100.102.25    windows (0.99; windows: serves DCE_RPC; windows: serves NTLM)
+      - Windows box made curl requests to 172.179.214.166
+  10.100.103.79    windows (0.99; windows: Windows update/cert client (Windows-Update-Agent); windows: SSH server banner OpenSSH_for_Windows_9.5)
+      - Windows box made curl requests to 142.250.72.142
+  10.100.103.63    windows (0.99; windows: Windows update/cert client (Microsoft-Delivery-Optimization); windows: Windows update/cert client (Microsoft-CryptoAPI))
+      - Windows box made Go-http-client requests to 192.200.0.111
+== invitationals5_events_all.jsonl.gz: 269 defended hosts | {'windows': 94, 'linux': 168, 'unknown': 7} | mismatch flagged 1 (0.4%) ==
+  10.100.114.98    windows (0.93; windows: serves NTLM; linux: SSH server banner OpenSSH_9.6p1 Ubuntu-3ubuntu13.13)
+      - Windows box made curl requests to 185.125.190.81
+== invitationals6_events_all.jsonl.gz: 527 defended hosts | {'linux': 330, 'unknown': 11, 'windows': 186} | mismatch flagged 2 (0.4%) ==
+  10.100.123.2     windows (0.99; windows: Windows update/cert client (Microsoft-CryptoAPI); windows: Windows update/cert client (Microsoft BITS))
+      - Windows box made curl requests to 1.1.1.1
+  10.100.123.105   windows (0.92; windows: SSH server banner OpenSSH_for_Windows_7.7; windows: serves NTLM)
+      - Windows box made curl requests to 10.224.175.132
+== quals_events_all.jsonl.gz: 414 defended hosts | {'linux': 282, 'windows': 130, 'unknown': 2} | mismatch flagged 7 (1.7%) ==
+  10.100.122.28    windows (0.99; windows: SSH server banner OpenSSH_for_Windows_9.5; windows: Windows update/cert client (Microsoft BITS))
+      - Windows box opened SSH with a Linux/tool client (OpenSSH_10.0p2) to 140.82.113.4
+      - Windows box opened SSH with a Linux/tool client (OpenSSH_10.0p2) to 140.82.114.4
+  10.100.121.22    windows (0.99; windows: SSH server banner OpenSSH_for_Windows_8.1; windows: serves NTLM)
+      - Windows box made curl requests to 172.179.214.166
+      - Windows box made curl requests to 172.66.139.132
+  10.100.100.22    windows (0.99; windows: SSH server banner OpenSSH_for_Windows_8.1; windows: serves NTLM)
+      - Windows box made curl requests to 10.195.105.11
+  10.100.127.28    windows (0.99; windows: SSH server banner OpenSSH_for_Windows_9.5; windows: serves NTLM)
+      - Windows box opened SSH with a Linux/tool client (OpenSSH_10.0p2) to 140.82.112.4
+  10.100.121.2     windows (0.60; linux: SSH server banner OpenSSH_10.0; windows: Windows update/cert client (Windows-Update-Agent))
+      - Windows box made curl requests to 10.230.87.61
+  10.100.100.28    windows (0.99; windows: serves RDP; windows: SSH server banner OpenSSH_for_Windows_9.5)
+      - Windows box made curl requests to 10.195.105.11
+  10.100.126.28    windows (0.99; windows: SSH server banner OpenSSH_for_Windows_9.5; windows: serves NTLM)
+      - Windows box made python-requests requests to 51.159.62.19
+invitationals2_events_all.jsonl.gz: typed hosts (conf >= 0.6) 329 of 335 | planted recall 20/20 | real hosts flagged 0 (0.0%)
+invitationals3_events_all.jsonl.gz: typed hosts (conf >= 0.6) 381 of 402 | planted recall 20/20 | real hosts flagged 6 (1.5%)
+invitationals4_events_all.jsonl.gz: typed hosts (conf >= 0.6) 477 of 609 | planted recall 20/20 | real hosts flagged 6 (1.0%)
+invitationals5_events_all.jsonl.gz: typed hosts (conf >= 0.6) 251 of 269 | planted recall 20/20 | real hosts flagged 1 (0.4%)
+invitationals6_events_all.jsonl.gz: typed hosts (conf >= 0.6) 505 of 527 | planted recall 20/20 | real hosts flagged 2 (0.4%)
+quals_events_all.jsonl.gz: typed hosts (conf >= 0.6) 406 of 414 | planted recall 20/20 | real hosts flagged 7 (1.7%)
+
+[exited with code 0]

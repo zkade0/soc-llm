@@ -1,0 +1,50 @@
+{
+ "quals": {
+  "wire_GB": 1806.97,
+  "flows": 14325405,
+  "span_hours": 9.2,
+  "avg_rate_MBps": 54.58,
+  "avg_rate_Mbps": 436.7
+ },
+ "inv2": {
+  "wire_GB": 424.15,
+  "flows": 19977683,
+  "span_hours": 7.91,
+  "avg_rate_MBps": 14.9,
+  "avg_rate_Mbps": 119.2
+ },
+ "inv3": {
+  "wire_GB": 537.65,
+  "flows": 77525811,
+  "span_hours": 8.07,
+  "avg_rate_MBps": 18.51,
+  "avg_rate_Mbps": 148.1
+ },
+ "inv4": {
+  "wire_GB": 1174.35,
+  "flows": 26805848,
+  "span_hours": 7.7,
+  "avg_rate_MBps": 42.34,
+  "avg_rate_Mbps": 338.8
+ },
+ "inv5": {
+  "wire_GB": 429.55,
+  "flows": 14255716,
+  "span_hours": 7.15,
+  "avg_rate_MBps": 16.69,
+  "avg_rate_Mbps": 133.5
+ },
+ "_total": {
+  "wire_TB": 5.459,
+  "wire_GB": 5459.2,
+  "flows_M": 177.7,
+  "events_M": 31.9,
+  "teams": 206
+ },
+ "inv6": {
+  "wire_GB": 1086.6,
+  "flows": 24768732,
+  "span_hours": 8.0,
+  "avg_rate_Mbps": 301.8
+ }
+}

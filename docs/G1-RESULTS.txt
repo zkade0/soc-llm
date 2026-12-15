@@ -1,0 +1,13 @@
+== G1: other seasons — local 4B vs the cloud's call, archetypes, traffic direction ==
+
+wrccdc2024: 12,403 events, 94 host profiles
+  4B vs cloud: AUC 0.773 [0.707-0.832] on 298 signatures (232 cloud-malicious)
+  archetypes: {'scan?': 10, 'normal': 79, 'scoring-engine?': 5}
+  traffic direction (flows): inbound-private 91.8%, internal 4.8%, outbound-private 1.7%, outbound-internet 1.0%, external 0.6%, cross-unit 0.1%
+  host types: {'unknown': 161, 'windows': 57, 'linux': 21}; AD calls by kind: {'recon': 2, 'netlogon-auth3': 1, 'remote-exec': 1} (attack sources 1)
+
+wrccdc2025: 14,977 events, 81 host profiles
+  4B vs cloud: AUC 0.735 [0.669-0.794] on 300 signatures (222 cloud-malicious)
+  archetypes: {'scan?': 14, 'normal': 67}
+  traffic direction (flows): inbound-private 69.5%, internal 29.3%, outbound-internet 0.6%, external 0.4%, outbound-private 0.2%, cross-unit 0.0%
+  host types: {'windows': 39, 'linux': 32, 'unknown': 61}; AD calls by kind: {'netlogon-auth3': 1, 'recon': 9, 'kerberoast': 6, 'admin-share': 4} (attack sources 0)

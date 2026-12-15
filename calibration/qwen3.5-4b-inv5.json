@@ -1,0 +1,8 @@
+{
+ "model": "mlx-community/Qwen3.5-4B-4bit",
+ "fit_on": "inv5 199 corrected labels, band-weighted",
+ "use": "p_cal = 1 / (1 + exp(-(a * logit(p) + b))), logit clipped at p in [1e-6, 1 - 1e-6]",
+ "method": "platt",
+ "a": 1.3200905653857136,
+ "b": -1.2248815369019213
+}

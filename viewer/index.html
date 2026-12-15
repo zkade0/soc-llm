@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Competition Network Map</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="netmap.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1 id="title">Competition Network Map</h1>
+      <p class="sub" id="sub">Every host that talked or served traffic, grouped by team network, with roles inferred from Zeek and Suricata evidence. Click any host.</p>
+    </div>
+    <div class="chips" id="chips"></div>
+  </header>
+  <div class="pickrow">
+    <label for="event">Event</label>
+    <select id="event" aria-label="Choose an event"></select>
+    <label class="file" for="file">Open a netmap file…<input type="file" id="file" accept=".json,application/json"></label>
+    <span class="note" id="status"></span>
+  </div>
+  <div class="main">
+    <div class="stage" id="stage">
+      <div class="bar">
+        <strong style="font-family:var(--cond);font-size:15px;letter-spacing:.04em">LINKS</strong>
+        <label><input type="checkbox" id="l-attack" checked> Red team &amp; C2</label>
+        <label><input type="checkbox" id="l-internal"> Between internal hosts</label>
+        <label><input type="checkbox" id="l-scoring"> Scoring engine</label>
+        <label><input type="checkbox" id="l-internet"> Internet</label>
+        <label><input type="checkbox" id="l-other"> Other</label>
+        <form class="search" id="find"><input type="search" id="q" placeholder="find IP" aria-label="Find a host by IP"></form>
+      </div>
+      <canvas id="map" aria-label="Network map of all hosts"></canvas>
+      <div class="tip" id="tip" hidden></div>
+    </div>
+    <aside id="panel" aria-live="polite"></aside>
+  </div>
+  <div class="legend">
+    <span><i class="dot" style="background:var(--team)"></i>Team host</span>
+    <span><i class="dot" style="background:var(--red)"></i>Red team (tools or attack alerts)</span>
+    <span><i class="dot" style="background:var(--c2);border-radius:2px;transform:rotate(45deg)"></i>C2 / payload server</span>
+    <span><i class="dot" style="background:var(--score);border-radius:2px"></i>Scoring engine (collapsed)</span>
+    <span><i class="dot" style="background:var(--net);border-radius:2px"></i>Internet (collapsed)</span>
+    <span><i class="dot" style="background:var(--other);border-radius:2px"></i>Other outside hosts (collapsed)</span>
+  </div>
+  <p class="note">Roles are evidence-based guesses, not ground truth. A host counts as a team machine only if it started or answered at least 10 connections, so addresses that were only swept are left out. Public IPs are one Internet node unless they show red-team evidence. Rotating attacker addresses with only a few alerts each, the scoring engine and other outside addresses are collapsed into one node each; their size is in the details panel. Files come from <span class="mono">netmap.py</span>.</p>
+</div>
+<script src="netmap.js"></script>
+</body>
+</html>

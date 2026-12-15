@@ -1,0 +1,25 @@
+{"signature": "[\"DNS\", \"moolissa@udderstrength.gym\", \"A\"]", "p": 0.96}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.216.239.125\"]", "p": 0.03}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.204.61.26\"]", "p": 0.03}
+{"signature": "[\"DNS\", \"buysellads.com\", \"HTTPS\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/debian/pool/main/f/file/libmagic1_5.44-3_amd64.deb\", \"Debian APT-HTTP/1.3 (2.6.1)\"]", "p": 0.01}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.232.132.113\"]", "p": 0.05}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.225.120.122\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"u/pool/main/r/runc-app/runc_1.3.3-0ubuntu1~22.04.3_amd64.deb\", \"Debian APT-HTTP/1.3 (2.4.11) non-interac\"]", "p": 0.01}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.219.66.30\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.249.131.82\", \"WooCommerce/10.4.2\"]", "p": 0.03}
+{"signature": "[\"DNS\", \"usatoday.com\", \"HTTPS\"]", "p": 0.01}
+{"signature": "[\"HTTP\", \"GET\", \"/wp-signup.php\", \"WPScan v3.8.28 (https://wpscan.com/wordp\"]", "p": 1.0}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.254.181.132\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.254.11.159\", \"WordPress/5.7; http://10.100.113.63:80\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.235.227.158\", \"WordPress/5.7; http://10.100.111.63:80\"]", "p": 0.05}
+{"signature": "[\"CONN\", \"normal\", [\"123/udp\", \"3/icmp\"]]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.245.60.118\", \"WordPress/5.7; http://10.100.117.63:80\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.227.72.74\", \"WordPress/5.7; http://10.100.110.63:80\"]", "p": 0.01}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.244.117.175\", \"WordPress/5.7; http://192.168.50.63\"]", "p": 0.08}
+{"signature": "[\"DNS\", \"googledomains.com\", \"A\"]", "p": 0.01}
+{"signature": "[\"CONN\", \"normal\", [\"5985/tcp\"]]", "p": 0.9}
+{"signature": "[\"HTTP\", \"POST\", \"/\", \"Mozilla/5.0 (X11; Linux x86_64; rv:140.0\"]", "p": 0.85}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.214.46.255\", \"WordPress/5.7; http://192.168.50.63\"]", "p": 0.08}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.207.250.56\", \"WordPress/5.7; http://10.100.115.63:80\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.216.51.8\", \"WordPress/5.7; http://10.100.106.63:80\"]", "p": 0.05}

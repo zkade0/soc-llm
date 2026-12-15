@@ -1,0 +1,54 @@
+== hour voter coverage (share of hosts / plants with a non-abstaining hour vote) ==
+  quals            chunks  42 (sent 42, unanswered 0) | population sample 78% | plants 100%
+  invitationals2   chunks  30 (sent 30, unanswered 0) | population sample 69% | plants 100%
+  invitationals3   chunks  46 (sent 46, unanswered 2) | population sample 75% | plants 96%
+  invitationals4   chunks  57 (sent 57, unanswered 6) | population sample 79% | plants 98%
+  invitationals5   chunks  44 (sent 44, unanswered 0) | population sample 86% | plants 100%
+  invitationals6   chunks  55 (sent 55, unanswered 5) | population sample 87% | plants 96%
+
+== label model with the hour voter: P(vote | class); abstain share last ==
+  class prior P(malicious) = 0.51
+  rules    says 1: 0.54 if malicious, 0.00 if benign | says 0: 0.07 / 0.90 | abstains 0.39 / 0.10
+  teacher  says 1: 0.71 if malicious, 0.22 if benign | says 0: 0.28 / 0.78 | abstains 0.00 / 0.00
+  iforest  says 1: 0.22 if malicious, 0.00 if benign | says 0: 0.00 / 0.77 | abstains 0.78 / 0.23
+  tool     says 1: 0.14 if malicious, 0.61 if benign | says 0: 0.00 / 0.00 | abstains 0.86 / 0.39
+  notice   says 1: 0.26 if malicious, 0.09 if benign | says 0: 0.00 / 0.00 | abstains 0.74 / 0.91
+  hour     says 1: 0.49 if malicious, 0.01 if benign | says 0: 0.36 / 0.72 | abstains 0.14 / 0.27
+
+== recall on teacher-judged planted attacks at the rules' daily alarm rate (event-weighted host population) ==
+  quals           alarm rate 5.5%  LM + hour 47%  rules alone 22%  LM, no hour 50%  hour alone 24%
+  invitationals2  alarm rate 2.0%  LM + hour 27%  rules alone 36%  LM, no hour 29%  hour alone 14%
+  invitationals3  alarm rate 2.4%  LM + hour 48%  rules alone 50%  LM, no hour 50%  hour alone 16%
+  invitationals4  alarm rate 4.8%  LM + hour 46%  rules alone 28%  LM, no hour 47%  hour alone 16%
+  invitationals5  alarm rate 2.5%  LM + hour 64%  rules alone 38%  LM, no hour 61%  hour alone 30%
+  invitationals6  alarm rate 5.7%  LM + hour 44%  rules alone 36%  LM, no hour 33%  hour alone 22%
+
+  pooled                    LM + hour             rules alone           LM, no hour           hour alone            
+  all plants                46% [36%-56%]         35% [27%-44%]         45% [35%-55%]         20% [16%-25%]         
+  beacon hidden             10%                   23%                   14%                   11%                   
+  bruteforce fresh          33%                   33%                   33%                   7%                    
+  bruteforce hidden         20%                   10%                   30%                   17%                   
+  exfil hidden              45%                   30%                   49%                   21%                   
+  flood fresh               96%                   100%                  100%                  25%                   
+  flood hidden              69%                   47%                   65%                   28%                   
+  portscan fresh            80%                   63%                   79%                   23%                   
+  portscan hidden           58%                   10%                   45%                   28%                   
+  sweep fresh               36%                   30%                   27%                   18%                   
+  sweep hidden              11%                   3%                    7%                    24%                   
+  LM + hour - rules alone, paired: +10.8% [-0.8% to +22.9%]   <- PRIMARY (W2 pre-registration)
+  LM + hour - LM, no hour, paired: +0.9% [-3.1% to +6.1%]
+  hour alone - rules alone, paired: -14.9% [-25.5% to -4.9%]
+  LM, no hour - rules alone, paired: +10.0% [-1.6% to +21.7%]   <- post-hoc: R2c replication
+
+== w1_run.py --tag _fresh3 --eval (hour-batch analyst vs per-host teacher on the seed-300 plants; tail of datasets/v8/w2_run.log) ==
+  quals            plants  50: recall 62% (per-host teacher 82%) | other hosts flagged 25.1%, of those the rules don't alarm on 19.9% | truncated chunks 0
+  invitationals2   plants  50: recall 62% (per-host teacher 80%) | other hosts flagged 13.6%, of those the rules don't alarm on 11.0% | truncated chunks 0
+  invitationals3   plants  48: recall 75% (per-host teacher 83%) | other hosts flagged 19.3%, of those the rules don't alarm on 16.9% | truncated chunks 2
+  invitationals4   plants  45: recall 58% (per-host teacher 66%) | other hosts flagged 20.1%, of those the rules don't alarm on 17.5% | truncated chunks 6
+  invitationals5   plants  50: recall 70% (per-host teacher 76%) | other hosts flagged 12.2%, of those the rules don't alarm on 11.5% | truncated chunks 0
+  invitationals6   plants  47: recall 64% (per-host teacher 77%) | other hosts flagged 23.2%, of those the rules don't alarm on 16.2% | truncated chunks 5
+
+  pooled recall, hour-batch analyst:       65% [58%-72%]
+  pooled recall, per-host teacher (same):  78% [71%-84%]
+  other hosts flagged (all):               19% [15%-23%]
+  other hosts flagged (rules don't alarm): 16% [13%-18%]   <- vs 37 % for the per-host teacher (R1, ordinary hosts)

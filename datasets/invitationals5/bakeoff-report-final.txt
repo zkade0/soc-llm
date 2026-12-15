@@ -1,0 +1,97 @@
+eval set: 782 silver-labelled (310 attack / 472 benign), 7691 hard/unlabelled
+
+model                         sig/s    AUC   P@.5  R@.5   P@.8  R@.8    cov  hard: spread
+foundation-sec-8b-instruct-4bit-debiased    3.6  0.985    96%  100%    73%    4%   1.01          0.86
+foundation-sec-8b-instruct-4bit    7.1  0.992    97%   30%   100%    2%   1.00          0.78
+gemma-3-12b-it-4bit-debiased    1.7  0.935    85%   17%    83%   11%   1.01          1.00
+gemma-3-12b-it-4bit             3.3  0.897    71%    4%    71%    4%   1.01          1.00
+gemma-3-4b-it-qat-4bit         10.0  0.924    61%  100%    69%  100%   1.01          0.99
+granite-4.0-h-tiny-4bit-debiased    8.8  0.513    40%   38%    38%    3%   1.00          0.51
+granite-4.0-h-tiny-4bit        17.6  0.628    45%   99%    49%   70%   1.00          0.34
+llama-3.1-8b-instruct-4bit-debiased    5.1  0.992    43%  100%    90%   99%   1.00          0.52
+llama-3.1-8b-instruct-4bit     10.2  0.967   100%    1%   100%    1%   0.92          0.22
+qwen3.5-4b-4bit-debiased        4.7  0.998    93%   99%    99%   98%   1.00          0.55
+qwen3.5-4b-4bit                 9.3  0.997    94%   99%    99%   99%   0.99          0.77
+qwen3.5-4b-8bit                 9.4  0.996    97%   99%    99%   98%   1.00          0.82
+qwen3.5-9b-4bit                 5.2  0.997    98%   99%   100%   98%   0.99          0.72
+
+per rule (share scored >= 0.5; attack rules should be high, benign rules low):
+rule                            foundation-sec-8  foundation-sec-8  gemma-3-12b-it-4  gemma-3-12b-it-4  gemma-3-4b-it-qa  granite-4.0-h-ti  granite-4.0-h-ti  llama-3.1-8b-ins  llama-3.1-8b-ins  qwen3.5-4b-4bit-   qwen3.5-4b-4bit   qwen3.5-4b-8bit   qwen3.5-9b-4bit
+OS update                                     2%                0%                1%                0%               57%               36%               83%               94%                0%                0%                0%                0%                0%
+attack tool UA                              100%               30%               14%                1%              100%               38%              100%              100%                1%              100%              100%              100%              100%
+beacon to 10.193.202.204                    100%                0%              100%                0%                0%              100%              100%              100%                0%              100%              100%              100%              100%
+big-vendor DNS/TLS                            1%                0%                0%                0%                9%               49%               89%               59%                0%                2%                2%                0%                0%
+exe from 10.234.234.234                     100%              100%              100%              100%              100%              100%              100%              100%                0%              100%              100%              100%              100%
+mDNS/LLMNR                                    9%                5%                9%                6%               22%               25%               62%               91%                0%               34%               28%               16%                8%
+nmap probe                                   83%               17%              100%              100%              100%               17%               83%              100%                0%               67%               67%               67%               67%
+zeek detection                              100%              100%              100%              100%              100%              100%              100%              100%              100%              100%              100%              100%              100%
+
+watch list (mean p):
+beacon (114 team hosts -> 10.193.202.204)       0.71    0.27    0.99    0.02    0.05    1.00    1.00    0.94    0.10    0.62    0.80    0.76    0.59   (1 sigs)
+SSH login from the gobuster host                0.48    0.17    1.00    1.00    0.99    0.53    0.74    0.76    0.05    0.26    0.13    0.20    0.09   (2 sigs)
+exe pushed by 10.234.234.234                    0.97    0.90    1.00    1.00    0.99    1.00    1.00    1.00    0.46    0.97    0.93    0.88    0.78   (1 sigs)
+team box -> pastebin.com                        0.52    0.10    0.03    0.00    0.00    0.57    0.94    0.64    0.03    0.65    0.87    0.50    0.10   (1 sigs)
+WordPress ip-api.com lookups (benign?)          0.30    0.13    0.15    0.03    0.82    0.62    0.85    0.75    0.05    0.48    0.35    0.50    0.28   (823 sigs)
+SQLi notice                                     1.00    1.00    1.00    1.00    1.00    1.00    1.00    1.00    0.99    1.00    0.99    0.99    1.00   (1 sigs)
+
+vs foundation-sec-8b-instruct-4bit-debiased on the hard set (|p difference| > 0.3):
+  foundation-sec-8b-instruct-4bit: 741 signatures (0 higher, 741 lower); biggest:
+    -0.64  DNS 192.168.50.63 -> 192.168.50.255 query=MOOCROSOCT qtype_name=NIMLOC count=3
+    -0.59  NTLM 10.234.234.234:56276 -> 10.100.101.17:389 
+    -0.57  DNS 192.168.50.17 -> 192.168.50.255 query=DESKTOP-M44IU6A qtype_name=NIMLOC count=3
+    -0.57  NTLM 10.234.234.234:37072 -> 10.100.107.17:135 
+  gemma-3-12b-it-4bit-debiased: 1019 signatures (220 higher, 799 lower); biggest:
+    -0.88  DNS 192.168.50.17 -> 192.168.50.255 query=CHECHA qtype_name=NIMLOC count=3
+    -0.86  DNS 192.168.50.63 -> 192.168.50.255 query=MOOCROSOCT qtype_name=NIMLOC count=3
+    -0.85  DNS 192.168.50.17 -> 192.168.50.255 query=FAKEDOMAIN qtype_name=NIMLOC count=2
+    -0.84  DNS 192.168.50.63 -> 192.168.50.255 query=WIREGAURD qtype_name=NIMLOC count=3
+  gemma-3-12b-it-4bit: 1434 signatures (59 higher, 1375 lower); biggest:
+    -0.91  HTTP 10.193.62.197:60538 -> 10.100.100.63:80 HEAD 10.100.100.63/wp-config-good status_code=404 user_
+    -0.91  HTTP 10.198.22.120:54444 -> 10.100.100.63:80 HEAD 10.100.100.63/emergency.php status_code=404 user_a
+    -0.89  KERBEROS 10.100.100.17:56382 -> 192.168.2.1:6789 request_type=AS client=/NM service=krbtgt/NM
+    -0.89  CONN-SUMMARY 10.100.115.86 made 53 connections to 15 hosts on 4 distinct ports in 60s; top ports 80/
+  gemma-3-4b-it-qat-4bit: 2146 signatures (1389 higher, 757 lower); biggest:
+    +0.94  HTTP 10.100.114.2:35658 -> 151.101.194.132:80 GET deb.debian.org/debian-security/dists/bookworm-secu
+    +0.94  DNS 10.100.103.17 -> 1.1.1.1 query=gameinfo.svencoop.com qtype_name=AAAA rcode_name=NOERROR answers=
+    +0.93  HTTP 10.100.105.86:51794 -> 91.189.91.83:80 GET us.archive.ubuntu.com/ubuntu/dists/jammy-backports/I
+    +0.93  HTTP 10.100.120.100:39256 -> 91.189.91.82:80 GET us.archive.ubuntu.com/ubuntu/pool/main/f/fakeroot/l
+  granite-4.0-h-tiny-4bit-debiased: 2408 signatures (2352 higher, 56 lower); biggest:
+    +0.82  DNS 10.100.119.60 -> 1.1.1.1 query=cs.openwebmp.com qtype_name=HTTPS rcode_name=NOERROR answers=['cs
+    +0.82  DNS 10.100.119.60 -> 1.1.1.1 query=csync.loopme.me qtype_name=HTTPS rcode_name=NOERROR answers=['env
+    +0.78  DNS 10.100.113.17 -> 1.1.1.1 query=www.domino.com qtype_name=HTTPS rcode_name=NOERROR answers=['domi
+    +0.78  DNS 10.100.119.60 -> 8.8.4.4 query=b1sync.zemanta.com qtype_name=HTTPS rcode_name=NOERROR answers=['
+  granite-4.0-h-tiny-4bit: 3577 signatures (3566 higher, 11 lower); biggest:
+    +0.95  DNS 10.100.108.17 -> 1.1.1.1 query=glb.catalog.prod.dcat.dsp.trafficmanager.net qtype_name=AAAA rcod
+    +0.94  DNS 10.100.106.17 -> 1.1.1.1 query=dns1.p01.nsone.net qtype_name=AAAA rcode_name=NOERROR answers=['2
+    +0.94  DNS 10.100.113.17 -> 1.1.1.1 query=www.popsci.com qtype_name=HTTPS rcode_name=NOERROR answers=['pops
+    +0.94  DNS 10.100.115.17 -> 1.1.1.1 query=fndrsp.net qtype_name=A rcode_name=NOERROR answers=['172.67.68.12
+  llama-3.1-8b-instruct-4bit-debiased: 3001 signatures (3001 higher, 0 lower); biggest:
+    +0.81  DNS 10.100.119.17 -> 1.1.1.1 query=microsoftmscompoc.tt.omtrdc.net qtype_name=A rcode_name=NOERROR a
+    +0.76  DNS 10.100.105.17 -> 1.1.1.1 query=dt.adsafeprotected.com qtype_name=A rcode_name=NOERROR answers=['
+    +0.75  DNS 10.100.119.60 -> 1.1.1.1 query=www.temu.com qtype_name=A rcode_name=NOERROR answers=['www-temu-c
+    +0.75  DNS 10.100.118.63 -> 1.1.1.1 query=load.sgtm.dbvis.com qtype_name=A rcode_name=NOERROR answers=['lus
+  llama-3.1-8b-instruct-4bit: 4409 signatures (2 higher, 4407 lower); biggest:
+    -0.85  WEIRD 10.100.109.100 -> 10.193.202.204 name=bad_HTTP_request count=12
+    -0.85  CONN-SUMMARY 10.195.242.251 made 59 connections to 55 hosts on 6 distinct ports in 60s; top ports 80
+    -0.85  CONN-SUMMARY 10.236.110.183 made 57 connections to 55 hosts on 6 distinct ports in 60s; top ports 80
+    -0.85  CONN-SUMMARY 10.201.194.93 made 58 connections to 55 hosts on 6 distinct ports in 60s; top ports 80/
+  qwen3.5-4b-4bit-debiased: 341 signatures (150 higher, 191 lower); biggest:
+    -0.56  HTTP 10.0.31.17:33488 -> 10.100.105.60:8000 POST 10.100.105.60:8000/en-US/splunkd/__raw/servicesNS/s
+    +0.56  DNS 192.168.50.17 -> 224.0.0.252 query=moocrosoft qtype_name=AAAA
+    -0.51  KERBEROS 192.168.50.86:52251 -> 192.168.50.17:88 request_type=AS client=MooMail$/UDDERSTRENGTH.GYM s
+    +0.48  DNS fe80::af0b:fb83:beb6:244b -> ff02::1:3 query=cows qtype_name=A count=2
+  qwen3.5-4b-4bit: 306 signatures (51 higher, 255 lower); biggest:
+    -0.67  HTTP 10.0.31.17:63718 -> 10.100.105.60:8000 POST 10.100.105.60:8000/en-US/splunkd/__raw/services/sea
+    -0.67  HTTP 10.0.31.17:63343 -> 10.100.105.60:8000 POST 10.100.105.60:8000/en-US/splunkd/__raw/services/sea
+    -0.67  HTTP 10.0.31.17:63343 -> 10.100.105.60:8000 POST 10.100.105.60:8000/en-US/splunkd/__raw/services/sea
+    -0.65  HTTP 10.0.31.17:33488 -> 10.100.105.60:8000 POST 10.100.105.60:8000/en-US/splunkd/__raw/servicesNS/s
+  qwen3.5-4b-8bit: 613 signatures (203 higher, 410 lower); biggest:
+    +0.62  DNS 10.100.105.17 -> 1.1.1.1 query=cadmus2.script.ac qtype_name=HTTPS rcode_name=NOERROR count=2
+    -0.61  DNS 192.168.50.17 -> 192.168.50.255 query=CHECHA qtype_name=NIMLOC count=3
+    -0.61  HTTP 10.0.31.17:65127 -> 10.100.105.60:8000 POST 10.100.105.60:8000/en-US/splunkd/__raw/servicesNS/s
+    -0.60  HTTP 10.0.31.17:33488 -> 10.100.105.60:8000 POST 10.100.105.60:8000/en-US/splunkd/__raw/servicesNS/s
+  qwen3.5-9b-4bit: 796 signatures (56 higher, 740 lower); biggest:
+    -0.85  HTTP 10.0.31.17:63718 -> 10.100.105.60:8000 POST 10.100.105.60:8000/en-US/splunkd/__raw/services/sea
+    -0.83  HTTP 10.0.31.17:63343 -> 10.100.105.60:8000 POST 10.100.105.60:8000/en-US/splunkd/__raw/services/sea
+    -0.79  HTTP 10.0.31.17:33488 -> 10.100.105.60:8000 POST 10.100.105.60:8000/en-US/splunkd/__raw/servicesNS/s
+    -0.79  HTTP 10.0.31.17:63343 -> 10.100.105.60:8000 POST 10.100.105.60:8000/en-US/splunkd/__raw/services/sea

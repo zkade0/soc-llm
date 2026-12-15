@@ -1,0 +1,30 @@
+== A3 on the inv5 hand labels: 199 signatures, 49 malicious ==
+
+  scorer                     coverage  sample AUC            whole-day AUC         s/sig (3 asks)
+  qwen3.5-4b D                   0.98  0.754 [0.668-0.830]   0.974 [0.939-0.991]            1.034
+  qwen3.5-4b AB                  1.00  0.761 [0.676-0.837]   0.974 [0.941-0.990]            1.034
+  foundation-sec-8b D            1.00  0.645 [0.562-0.721]   0.877 [0.827-0.918]            1.335
+  foundation-sec-8b AB           1.00  0.640 [0.560-0.718]   0.872 [0.819-0.912]            1.335
+  production 4B (stored)               0.758 [0.672-0.836]   0.973 [0.939-0.991]   
+  cloud (DeepSeek-Flash)               0.868 [0.794-0.931]   0.985 [0.969-0.995]   
+
+  best valid menu per model (same optimistic selection for both): qwen3.5-4b AB, foundation-sec-8b D
+
+  PRIMARY  foundation-sec-8b D − qwen3.5-4b AB: AUC 0.645 − 0.761 = -0.115, DeLong p = 0.001
+  decision: keep qwen3.5-4b
+
+  secondary (paired DeLong):
+    foundation-sec-8b D      vs cloud                    0.645 vs 0.868  p = 0.000
+    qwen3.5-4b AB            vs cloud                    0.761 vs 0.868  p = 0.001
+    qwen3.5-4b D             vs prod                     0.754 vs 0.758  p = 0.461
+    foundation-sec-8b D      vs foundation-sec-8b AB     0.645 vs 0.640  p = 0.640
+    qwen3.5-4b D             vs qwen3.5-4b AB            0.754 vs 0.761  p = 0.573
+
+  sanity: qwen3.5-4b D re-scored vs stored production p: mean |diff| 0.009, max 0.211
+
+== post hoc (not pre-registered): by event type, each model's best menu ==
+non-HTTP  n=100 mal=19 | AUC qwen 0.518 fs 0.445 | mean p benign: qwen 0.57 fs 0.45; malicious: qwen 0.58 fs 0.37
+HTTP      n= 99 mal=30 | AUC qwen 0.865 fs 0.890 | mean p benign: qwen 0.43 fs 0.12; malicious: qwen 0.83 fs 0.41
+qwen3.5-4b AB benign >=0.5: 62/150  malicious >=0.5: 35/49
+foundation-sec-8b D benign >=0.5: 40/150  malicious >=0.5: 13/49
+cloud on the same split: HTTP 0.914, non-HTTP 0.810

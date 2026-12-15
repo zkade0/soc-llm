@@ -1,0 +1,25 @@
+event             hosts  budget N  (N = hosts the behaviour rules alarm on)
+quals              2381       132
+invitationals2     2374        47
+invitationals3     3114        75
+invitationals4     3056       148
+invitationals5     3615        90
+invitationals6     3280       186
+
+== R3: recall on R4's planted attacks at the rules' own daily alarm budget (95% CI, event bootstrap) ==
+  attack     place   rules (R4)            robust z              isolation forest      
+  portscan   fresh   67% [59%-73%]         73% [41%-96%]         56% [17%-89%]         
+  portscan   hidden  18% [9%-28%]          1% [0%-3%]            45% [27%-62%]         
+  sweep      fresh   18% [11%-26%]         11% [0%-26%]          10% [0%-23%]          
+  sweep      hidden  4% [1%-9%]            67% [33%-100%]        11% [5%-17%]          
+  bruteforce fresh   43% [34%-51%]         48% [16%-83%]         66% [32%-92%]         
+  bruteforce hidden  12% [4%-20%]          1% [0%-2%]            32% [19%-48%]         
+  exfil      hidden  29% [18%-42%]         1% [0%-3%]            43% [25%-61%]         
+  flood      fresh   100% [100%-100%]      83% [50%-100%]        100% [100%-100%]      
+  flood      hidden  54% [46%-63%]         22% [5%-39%]          81% [72%-89%]         
+  beacon     hidden  15% [7%-23%]          1% [0%-4%]            9% [5%-14%]           
+  all                36% [32%-40%]         31% [17%-42%]         45% [33%-56%]         
+
+  rules = the R4 behaviour label is an alarm label (any of scan?/flood/DoS?/exfil?/beacon/C2?)
+  rz - rules, paired: -5.3% [-22.1% to +8.3%]
+  iforest - rules, paired: +9.2% [-3.4% to +21.1%]

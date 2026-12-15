@@ -1,0 +1,32 @@
+== label model: what it learned about each LF (P(vote | class); abstain share in brackets) ==
+  class prior P(malicious) = 0.51
+  rules    says 1: 0.54 if malicious, 0.00 if benign | says 0: 0.07 / 0.90 | abstains 0.39 / 0.09
+  teacher  says 1: 0.71 if malicious, 0.23 if benign | says 0: 0.29 / 0.77 | abstains 0.00 / 0.00
+  iforest  says 1: 0.22 if malicious, 0.00 if benign | says 0: 0.00 / 0.77 | abstains 0.78 / 0.23
+  tool     says 1: 0.14 if malicious, 0.61 if benign | says 0: 0.00 / 0.00 | abstains 0.86 / 0.39
+  notice   says 1: 0.25 if malicious, 0.09 if benign | says 0: 0.00 / 0.00 | abstains 0.75 / 0.91
+  beacon   says 1: 0.46 if malicious, 0.00 if benign | says 0: 0.00 / 0.00 | abstains 0.54 / 1.00
+
+== recall on teacher-judged planted attacks at the rules' daily alarm rate (event-weighted host population) ==
+  quals           alarm rate 5.5%  label model 61%  teacher p alone 17%  rules alone 42%  majority vote 19%
+  invitationals2  alarm rate 2.0%  label model 7%  teacher p alone 7%  rules alone 38%  majority vote 10%
+  invitationals3  alarm rate 2.4%  label model 31%  teacher p alone 18%  rules alone 52%  majority vote 9%
+  invitationals4  alarm rate 4.8%  label model 30%  teacher p alone 10%  rules alone 30%  majority vote 12%
+  invitationals5  alarm rate 2.5%  label model 44%  teacher p alone 32%  rules alone 34%  majority vote 24%
+  invitationals6  alarm rate 5.7%  label model 50%  teacher p alone 10%  rules alone 30%  majority vote 15%
+
+  pooled                    label model           teacher p alone       rules alone           majority vote         
+  all plants                37% [22%-51%]         16% [9%-24%]          38% [29%-46%]         15% [11%-19%]         
+  beacon hidden             39%                   6%                    23%                   11%                   
+  bruteforce fresh          40%                   7%                    40%                   8%                    
+  bruteforce hidden         44%                   5%                    7%                    14%                   
+  exfil hidden              49%                   7%                    27%                   14%                   
+  flood fresh               39%                   20%                   100%                  20%                   
+  flood hidden              79%                   35%                   60%                   20%                   
+  portscan fresh            28%                   45%                   77%                   20%                   
+  portscan hidden           41%                   20%                   10%                   16%                   
+  sweep fresh               0%                    2%                    27%                   17%                   
+  sweep hidden              13%                   12%                   7%                    9%                    
+  label model - teacher p alone, paired: +21.3% [+7.7% to +34.4%]
+  label model - rules alone, paired: -0.4% [-17.4% to +15.9%]
+  label model - majority vote, paired: +22.4% [+9.5% to +34.1%]

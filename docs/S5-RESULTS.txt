@@ -1,0 +1,12 @@
+== S5: host roles, inv5 team hosts (274): host_os (event ports) vs Zeek known_services (confirmed) ==
+  role                              both  host_os only  Zeek only   agreement (Jaccard)
+  DHCP server                          0             0         29   0.00
+  DNS server                           0             0         41   0.00
+  Kerberos (domain controller?)        0             0          7   0.00
+  LDAP (domain controller?)           16             0          0   1.00
+  SMB server                          58             1          7   0.88
+  SSH server                         219             1         11   0.95
+  mail server                         25             0          1   0.96
+  web server                         134             0         26   0.84
+  all roles                          452             2        122   0.78
+  host_os lists at most 4 roles per host (top by count, >= 3 events); 'Zeek only' = a confirmed service it missed.

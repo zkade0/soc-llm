@@ -1,0 +1,8 @@
+{
+  "name": "WRCCDC (2025-26 season)",
+  "defended": ["10.100.0.0/16"],
+  "unit": "third_octet",
+  "unit_label": "team",
+  "known_infra": [],
+  "notes": "Blue teams own 10.100.<team>.0/24 (inv5: 101-125; inv4: 46 /24s, 100-207). The scoring engine and the red team both come from private addresses OUTSIDE the defended ranges, so 'external' splits into the competition network (private, not defended) and the public internet. known_infra is empty: the scoring engine's addresses rotate and are identified per event by netmap.py's rule, not listed here."
+}

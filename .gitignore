@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.DS_Store
+# Office lock/temp files (e.g. presentation/~$deck.pptx)
+~$*
+# written by qwen.sh / oss.sh on every start
+mode.js
+# large run outputs (./day.sh fetch)
+datasets/
+.claude/settings.local.json
+.env
+# deck build temp + local node deps
+presentation/.SOC-LLM-deck.building.pptx
+presentation/node_modules/
+repro/

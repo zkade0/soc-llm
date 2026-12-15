@@ -1,0 +1,199 @@
+{"signature": "[\"DNS\", \"buysellads.com\", \"HTTPS\"]", "p": 0.05}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.204.61.26\"]", "p": 0.5}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.216.239.125\"]", "p": 0.5}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.232.132.113\"]", "p": 0.101}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.254.11.159\", \"WordPress/5.7; http://10.100.113.63:80\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.249.131.82\", \"WooCommerce/10.4.2\"]", "p": 0.5}
+{"signature": "[\"DNS\", \"moolissa@udderstrength.gym\", \"A\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.235.227.158\", \"WordPress/5.7; http://10.100.111.63:80\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/debian/pool/main/f/file/libmagic1_5.44-3_amd64.deb\", \"Debian APT-HTTP/1.3 (2.6.1)\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"u/pool/main/r/runc-app/runc_1.3.3-0ubuntu1~22.04.3_amd64.deb\", \"Debian APT-HTTP/1.3 (2.4.11) non-interac\"]", "p": 0.02}
+{"signature": "[\"DNS\", \"usatoday.com\", \"HTTPS\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/wp-signup.php\", \"WPScan v3.8.28 (https://wpscan.com/wordp\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.193.101.34\", \"WordPress/5.7; http://192.168.50.63\"]", "p": 0.5}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.225.120.122\"]", "p": 0.5}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.219.66.30\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.245.60.118\", \"WordPress/5.7; http://10.100.117.63:80\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.221.170.26\", \"WordPress/5.7; http://10.100.113.63:80\"]", "p": 0.5}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.254.181.132\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.244.117.175\", \"WordPress/5.7; http://192.168.50.63\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"POST\", \"/\", \"Mozilla/5.0 (X11; Linux x86_64; rv:140.0\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.227.72.74\", \"WordPress/5.7; http://10.100.110.63:80\"]", "p": 0.5}
+{"signature": "[\"CONN\", \"normal\", [\"0/icmp\", \"53/tcp\"]]", "p": 0.5}
+{"signature": "[\"CONN\", \"normal\", [\"123/udp\", \"3/icmp\"]]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.207.250.56\", \"WordPress/5.7; http://10.100.115.63:80\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.214.46.255\", \"WordPress/5.7; http://192.168.50.63\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/news_letter\", \"gobuster/3.8\"]", "p": 0.99}
+{"signature": "[\"CONN\", \"normal\", [\"5985/tcp\"]]", "p": 0.5}
+{"signature": "[\"DNS\", \"googledomains.com\", \"A\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.216.51.8\", \"WordPress/5.7; http://10.100.106.63:80\"]", "p": 0.5}
+{"signature": "[\"CONN\", \"normal\", [\"3389/tcp\", \"3389/udp\", \"443/tcp\"]]", "p": 0.5}
+{"signature": "[\"CONN\", \"normal\", [\"0/icmp\", \"53/udp\", \"67/udp\"]]", "p": 1.0}
+{"signature": "[\"WEIRD\", \"QUIC_max_history_length_reached\"]", "p": 0.5}
+{"signature": "[\"DNS\", \"localhost\", \"A\"]", "p": 0.5}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.222.145.36\"]", "p": 0.5}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.239.31.255\"]", "p": 0.5}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.201.45.255\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"rse/p/prettify.js/libjs-prettify_2015.12.04+dfsg-1.1_all.deb\", \"Debian APT-HTTP/1.3 (2.7.14)\"]", "p": 0.01}
+{"signature": "[\"WEIRD\", \"QUIC_spurious_short_header_packet_threshold_crossed\"]", "p": 0.0}
+{"signature": "[\"HTTP\", \"GET\", \"unkd/__raw/servicesNS/splunk/search/static/appIconAlt_2x.png\", \"Mozilla/5.0 (X11; Linux x86_64; rv:146.0\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/wp-admin/js/updates.min.js\", \"Mozilla/5.0 (Windows NT 10.0; Win64; x64\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.202.51.104\", \"WordPress/5.7; http://10.100.105.63:80\"]", "p": 0.5}
+{"signature": "[\"DCE_RPC\", \"drsuapi\", 49666]", "p": 0.95}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.248.144.139\", \"WordPress/5.7; http://10.100.101.63:80\"]", "p": 0.5}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.201.154.220\"]", "p": 1.0}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.242.216.219\", \"WooCommerce/10.4.2\"]", "p": 0.5}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.228.232.12\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/im\", \"gobuster/3.8\"]", "p": 0.98}
+{"signature": "[\"DNS\", \"msedge.net\", null]", "p": 0.05}
+{"signature": "[\"CONN\", \"normal\", [\"53/tcp\", \"53/udp\"]]", "p": 0.5}
+{"signature": "[\"DNS\", \"ISATAP\", \"NIMLOC\"]", "p": 0.02}
+{"signature": "[\"DNS\", \"_udp.local\", null]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.246.119.47\", \"WordPress/5.7; http://10.100.101.63:80\"]", "p": 0.5}
+{"signature": "[\"DNS\", \"akamaihd.net\", \"HTTPS\"]", "p": 0.02}
+{"signature": "[\"RDP\", \"amogus\", 3389]", "p": 0.9}
+{"signature": "[\"HTTP\", \"GET\", \"/index.php/avatar/admin/512/dark\", \"Mozilla/5.0 (X11; Linux x86_64; rv:144.0\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.203.0.213\", \"WordPress/5.7; http://192.168.50.63\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/wp-content/uploads/\", \"WPScan v3.8.28 (https://wpscan.com/wordp\"]", "p": 0.98}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.202.205.13\"]", "p": 0.5}
+{"signature": "[\"CONN\", \"normal\", [\"0/icmp\", \"547/udp\"]]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/wp-content/uploads/2025/12/udder_strength_white-tshirt.jpg\", \"Mozilla/5.0 (X11; Linux x86_64; rv:143.0\"]", "p": 0.5}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.201.242.214\"]", "p": 0.1}
+{"signature": "[\"HTTP\", \"GET\", \"/136\", \"gobuster/3.8\"]", "p": 0.98}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.192.202.96\"]", "p": 0.5}
+{"signature": "[\"DNS\", \"servername\", \"AAAA\"]", "p": 0.1}
+{"signature": "[\"DNS\", \"milkfarm\", \"*\"]", "p": 0.5}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.230.187.228\"]", "p": 0.5}
+{"signature": "[\"DNS\", \"usertrust.com\", \"A\"]", "p": 0.02}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.238.34.70\"]", "p": 0.5}
+{"signature": "[\"CONN\", \"port-scan\", \"10.234.234.234\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/dist/icons.css\", \"Mozilla/5.0 (X11; Linux x86_64; rv:144.0\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/cte\", \"gobuster/3.8\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/edit_comment\", \"gobuster/3.8\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.210.103.172\", \"WordPress/5.7; http://10.100.105.63:80\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.210.34.42\", \"WordPress/5.7; http://10.100.119.63:80\"]", "p": 0.82}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.207.201.213\", \"WordPress/5.7; http://10.100.119.63:80\"]", "p": 0.5}
+{"signature": "[\"DNS\", \"stupidlake\", \"A\"]", "p": 0.5}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.252.131.13\"]", "p": 0.101}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.228.66.103\", \"WordPress/5.7; http://10.100.111.63:80\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.202.144.220\", \"WordPress/5.7; http://10.100.113.63:80\"]", "p": 0.5}
+{"signature": "[\"CONN\", \"normal\", [\"0/icmp\", \"22/tcp\", \"443/tcp\"]]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/caravans\", \"gobuster/3.8\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/jpgs\", \"gobuster/3.8\"]", "p": 0.99}
+{"signature": "[\"DNS\", \"wikimedia.org\", \"AAAA\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/wp-content/fonts/poppins/pxiByp8kv8JHgFVrLCz7Z1xlFQ.woff2\", \"Mozilla/5.0 (X11; Linux x86_64; rv:128.0\"]", "p": 0.5}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.237.236.58\"]", "p": 1.0}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.202.204.30\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/parents\", \"gobuster/3.8\"]", "p": 0.98}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.234.182.19\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/wp-content/fonts/962e06e4500ecbdab89fcfa5c44f8cec.css\", \"Mozilla/5.0 (Windows NT 10.0; Win64; x64\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.220.36.49\", \"WooCommerce/10.4.2\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.237.247.219\", \"WordPress/5.7; http://10.100.120.63:80\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"ubuntu/pool/main/libx/libxmu/libxmu6_1.1.3-3build2_amd64.deb\", \"Debian APT-HTTP/1.3 (2.8.3)\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"POST\", \"cesNS/nobody/ccdc-app/search/v2/jobs/1766274564.7561/control\", \"Mozilla/5.0 (Macintosh; Intel Mac OS X 1\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/adat\", \"gobuster/3.8\"]", "p": 0.98}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.228.103.230\"]", "p": 1.0}
+{"signature": "[\"CONN\", \"normal\", [\"873/tcp\"]]", "p": 0.3}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.211.55.5\", \"WordPress/5.7; http://10.100.113.63:80\"]", "p": 0.5}
+{"signature": "[\"DNS\", \"adtrafficquality.google\", \"AAAA\"]", "p": 0.02}
+{"signature": "[\"DNS\", \"inmobi.com\", \"HTTPS\"]", "p": 0.5}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.199.250.132\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"untu/pool/main/l/lvm2/dmeventd_1.02.185-3ubuntu3.2_amd64.deb\", \"Debian APT-HTTP/1.3 (2.7.14) non-interac\"]", "p": 0.0}
+{"signature": "[\"DNS\", \"wazuh.manager\", \"A\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/alpine/v3.22/community/x86_64/libpwquality-1.4.5-r5.apk\", \"libfetch/2.0\"]", "p": 0.02}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.253.54.219\"]", "p": 0.5}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.249.108.188\"]", "p": 0.05}
+{"signature": "[\"DNS\", \"udderstrength.gym\", \"A\"]", "p": 0.5}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.232.11.216\"]", "p": 0.5}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.206.77.201\"]", "p": 0.201}
+{"signature": "[\"HTTP\", \"GET\", \"untu/pool/main/libx/libxext/libxext6_1.3.4-1build2_amd64.deb\", \"Debian APT-HTTP/1.3 (2.8.3)\"]", "p": 0.01}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.198.81.248\"]", "p": 0.5}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.222.149.84\"]", "p": 0.5}
+{"signature": "[\"DNS\", \"localhost.local\", \"A\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/apps/viewer/css/NcActionButton-DyH89PpO.chunk.css\", \"Mozilla/5.0 (X11; Linux x86_64; rv:144.0\"]", "p": 0.05}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.221.83.230\"]", "p": 0.23}
+{"signature": "[\"HTTP\", \"GET\", \"buntu/pool/universe/n/node-growl/node-growl_1.10.5-4_all.deb\", \"Debian APT-HTTP/1.3 (2.8.3) non-interact\"]", "p": 0.01}
+{"signature": "[\"HTTP\", \"GET\", \"/apps/text/css/EditorOutline-B4cxiwZs.chunk.css\", \"Mozilla/5.0 (X11; Linux x86_64; rv:144.0\"]", "p": 0.05}
+{"signature": "[\"DNS\", \"wagyu.local\", null]", "p": 0.05}
+{"signature": "[\"CONN\", \"normal\", [\"25/tcp\", \"80/tcp\"]]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.250.167.146\", \"WordPress/5.7; http://10.100.109.63:80\"]", "p": 0.88}
+{"signature": "[\"HTTP\", \"GET\", \"/600\", \"gobuster/3.8\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.203.126.177\", \"WordPress/5.7; http://10.100.118.63:80\"]", "p": 0.5}
+{"signature": "[\"DNS\", \"example.org\", \"A\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.193.115.107\", \"WordPress/5.7; http://10.100.116.63:80\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/index.php/apps/theming/img/core/filetypes/folder.svg\", \"Mozilla/5.0 (X11; Linux x86_64; rv:146.0\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/cms-Admin\", \"gobuster/3.8\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.232.80.157\", \"WordPress/5.7; http://192.168.50.63\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.211.245.17\", \"WordPress/5.7; http://10.100.110.63:80\"]", "p": 0.5}
+{"signature": "[\"DNS\", \"yrxtrk.com\", \"A\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/sort4\", \"gobuster/3.8\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.214.146.157\", \"WooCommerce/10.4.2\"]", "p": 0.5}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.232.95.177\"]", "p": 0.101}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.233.149.68\", \"WordPress/5.7; http://10.100.101.63:80\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/.XHTML\", \"gobuster/3.8\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"025/12/44399706_8e9a84f10a1468ff869a707028dc6e634888bd77.cab\", \"Windows-Update-Agent/10.0.10011.16384 Cl\"]", "p": 0.02}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.254.89.116\"]", "p": 1.0}
+{"signature": "[\"CONN\", \"normal\", [\"0/icmp\", \"134/icmp\", \"135/icmp\"]]", "p": 0.1}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.231.220.108\"]", "p": 0.05}
+{"signature": "[\"CONN\", \"normal\", [\"123/udp\", \"3/icmp\", \"443/tcp\"]]", "p": 0.5}
+{"signature": "[\"CONN\", \"normal\", [\"138/udp\", \"443/tcp\", \"67/udp\"]]", "p": 0.1}
+{"signature": "[\"DNS\", \"wagyu\", \"*\"]", "p": 0.5}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.202.250.255\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"p/postgresql-common/postgresql-client_16+257build1.1_all.deb\", \"Debian APT-HTTP/1.3 (2.8.3)\"]", "p": 0.02}
+{"signature": "[\"DCE_RPC\", \"drsuapi\", 49668]", "p": 0.5}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.236.225.146\"]", "p": 1.0}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.218.179.192\", \"WordPress/5.7; http://10.100.108.63:80\"]", "p": 0.5}
+{"signature": "[\"NTLM\", \"MILK$\", 135]", "p": 0.92}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.255.166.25\", \"WordPress/5.7; http://10.100.117.63:80\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/ekaterinburg\", \"gobuster/3.8\"]", "p": 0.99}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.211.177.190\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.237.21.196\", \"WordPress/5.7; http://192.168.50.63\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.235.194.247\", \"WordPress/5.7; http://10.100.113.63:80\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/alpine/v3.22/community/x86_64/runc-1.3.4-r0.apk\", \"libfetch/2.0\"]", "p": 0.02}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.195.181.141\"]", "p": 0.05}
+{"signature": "[\"DNS\", \"udderstrength.gym\", \"SOA\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.203.175.244\", \"WordPress/5.7; http://10.100.106.63:80\"]", "p": 0.5}
+{"signature": "[\"DNS\", \"amazon-adsystem.com\", \"A\"]", "p": 0.05}
+{"signature": "[\"DNS\", \"media-amazon.com\", \"A\"]", "p": 0.02}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.202.51.104\"]", "p": 0.5}
+{"signature": "[\"DNS\", \"grafana.com\", \"A\"]", "p": 0.05}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.205.203.243\"]", "p": 0.1}
+{"signature": "[\"HTTP\", \"GET\", \"/wp-admin/js/widgets/media-gallery-widget.min.js\", \"Mozilla/5.0 (Macintosh; Intel Mac OS X 1\"]", "p": 0.5}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.255.181.77\"]", "p": 0.77}
+{"signature": "[\"CONN\", \"normal\", [\"135/tcp\", \"389/tcp\"]]", "p": 1.0}
+{"signature": "[\"DNS\", \"akam.net\", \"A\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/AssemblyInfo\", \"gobuster/3.8\"]", "p": 0.97}
+{"signature": "[\"DNS\", \"indexer.manager\", \"A\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/2007\", \"gobuster/3.8\"]", "p": 0.99}
+{"signature": "[\"SSH\", \"SSH-2.0-OpenSSH_10.2\", true]", "p": 0.5}
+{"signature": "[\"DNS\", \"loopme.me\", \"A\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/responsibility\", \"gobuster/3.8\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/wp-includes/js/dist/dom-ready.min.js\", \"Mozilla/5.0 (X11; Linux x86_64) AppleWeb\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/wp-includes/js/backbone.min.js\", \"Mozilla/5.0 (X11; Linux x86_64; rv:144.0\"]", "p": 0.5}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.231.21.253\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.203.0.213\", \"WordPress/5.7; http://10.100.117.63:80\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/FileUpload\", \"gobuster/3.8\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/images/cowpasture.gif\", \"Mozilla/5.0 (X11; Linux x86_64; rv:144.0\"]", "p": 0.02}
+{"signature": "[\"DNS\", \"domino.com\", \"A\"]", "p": 0.226}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.226.59.51\", \"WordPress/5.7; http://10.100.108.63:80\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.206.63.14\", \"WooCommerce/10.4.2\"]", "p": 1.0}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.212.119.200\", \"WordPress/5.7; http://10.100.109.63:80\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"tion-shop/assets/css/fontawesome/webfonts/fa-solid-900.woff2\", \"Mozilla/5.0 (X11; Linux x86_64; rv:128.0\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/wp-includes/js/thickbox/thickbox.css\", \"Mozilla/5.0 (Macintosh; Intel Mac OS X 1\"]", "p": 0.05}
+{"signature": "[\"DNS\", \"TEST\", \"NIMLOC\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.228.78.75\", \"WordPress/5.7; http://10.100.107.63:80\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"universe/n/node-is-arrayish/node-is-arrayish_0.3.2-3_all.deb\", \"Debian APT-HTTP/1.3 (2.8.3) non-interact\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/odnoklassniki\", \"gobuster/3.8\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.193.192.158\", \"WooCommerce/10.4.2\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/contactweb\", \"gobuster/3.8\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/wp-admin/js/user-profile.min.js\", \"Mozilla/5.0 (X11; Linux x86_64; rv:140.0\"]", "p": 0.5}
+{"signature": "[\"DNS\", \"rockpapershotgun.com\", \"HTTPS\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.234.132.86\", \"WordPress/5.7; http://10.100.109.63:80\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"ntu/pool/main/d/dmidecode/dmidecode_3.5-3ubuntu0.1_amd64.deb\", \"Debian APT-HTTP/1.3 (2.7.14)\"]", "p": 0.01}
+{"signature": "[\"DNS\", \"ADMINISTRATOR\", \"NIMLOC\"]", "p": 0.5}
+{"signature": "[\"DNS\", \"indexer.manager\", \"AAAA\"]", "p": 0.05}
+{"signature": "[\"DNS\", \"gnome.org\", \"A\"]", "p": 0.01}
+{"signature": "[\"HTTP\", \"GET\", \"bxml-xpathengine-perl/libxml-xpathengine-perl_0.14-2_all.deb\", \"Debian APT-HTTP/1.3 (2.8.3)\"]", "p": 0.01}
+{"signature": "[\"DNS\", \"6030344103798095467.1408056306962551020\", \"HINFO\"]", "p": 0.88}
+{"signature": "[\"DNS\", \"EDGE\", \"NIMLOC\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/json/10.234.23.153\", \"WordPress/5.7; http://10.100.113.63:80\"]", "p": 0.7}

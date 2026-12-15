@@ -1,0 +1,68 @@
+== quals: 1219 defended hosts (1208 reached by a hostile source) ==
+  flagged: 0 | by 'hit then new admin dsts': 0 | by cross-unit admin: 0
+  cross-unit traffic at all: 2 hosts; internal admin fan-out >= 5: 0 hosts
+== invitationals2: 333 defended hosts (331 reached by a hostile source) ==
+  flagged: 0 | by 'hit then new admin dsts': 0 | by cross-unit admin: 0
+  cross-unit traffic at all: 33 hosts; internal admin fan-out >= 5: 0 hosts
+== invitationals3: 398 defended hosts (394 reached by a hostile source) ==
+  flagged: 0 | by 'hit then new admin dsts': 0 | by cross-unit admin: 0
+  cross-unit traffic at all: 1 hosts; internal admin fan-out >= 5: 0 hosts
+== invitationals4: 610 defended hosts (607 reached by a hostile source) ==
+  flagged: 0 | by 'hit then new admin dsts': 0 | by cross-unit admin: 0
+  cross-unit traffic at all: 1 hosts; internal admin fan-out >= 5: 0 hosts
+== invitationals5: 262 defended hosts (258 reached by a hostile source) ==
+  flagged: 0 | by 'hit then new admin dsts': 0 | by cross-unit admin: 0
+  cross-unit traffic at all: 0 hosts; internal admin fan-out >= 5: 0 hosts
+== invitationals6: 510 defended hosts (462 reached by a hostile source) ==
+  flagged: 0 | by 'hit then new admin dsts': 0 | by cross-unit admin: 0
+  cross-unit traffic at all: 0 hosts; internal admin fan-out >= 5: 0 hosts
+== quals: 120 planted pivot chains ==
+  entry   scope            k=1     k=3    k=10     all
+  known   same-unit       0/10   10/10   10/10     67%
+  known   cross-unit     10/10   10/10   10/10    100%
+  unseen  same-unit       0/10    7/10    6/10     43%
+  unseen  cross-unit     10/10   10/10   10/10    100%
+  overall recall 78% | real defended hosts flagged: 0 of 1305 (0.0%)
+== invitationals2: 104 planted pivot chains ==
+  entry   scope            k=1     k=3    k=10     all
+  known   same-unit       0/10   10/10     n/a     50%
+  known   cross-unit     10/10   10/10   10/10    100%
+  unseen  same-unit       0/10    9/10     0/4     38%
+  unseen  cross-unit     10/10   10/10   10/10    100%
+  overall recall 76% | real defended hosts flagged: 0 of 390 (0.0%)
+== invitationals3: 120 planted pivot chains ==
+  entry   scope            k=1     k=3    k=10     all
+  known   same-unit       0/10   10/10   10/10     67%
+  known   cross-unit     10/10   10/10   10/10    100%
+  unseen  same-unit       0/10    5/10    5/10     33%
+  unseen  cross-unit     10/10   10/10   10/10    100%
+  overall recall 75% | real defended hosts flagged: 0 of 595 (0.0%)
+== invitationals4: 118 planted pivot chains ==
+  entry   scope            k=1     k=3    k=10     all
+  known   same-unit       0/10   10/10     8/8     64%
+  known   cross-unit     10/10   10/10   10/10    100%
+  unseen  same-unit       0/10    7/10    9/10     53%
+  unseen  cross-unit     10/10   10/10   10/10    100%
+  overall recall 80% | real defended hosts flagged: 0 of 672 (0.0%)
+== invitationals5: 100 planted pivot chains ==
+  entry   scope            k=1     k=3    k=10     all
+  known   same-unit       0/10   10/10     n/a     50%
+  known   cross-unit     10/10   10/10   10/10    100%
+  unseen  same-unit       0/10    8/10     n/a     40%
+  unseen  cross-unit     10/10   10/10   10/10    100%
+  overall recall 78% | real defended hosts flagged: 0 of 274 (0.0%)
+== invitationals6: 113 planted pivot chains ==
+  entry   scope            k=1     k=3    k=10     all
+  known   same-unit       0/10   10/10     6/6     62%
+  known   cross-unit     10/10   10/10   10/10    100%
+  unseen  same-unit       0/10    9/10     7/7     59%
+  unseen  cross-unit     10/10   10/10   10/10    100%
+  overall recall 81% | real defended hosts flagged: 0 of 548 (0.0%)
+
+== pooled (event-cluster bootstrap) ==
+  known   same-unit    recall 61% [51%-70%]
+  known   cross-unit   recall 100% [100%-100%]
+  unseen  same-unit    recall 45% [34%-55%]
+  unseen  cross-unit   recall 100% [100%-100%]
+  all                  recall 78% [74%-82%]
+  real defended hosts flagged 0% [0%-0%]

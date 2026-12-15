@@ -1,0 +1,20 @@
+== A3d: production question (A) vs + context paragraph (B), Qwen3.5-4B one-token, five events ==
+
+  event               n cloud+   AUC vs cloud A      B      p  | non-HTTP    n      A      B      p
+  quals             498    473            0.988  0.982  0.130  |            51  0.833  0.782  0.368
+  invitationals2    499    287            0.863  0.863  0.960  |           153  0.841  0.819  0.382
+  invitationals3    500    258            0.793  0.743  0.021  |           175  0.913  0.911  0.951
+  invitationals4    500    310            0.851  0.913  0.001  |           127  0.885  0.862  0.431
+  invitationals6    499    423            0.986  0.986  0.849  |            81  0.818  0.839  0.536
+
+  pooled all       n  2496: AUC vs cloud A 0.916 -> B 0.915 (-0.000), DeLong p = 0.9558   <- PRIMARY (pooled, all cloud-judged signatures)
+  pooled non-HTTP  n   587: AUC vs cloud A 0.874 -> B 0.859 (-0.015), DeLong p = 0.2004
+  B higher in 2 of 5 events (all signatures); non-HTTP: 1 of 5
+  primary decision: not supported (needs pooled p < 0.05 with B higher AND B higher in >= 4 of 5 events)
+
+  secondary — prompt-independent silver rules (B must not lose more than 0.01 AUC):
+    quals            silver n 180 ( 30 pos): AUC A 1.000 B 1.000 p 1.000 OK | benign flagged A 1% B 0%
+    invitationals2   silver n 330 (107 pos): AUC A 0.984 B 0.989 p 0.331 OK | benign flagged A 2% B 0%
+    invitationals3   silver n 279 ( 47 pos): AUC A 0.987 B 0.975 p 0.328 WORSE | benign flagged A 2% B 0%
+    invitationals4   silver n 272 ( 41 pos): AUC A 0.963 B 0.957 p 0.609 OK | benign flagged A 2% B 0%
+    invitationals6   silver n 289 ( 73 pos): AUC A 1.000 B 1.000 p 0.422 OK | benign flagged A 1% B 0%

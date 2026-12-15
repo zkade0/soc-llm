@@ -1,0 +1,153 @@
+== quals: 33 flagged (src, dst, kind) from 7 sources ==
+  by kind: {'dcsync': 29, 'remote-exec': 2, 'zerologon attempt': 2}
+  10.234.234.234   KNOWN RED (netmap)                     {'dcsync': 11, 'zerologon attempt': 1}  -> 11 hosts, 455 calls
+  10.195.58.63     KNOWN RED (netmap)                     {'zerologon attempt': 1}  -> 1 hosts, 212 calls
+  10.193.232.49    not previously known (scoring-engine?) {'dcsync': 2}  -> 2 hosts, 66 calls
+  10.200.3.243     not previously known (scan?)           {'dcsync': 4}  -> 4 hosts, 65 calls
+  10.192.229.37    not previously known (scan?)           {'dcsync': 11}  -> 11 hosts, 11 calls
+  10.194.75.34     attack-tool UA source                  {'remote-exec': 2}  -> 2 hosts, 8 calls
+  10.240.173.65    not previously known (scan?)           {'dcsync': 1}  -> 1 hosts, 1 calls
+== invitationals2: 258 flagged (src, dst, kind) from 15 sources ==
+  by kind: {'zerologon exploited': 91, 'dcsync': 143, 'zerologon attempt': 22, 'remote-exec': 1, 'kerberoast': 1}
+  10.192.102.209   KNOWN RED (netmap)                     {'zerologon exploited': 22, 'dcsync': 23}  -> 26 hosts, 12313 calls
+  10.218.218.218   KNOWN RED (netmap)                     {'dcsync': 20, 'zerologon exploited': 12}  -> 20 hosts, 7525 calls
+  10.219.219.219   not previously known (scoring-engine?) {'dcsync': 8, 'zerologon attempt': 1, 'zerologon exploited': 5}  -> 10 hosts, 5617 calls
+  10.234.234.234   KNOWN RED (netmap)                     {'zerologon exploited': 18, 'zerologon attempt': 1}  -> 19 hosts, 4402 calls
+  10.229.187.223   not previously known (scoring-engine?) {'zerologon exploited': 10, 'dcsync': 24, 'zerologon attempt': 14}  -> 28 hosts, 3773 calls
+  10.199.80.181    not previously known (scoring-engine?) {'zerologon exploited': 4, 'zerologon attempt': 1, 'dcsync': 5}  -> 6 hosts, 3289 calls
+  10.2.1.5         KNOWN RED (netmap)                     {'dcsync': 29, 'zerologon exploited': 4}  -> 29 hosts, 2062 calls
+  10.198.226.78    KNOWN RED (netmap)                     {'zerologon exploited': 7, 'dcsync': 7}  -> 8 hosts, 1795 calls
+  10.235.235.235   KNOWN RED (netmap)                     {'dcsync': 5, 'zerologon exploited': 4}  -> 6 hosts, 744 calls
+  10.217.206.41    not previously known (scoring-engine?) {'zerologon exploited': 2, 'dcsync': 15, 'zerologon attempt': 1}  -> 17 hosts, 648 calls
+  10.205.205.205   not previously known (scoring-engine?) {'zerologon exploited': 3, 'dcsync': 5}  -> 5 hosts, 583 calls
+  10.0.31.18       KNOWN RED (netmap)                     {'dcsync': 1, 'zerologon attempt': 3}  -> 3 hosts, 370 calls
+  10.201.230.164   not previously known (no profile)      {'zerologon attempt': 1}  -> 1 hosts, 276 calls
+  10.194.166.241   not previously known (scan?)           {'dcsync': 1}  -> 1 hosts, 13 calls
+  10.193.4.182     not previously known (normal)          {'remote-exec': 1, 'kerberoast': 1}  -> 1 hosts, 6 calls
+== invitationals3: 122 flagged (src, dst, kind) from 6 sources ==
+  by kind: {'zerologon exploited': 48, 'dcsync': 69, 'remote-exec': 2, 'zerologon attempt': 1, 'admin-share': 2}
+  10.194.93.138    not previously known (scan?)           {'zerologon exploited': 20, 'dcsync': 20}  -> 24 hosts, 14934 calls
+  10.234.234.234   KNOWN RED (netmap)                     {'zerologon exploited': 20, 'dcsync': 21, 'zerologon attempt': 1}  -> 24 hosts, 14477 calls
+  10.213.213.213   KNOWN RED (netmap)                     {'dcsync': 12, 'zerologon exploited': 5}  -> 12 hosts, 6550 calls
+  10.222.222.222   not previously known (scan?)           {'dcsync': 14, 'zerologon exploited': 3}  -> 15 hosts, 2742 calls
+  10.192.70.196    KNOWN RED (netmap)                     {'remote-exec': 2, 'dcsync': 1, 'admin-share': 2}  -> 3 hosts, 144 calls
+  10.223.65.138    not previously known (normal)          {'dcsync': 1}  -> 1 hosts, 136 calls
+== invitationals4: 98 flagged (src, dst, kind) from 58 sources ==
+  by kind: {'dcsync': 96, 'coercion': 1, 'zerologon attempt': 1}
+  10.234.234.234   KNOWN RED (netmap)                     {'dcsync': 18, 'zerologon attempt': 1}  -> 19 hosts, 7852 calls
+  10.254.179.25    KNOWN RED (netmap)                     {'dcsync': 3}  -> 3 hosts, 758 calls
+  10.193.28.3      KNOWN RED (netmap)                     {'dcsync': 3}  -> 3 hosts, 756 calls
+  10.205.200.25    KNOWN RED (netmap)                     {'dcsync': 2}  -> 2 hosts, 508 calls
+  10.195.124.63    not previously known (scan?)           {'dcsync': 2}  -> 2 hosts, 508 calls
+  10.207.202.22    KNOWN RED (netmap)                     {'dcsync': 2}  -> 2 hosts, 506 calls
+  10.251.121.26    KNOWN RED (netmap)                     {'dcsync': 2}  -> 2 hosts, 504 calls
+  10.192.182.39    KNOWN RED (netmap)                     {'dcsync': 2}  -> 2 hosts, 460 calls
+  10.230.139.83    KNOWN RED (netmap)                     {'dcsync': 2}  -> 2 hosts, 386 calls
+  10.194.187.72    KNOWN RED (netmap)                     {'dcsync': 2}  -> 2 hosts, 376 calls
+  10.0.31.17       KNOWN RED (netmap)                     {'dcsync': 3}  -> 3 hosts, 350 calls
+  10.220.232.37    KNOWN RED (netmap)                     {'dcsync': 3}  -> 3 hosts, 290 calls
+  10.249.80.218    KNOWN RED (netmap)                     {'dcsync': 2}  -> 2 hosts, 276 calls
+  10.214.176.174   KNOWN RED (netmap)                     {'dcsync': 2}  -> 2 hosts, 256 calls
+  10.208.51.197    KNOWN RED (netmap)                     {'dcsync': 2}  -> 2 hosts, 256 calls
+  10.215.186.90    KNOWN RED (netmap)                     {'dcsync': 2}  -> 2 hosts, 256 calls
+  10.222.249.63    KNOWN RED (netmap)                     {'dcsync': 2}  -> 2 hosts, 256 calls
+  10.195.34.132    KNOWN RED (netmap)                     {'dcsync': 2}  -> 2 hosts, 256 calls
+  10.193.142.7     KNOWN RED (netmap)                     {'dcsync': 1}  -> 1 hosts, 254 calls
+  10.250.119.215   KNOWN RED (netmap)                     {'dcsync': 1}  -> 1 hosts, 254 calls
+  10.209.131.95    KNOWN RED (netmap)                     {'dcsync': 1}  -> 1 hosts, 254 calls
+  10.227.253.159   KNOWN RED (netmap)                     {'dcsync': 1}  -> 1 hosts, 252 calls
+  10.220.184.123   KNOWN RED (netmap)                     {'dcsync': 1}  -> 1 hosts, 252 calls
+  10.252.81.77     KNOWN RED (netmap)                     {'dcsync': 1}  -> 1 hosts, 252 calls
+  10.249.83.238    KNOWN RED (netmap)                     {'dcsync': 1}  -> 1 hosts, 252 calls
+  10.197.181.115   KNOWN RED (netmap)                     {'dcsync': 1}  -> 1 hosts, 252 calls
+  10.250.98.125    KNOWN RED (netmap)                     {'dcsync': 1}  -> 1 hosts, 252 calls
+  10.238.186.180   KNOWN RED (netmap)                     {'dcsync': 1}  -> 1 hosts, 252 calls
+  10.207.236.14    KNOWN RED (netmap)                     {'dcsync': 1}  -> 1 hosts, 252 calls
+  10.194.20.207    KNOWN RED (netmap)                     {'dcsync': 1}  -> 1 hosts, 252 calls
+  10.235.24.223    KNOWN RED (netmap)                     {'dcsync': 1}  -> 1 hosts, 252 calls
+  10.193.6.11      KNOWN RED (netmap)                     {'dcsync': 1}  -> 1 hosts, 252 calls
+  10.219.42.72     KNOWN RED (netmap)                     {'dcsync': 1}  -> 1 hosts, 252 calls
+  10.233.113.73    KNOWN RED (netmap)                     {'dcsync': 1}  -> 1 hosts, 252 calls
+  10.218.15.240    KNOWN RED (netmap)                     {'dcsync': 1}  -> 1 hosts, 252 calls
+  10.252.100.21    KNOWN RED (netmap)                     {'dcsync': 1}  -> 1 hosts, 252 calls
+  10.215.76.9      KNOWN RED (netmap)                     {'dcsync': 1}  -> 1 hosts, 252 calls
+  10.205.205.115   KNOWN RED (netmap)                     {'dcsync': 1}  -> 1 hosts, 252 calls
+  10.208.251.219   KNOWN RED (netmap)                     {'dcsync': 1}  -> 1 hosts, 252 calls
+  10.211.70.137    KNOWN RED (netmap)                     {'dcsync': 1}  -> 1 hosts, 252 calls
+  10.223.135.110   KNOWN RED (netmap)                     {'dcsync': 1}  -> 1 hosts, 252 calls
+  10.227.171.104   KNOWN RED (netmap)                     {'dcsync': 1}  -> 1 hosts, 252 calls
+  10.238.239.119   KNOWN RED (netmap)                     {'dcsync': 1}  -> 1 hosts, 252 calls
+  10.246.154.227   KNOWN RED (netmap)                     {'dcsync': 1}  -> 1 hosts, 216 calls
+  10.203.44.56     KNOWN RED (netmap)                     {'dcsync': 1}  -> 1 hosts, 196 calls
+  10.192.36.99     KNOWN RED (netmap)                     {'dcsync': 1}  -> 1 hosts, 174 calls
+  10.195.190.103   KNOWN RED (netmap)                     {'dcsync': 1}  -> 1 hosts, 150 calls
+  10.241.134.45    KNOWN RED (netmap)                     {'dcsync': 1}  -> 1 hosts, 122 calls
+  10.199.163.69    KNOWN RED (netmap)                     {'dcsync': 2}  -> 2 hosts, 118 calls
+  10.196.238.126   KNOWN RED (netmap)                     {'dcsync': 1}  -> 1 hosts, 56 calls
+  10.247.88.17     KNOWN RED (netmap)                     {'dcsync': 1}  -> 1 hosts, 50 calls
+  10.197.79.35     KNOWN RED (netmap)                     {'dcsync': 1}  -> 1 hosts, 4 calls
+  10.245.250.200   KNOWN RED (netmap)                     {'dcsync': 1}  -> 1 hosts, 4 calls
+  10.248.158.221   KNOWN RED (netmap)                     {'dcsync': 1}  -> 1 hosts, 4 calls
+  10.221.40.194    KNOWN RED (netmap)                     {'dcsync': 1}  -> 1 hosts, 4 calls
+  10.215.190.195   KNOWN RED (netmap)                     {'dcsync': 1}  -> 1 hosts, 4 calls
+  10.214.15.110    KNOWN RED (netmap)                     {'dcsync': 1}  -> 1 hosts, 4 calls
+  10.197.118.144   not previously known (normal)          {'coercion': 1}  -> 1 hosts, 2 calls
+== invitationals5: 80 flagged (src, dst, kind) from 27 sources ==
+  by kind: {'dcsync': 66, 'zerologon exploited': 14}
+  10.234.234.234   KNOWN RED (netmap)                     {'dcsync': 14, 'zerologon exploited': 10}  -> 14 hosts, 2171 calls
+  10.195.98.204    not previously known (normal)          {'dcsync': 1, 'zerologon exploited': 1}  -> 2 hosts, 1191 calls
+  10.198.82.151    not previously known (normal)          {'dcsync': 3, 'zerologon exploited': 1}  -> 3 hosts, 719 calls
+  10.225.222.123   not previously known (scan?)           {'dcsync': 11, 'zerologon exploited': 1}  -> 11 hosts, 669 calls
+  10.219.52.61     not previously known (scoring-engine?) {'dcsync': 12}  -> 12 hosts, 426 calls
+  10.205.123.12    not previously known (normal)          {'dcsync': 3}  -> 3 hosts, 172 calls
+  10.245.88.136    not previously known (normal)          {'zerologon exploited': 1, 'dcsync': 1}  -> 1 hosts, 116 calls
+  10.212.78.99     not previously known (normal)          {'dcsync': 2}  -> 2 hosts, 68 calls
+  10.220.95.101    not previously known (no profile)      {'dcsync': 1}  -> 1 hosts, 43 calls
+  10.219.105.173   not previously known (normal)          {'dcsync': 1}  -> 1 hosts, 36 calls
+  10.253.10.1      not previously known (no profile)      {'dcsync': 1}  -> 1 hosts, 35 calls
+  10.194.233.233   not previously known (normal)          {'dcsync': 1}  -> 1 hosts, 35 calls
+  10.229.90.253    not previously known (normal)          {'dcsync': 1}  -> 1 hosts, 35 calls
+  10.201.80.110    not previously known (normal)          {'dcsync': 1}  -> 1 hosts, 35 calls
+  10.230.54.180    not previously known (normal)          {'dcsync': 1}  -> 1 hosts, 35 calls
+  10.247.129.91    not previously known (normal)          {'dcsync': 1}  -> 1 hosts, 34 calls
+  10.255.125.215   not previously known (no profile)      {'dcsync': 1}  -> 1 hosts, 34 calls
+  10.192.231.65    not previously known (no profile)      {'dcsync': 1}  -> 1 hosts, 34 calls
+  10.199.195.15    not previously known (normal)          {'dcsync': 1}  -> 1 hosts, 34 calls
+  10.251.60.123    not previously known (normal)          {'dcsync': 1}  -> 1 hosts, 34 calls
+  10.233.3.201     not previously known (normal)          {'dcsync': 1}  -> 1 hosts, 34 calls
+  10.218.9.123     not previously known (normal)          {'dcsync': 1}  -> 1 hosts, 34 calls
+  10.203.198.97    not previously known (normal)          {'dcsync': 1}  -> 1 hosts, 34 calls
+  10.204.34.1      not previously known (normal)          {'dcsync': 1}  -> 1 hosts, 34 calls
+  10.248.223.28    not previously known (normal)          {'dcsync': 1}  -> 1 hosts, 24 calls
+  10.253.103.5     not previously known (normal)          {'dcsync': 1}  -> 1 hosts, 12 calls
+  10.252.83.255    not previously known (normal)          {'dcsync': 1}  -> 1 hosts, 12 calls
+== invitationals6: 49 flagged (src, dst, kind) from 26 sources ==
+  by kind: {'dcsync': 47, 'remote-exec': 1, 'zerologon attempt': 1}
+  10.2.1.5         KNOWN RED (netmap)                     {'dcsync': 1, 'zerologon attempt': 1}  -> 2 hosts, 940 calls
+  10.220.95.101    not previously known (scan?)           {'dcsync': 5}  -> 5 hosts, 794 calls
+  10.218.149.57    not previously known (normal)          {'dcsync': 7}  -> 7 hosts, 690 calls
+  10.251.109.50    not previously known (scan?)           {'dcsync': 3}  -> 3 hosts, 460 calls
+  10.218.9.123     not previously known (scan?)           {'dcsync': 3}  -> 3 hosts, 438 calls
+  10.225.228.182   not previously known (scan?)           {'dcsync': 5}  -> 5 hosts, 366 calls
+  10.251.186.213   not previously known (normal)          {'dcsync': 2}  -> 2 hosts, 226 calls
+  10.210.166.19    not previously known (normal)          {'dcsync': 2}  -> 2 hosts, 220 calls
+  10.255.179.103   not previously known (scan?)           {'dcsync': 2}  -> 2 hosts, 208 calls
+  10.233.146.225   not previously known (scan?)           {'dcsync': 1}  -> 1 hosts, 120 calls
+  10.242.66.17     not previously known (scan?)           {'dcsync': 2}  -> 2 hosts, 114 calls
+  10.215.107.197   not previously known (scan?)           {'dcsync': 1}  -> 1 hosts, 112 calls
+  10.255.125.215   not previously known (scan?)           {'dcsync': 1}  -> 1 hosts, 112 calls
+  10.251.60.123    not previously known (scan?)           {'dcsync': 1}  -> 1 hosts, 110 calls
+  10.211.12.9      not previously known (scan?)           {'dcsync': 1}  -> 1 hosts, 110 calls
+  10.238.152.147   not previously known (scan?)           {'dcsync': 1}  -> 1 hosts, 110 calls
+  10.213.219.161   not previously known (scan?)           {'dcsync': 1}  -> 1 hosts, 110 calls
+  10.215.196.235   not previously known (scan?)           {'dcsync': 1}  -> 1 hosts, 110 calls
+  10.194.233.233   not previously known (scan?)           {'dcsync': 1}  -> 1 hosts, 110 calls
+  10.241.159.115   not previously known (normal)          {'dcsync': 1}  -> 1 hosts, 68 calls
+  10.212.78.99     not previously known (scan?)           {'dcsync': 1}  -> 1 hosts, 46 calls
+  10.218.34.241    not previously known (scan?)           {'dcsync': 1}  -> 1 hosts, 46 calls
+  10.214.175.198   not previously known (scan?)           {'dcsync': 1}  -> 1 hosts, 26 calls
+  10.234.234.234   not previously known (scan?)           {'remote-exec': 1}  -> 1 hosts, 12 calls
+  10.247.183.227   not previously known (scan?)           {'dcsync': 1}  -> 1 hosts, 6 calls
+  10.197.116.47    not previously known (scan?)           {'dcsync': 1}  -> 1 hosts, 4 calls
+
+[exited with code 0]

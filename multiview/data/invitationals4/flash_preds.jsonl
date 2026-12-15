@@ -1,0 +1,500 @@
+{"signature": "[\"HTTP\", \"GET\", \"ervice/files/d4f94e40-0122-4e46-a9af-7881a83fe3c0/pieceshash\", \"Microsoft-Delivery-Optimization/10.0\"]", "p": 0.01}
+{"signature": "[\"SSL\", \"wireshark.org\", 443, null, null, false]", "p": 0.05}
+{"signature": "[\"HTTP\", \"POST\", \"/enter_buff.cgi\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/public/images/menubar/messages.png\", \"Mozilla/5.0 (Macintosh; Intel Mac OS X 1\"]", "p": 0.01}
+{"signature": "[\"HTTP\", \"GET\", \"m/x86_64/os/Packages/p/perl-lib-0.65-512.2.el10_0.x86_64.rpm\", \"libdnf (Rocky Linux 10.0; generic; Linux\"]", "p": 0.0}
+{"signature": "[\"HTTP\", \"GET\", \"/\\\\\\\\\\\\\\\\\\\\\\\\.\\\\\\\\./.\\\\\\\\./.\\\\\\\\./.\\\\\\\\./.\\\\\\\\./.\\\\\\\\./etc/passwd\\\\\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"///////////////././././././etc\\\\passwd/\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"5543935169d7a865c761215dd0397a199362a30370d-filelists.xml.gz\", \"libdnf (CentOS Linux 8; generic; Linux.x\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"///////////////.2e/.2e/.2e/.2e/.2e/.2e/etc/passwd/\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/commoncgi/servlet/CCGIServlet\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.92}
+{"signature": "[\"HTTP\", \"POST\", \"/login\", \"curl/8.14.1\", \"username=pass.word&password=OttoBotNTheW\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/file://\\\\\\\\etc/passwd\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"jBgJrwQU0SLaTFnxS18mOKqd1u7rDcP7qWECEDbgWe2IjdV67dVwtnJ/m9o=\", \"Microsoft-CryptoAPI/10.0\"]", "p": 0.0}
+{"signature": "[\"HTTP\", \"GET\", \"\\\\\\\\\\\\\\\\\\\\\\\\\\\\ .../ .../ .../ .../ .../ .../etc\\\\passwd\\\\x00index.htm\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"-4ed3-9709-80ab4b62cc26.777e99eb-8657-406c-95e3-4d23d1f2e501\", \"Install Service\"]", "p": 0.02}
+{"signature": "[\"DNS\", \"akamai.net\", \"A\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"POST\", \"/api/v1/login\", \"curl/8.14.1\", \"{\\\"user\\\":\\\"driver.error\\\",\\\"password\\\":\\\"expos\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"025/12/44350187_8543e9fab0468430ba54a21b055bfbc2e5113564.cab\", \"Windows-Update-Agent/10.0.10011.16384 Cl\"]", "p": 0.02}
+{"signature": "[\"SSH\", \"SSH-2.0-Go\", null]", "p": 0.12}
+{"signature": "[\"HTTP\", \"GET\", \"/configurations.do\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.88}
+{"signature": "[\"HTTP\", \"GET\", \"/cgi-bin/csLiveSupport.cgi\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.93}
+{"signature": "[\"SSL\", \"creativecdn.com\", 443, null, null, false]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"///////\\\\/..\\\\/..\\\\/..\\\\/..\\\\/..\\\\/..\\\\etc\\\\passwd\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.97}
+{"signature": "[\"DNS\", \"casalemedia.com\", \"A\"]", "p": 0.02}
+{"signature": "[\"DNS\", \"doubleverify.com\", \"A\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/_assets/fonts/Roboto-Medium.woff2\", \"Mozilla/5.0 (X11; Linux x86_64) AppleWeb\"]", "p": 0.03}
+{"signature": "[\"HTTP\", \"GET\", \"/file:////etc/passwd\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/rest/system/status\", \"Mozilla/5.0 (X11; Linux x86_64; rv:137.0\"]", "p": 0.7}
+{"signature": "[\"DNS\", \"googlevideo.com\", \"AAAA\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"POST\", \"/api/v1/signin\", \"curl/8.14.1\", \"{\\\"username\\\":\\\"benny.beamer\\\",\\\"password\\\":\\\"T\"]", "p": 0.01}
+{"signature": "[\"HTTP\", \"POST\", \"/api/v1/login\", \"curl/8.14.1\", \"{\\\"user\\\":\\\"irony.magnet\\\",\\\"password\\\":\\\"eNzUS\"]", "p": 0.84}
+{"signature": "[\"HTTP\", \"GET\", \"025/12/44349506_7dcc98019fbec04cde3de6e874bdeede74f88c6e.cab\", \"Windows-Update-Agent/1450.2510.14022.1 C\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"\\\\\\\\\\\\\\\\\\\\\\\\....//....//....//....//....//....//etc/passwd#vt/test\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"POST\", \"/login\", \"curl/8.14.1\", \"username=turn.signal&password=-amS*)fl#u\"]", "p": 0.96}
+{"signature": "[\"DNS\", \"googlezip.net\", \"A\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"POST\", \"/api/v1/method.callAnon/public-settings:get\", \"Mozilla/5.0 (X11; Linux x86_64) AppleWeb\", \"{\\\"message\\\":\\\"{\\\\\\\"msg\\\\\\\":\\\\\\\"method\\\\\\\",\\\\\\\"id\\\\\\\":\\\\\"]", "p": 0.03}
+{"signature": "[\"SSL\", \"xboxlive.com\", 443, \"ok\", null, false]", "p": 0.03}
+{"signature": "[\"HTTP\", \"GET\", \"//\\\\\\\\\\\\etc/passwd#vt/test\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"//\\\\.2e\\\\.2e\\\\.2e\\\\.2e\\\\.2e\\\\.2e\\\\etc\\\\passwd\\\\x00\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/ubuntu/pool/main/u/usb.ids/usb.ids_2022.04.02-1_all.deb\", \"Debian APT-HTTP/1.3 (2.4.14) non-interac\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/file://etc\\\\passwd/\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/\\\\\\\\\\\\\\\\\\\\\\\\\\\\/..\\\\/..\\\\/..\\\\/..\\\\/..\\\\/..\\\\etc\\\\passwd\\\\x00index.htm\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"dadcf9bc39ec57bf51eb06851cc4f820370fcceb638e7-primary.xml.gz\", \"libdnf (Rocky Linux 10.1; generic; Linux\"]", "p": 0.02}
+{"signature": "[\"CONN\", \"normal\", [\"123/udp\", \"443/tcp\"]]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"025/12/44350831_e44c54eb450a0b55db421c9aca5fa99470c81206.cab\", \"Windows-Update-Agent/10.0.10011.16384 Cl\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"POST\", \"/api/v1/signin\", \"curl/8.14.1\", \"{\\\"username\\\":\\\"taxi.yellow\\\",\\\"password\\\":\\\"[%\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"lseaudio/pulseaudio-utils_15.99.1+dfsg1-1ubuntu2.2_amd64.deb\", \"Debian APT-HTTP/1.3 (2.4.14) non-interac\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"////\\\\../\\\\../\\\\../\\\\../\\\\../\\\\../etc/passwd#vt/test\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"POST\", \"/api/v1/login\", \"curl/8.14.1\", \"{\\\"user\\\":\\\"seat.warmer\\\",\\\"password\\\":\\\"^%mNck\"]", "p": 0.88}
+{"signature": "[\"SSL\", \"doubleverify.com\", 443, null, null, false]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\etc/passwd\\\\x00\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/theme-assets/light/assets/css/theme.css\", \"Mozilla/5.0 (Macintosh; Intel Mac OS X 1\"]", "p": 0.03}
+{"signature": "[\"WEIRD\", \"DNS_Conn_count_too_large\"]", "p": 0.5}
+{"signature": "[\"FTP\", \"root\", 21]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"///////////////etc/passwd\\\\\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"POST\", \"/api/v1/login\", \"curl/8.14.1\", \"{\\\"user\\\":\\\"safety.test\\\",\\\"password\\\":\\\"VipEh$\"]", "p": 0.82}
+{"signature": "[\"SSL\", \"office.net\", 443, \"unable to get local issuer certificate\", null, false]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/cwhp/CSMSDesktop/about.jsp\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.85}
+{"signature": "[\"HTTP\", \"GET\", \"/file://..;/..;/..;/..;/..;/..;/etc/passwd\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.97}
+{"signature": "[\"SSL\", \"azureedge.us\", 443, null, null, false]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"025/12/44350157_7b996a6d342c395a52398b5b1e23e2966c192e19.cab\", \"Windows-Update-Agent/10.0.10011.16384 Cl\"]", "p": 0.04}
+{"signature": "[\"HTTP\", \"GET\", \"/api/v1/buckets/backups/objects\", \"Mozilla/5.0 (X11; Linux x86_64; rv:145.0\"]", "p": 0.94}
+{"signature": "[\"HTTP\", \"GET\", \"WVxDlQQUTiJUIBiV5uNu5g/6+rkS7QYXjzkCEAUZZSZEml49Gjh0j13P68w=\", \"Microsoft-CryptoAPI/10.0\"]", "p": 0.0}
+{"signature": "[\"HTTP\", \"GET\", \"/about/\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/css/site.css\", \"Mozilla/5.0 (X11; Linux x86_64; rv:140.0\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/default.asp \", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.78}
+{"signature": "[\"HTTP\", \"GET\", \"a4830cb5379c75dde562b82d9cb2d7eee523c566dc793e7be07a85e0.css\", \"Mozilla/5.0 (Macintosh; Intel Mac OS X 1\"]", "p": 0.03}
+{"signature": "[\"HTTP\", \"GET\", \"//////..\\\\../..\\\\../..\\\\../..\\\\../..\\\\../..\\\\../etc\\\\passwd#vt/test\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.93}
+{"signature": "[\"PROTO-MISMATCH\", \"SSL\", \"10.100.100.25:5985\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"POST\", \"/wp-admin/admin-ajax.php\", \"Mozilla/5.0 (Macintosh; Intel Mac OS X 1\", \"data[wp-refresh-metabox-loader-nonces][p\"]", "p": 0.03}
+{"signature": "[\"DNS\", \"cookielaw.org\", \"AAAA\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"POST\", \"/\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\", \"volatile.authentication_failed=true&vola\"]", "p": 0.95}
+{"signature": "[\"HTTP\", \"GET\", \"/// .../ .../ .../ .../ .../ .../etc\\\\passwd#vt/test\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\..\\\\..\\\\..\\\\a\\\\..\\\\..\\\\..\\\\etc/passwd\\\\x00\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.98}
+{"signature": "[\"PROTO-MISMATCH\", \"LDAP_TCP\", \"10.100.101.25:389\"]", "p": 0.5}
+{"signature": "[\"RDP\", \"otto.part\", 3389]", "p": 0.72}
+{"signature": "[\"DNS\", \"impactradius-event.com\", \"A\"]", "p": 0.05}
+{"signature": "[\"DNS\", \"cardcritics.com\", \"A\"]", "p": 0.03}
+{"signature": "[\"HTTP\", \"GET\", \"/static/media/Inter-Regular.c8ba52b05a9ef10f4758.woff2\", \"Mozilla/5.0 (X11; Linux x86_64) AppleWeb\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/shop/normal_html.cgi\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"POST\", \"/cgi-bin/classifieds/classifieds.cgi\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.96}
+{"signature": "[\"NOTICE\", \"SSL::Invalid_Server_Cert\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"POST\", \"/api/v1/login\", \"curl/8.14.1\", \"{\\\"user\\\":\\\"not.a.robot\\\",\\\"password\\\":\\\"ElvisH\"]", "p": 0.78}
+{"signature": "[\"HTTP\", \"GET\", \"/cgi-bin/day5datacopier.cgi\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.93}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.100.140.88\"]", "p": 0.82}
+{"signature": "[\"HTTP\", \"GET\", \"/cgi-bin/photo/manage.cgi\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.92}
+{"signature": "[\"CONN\", \"normal\", [\"137/udp\"]]", "p": 0.5}
+{"signature": "[\"DNS\", \"userpilot.io\", \"A\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"025/12/44352745_df9617dbcfff6cacd05967516ebaf6923753acfd.cab\", \"Windows-Update-Agent/10.0.10011.16384 Cl\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"tu/pool/universe/o/opensc/opensc_0.22.0-1ubuntu2.1_amd64.deb\", \"Debian APT-HTTP/1.3 (2.4.14) non-interac\"]", "p": 0.02}
+{"signature": "[\"DNS\", \"sigpwny.net\", \"A\"]", "p": 0.82}
+{"signature": "[\"HTTP\", \"GET\", \"//\\\\..%5f..%5f..%5f..%5f..%5f..%5fetc\\\\passwd\\\\\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"POST\", \"/cgi-bin/pbcgi.cgi\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.9}
+{"signature": "[\"HTTP\", \"GET\", \"c0\\\\xae\\\\xc0\\\\xae/\\\\xc0\\\\xae\\\\xc0\\\\xae/\\\\xc0\\\\xae\\\\xc0\\\\xae/etc/passwd/\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.97}
+{"signature": "[\"DNS\", \"t.co\", \"A\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"rvice//files/9178fd29-69be-4b50-979e-414bf7189dbf/pieceshash\", \"Microsoft-Delivery-Optimization/10.1\"]", "p": 0.01}
+{"signature": "[\"SSL\", \"s-microsoft.com\", 443, null, null, false]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"tu/pool/main/libe/libexif/libexif12_0.6.24-1build1_amd64.deb\", \"Debian APT-HTTP/1.3 (2.4.14) non-interac\"]", "p": 0.01}
+{"signature": "[\"SSH\", \"SSH-2.0-TenableRocks\", null]", "p": 0.93}
+{"signature": "[\"HTTP\", \"GET\", \"libwww-robotrules-perl/libwww-robotrules-perl_6.02-1_all.deb\", \"Debian APT-HTTP/1.3 (2.4.14) non-interac\"]", "p": 0.0}
+{"signature": "[\"HTTP\", \"GET\", \"rvice//files/efbe8694-58ff-42c1-b94e-7996799650fc/pieceshash\", \"Microsoft-Delivery-Optimization/10.1\"]", "p": 0.01}
+{"signature": "[\"HTTP\", \"GET\", \".....\\\\\\\\.....\\\\\\\\.....\\\\\\\\.....\\\\\\\\.....\\\\\\\\.....\\\\\\\\etc\\\\passwd#vt/test\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"POST\", \"/cgi-bin/tigvote.cgi\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.95}
+{"signature": "[\"HTTP\", \"GET\", \"/....\\\\\\\\....\\\\\\\\....\\\\\\\\....\\\\\\\\....\\\\\\\\....\\\\\\\\etc\\\\passwd\\\\x00\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"POST\", \"/api/v1/signin\", \"curl/8.14.1\", \"{\\\"username\\\":\\\"chevy.nova\\\",\\\"password\\\":\\\"T\\\",\"]", "p": 0.5}
+{"signature": "[\"CONN\", \"normal\", [\"22/tcp\", \"3/icmp\", \"443/tcp\"]]", "p": 0.2}
+{"signature": "[\"HTTP\", \"GET\", \"/images/logo/logo_dark.svg\", \"Mozilla/5.0 (Windows NT 10.0; Win64; x64\"]", "p": 0.03}
+{"signature": "[\"HTTP\", \"POST\", \"/public/login\", \"Mozilla/5.0 (X11; Linux x86_64) AppleWeb\", \"csrf_ospos_vN=T (SELECT CHAR(N)||CHAR(N)\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/cgi-bin/FormMail.cgi\", \"() { ignored; }; echo Content-Type: text\"]", "p": 0.99}
+{"signature": "[\"SSL\", \"zendesk.com\", 443, null, null, false]", "p": 0.12}
+{"signature": "[\"HTTP\", \"POST\", \"/wp-login.php\", \"curl/8.14.1\", \"log=seat.warmer&pwd=T &&wp-submit=Log In\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"POST\", \"/login\", \"curl/8.14.1\", \"username=chrome.rim&password=T!@#$!#\"]", "p": 0.9}
+{"signature": "[\"HTTP\", \"POST\", \"/login\", \"curl/8.14.1\", \"username=danica.drive&password=Hazel-Blu\"]", "p": 0.95}
+{"signature": "[\"HTTP\", \"GET\", \"/certsrv/certnew.cer\", \"curl/8.14.1\"]", "p": 0.82}
+{"signature": "[\"SSL\", \"google-analytics.com\", 443, null, null, false]", "p": 0.03}
+{"signature": "[\"KERBEROS\", \"AS\", 49669]", "p": 0.85}
+{"signature": "[\"HTTP\", \"POST\", \"/public/login\", \"Mozilla/5.0 (X11; Linux x86_64) AppleWeb\", \"csrf_ospos_vN=T\\\") AND (SELECT (CASE WHEN\"]", "p": 0.97}
+{"signature": "[\"DNS\", \"microsoftapp.net\", \"HTTPS\"]", "p": 0.02}
+{"signature": "[\"FTP\", \"admin\", 21]", "p": 0.25}
+{"signature": "[\"HTTP\", \"GET\", \"/main/p/pipewire/libpipewire-0.3-0_0.3.48-1ubuntu3_amd64.deb\", \"Debian APT-HTTP/1.3 (2.4.14) non-interac\"]", "p": 0.01}
+{"signature": "[\"SSL\", \"eu-1-id5-sync.com\", 443, null, null, false]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"025/12/44351527_63e925ebd282955062b81f3dd664045971435603.cab\", \"Windows-Update-Agent/1450.2510.14022.1 C\"]", "p": 0.02}
+{"signature": "[\"DNS\", \"discord.com\", \"HTTPS\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"///////..%5f..%5f..%5f..%5f..%5f..%5fetc/passwd#vt/test\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"//\\\\..\\\\..\\\\..\\\\a\\\\..\\\\..\\\\..\\\\etc\\\\passwd\\\\x00\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/avatar/meme.car\", \"Mozilla/5.0 (Windows NT 10.0; Win64; x64\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"POST\", \"/login\", \"curl/8.14.1\", \"username=giga.chad&password=BGJawlineN!\"]", "p": 0.9}
+{"signature": "[\"CONN\", \"normal\", [\"130/icmp\"]]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/_assets/css/app.2144b7acef37b4a5cc2e.css\", \"Mozilla/5.0 (Windows NT 10.0; Win64; x64\"]", "p": 0.01}
+{"signature": "[\"HTTP\", \"POST\", \"/public/login\", \"Mozilla/5.0 (X11; Linux x86_64) AppleWeb\", \"csrf_ospos_vN=T\\\"))) PROCEDURE ANALYSE(EX\"]", "p": 0.99}
+{"signature": "[\"CONN\", \"normal\", [\"3389/udp\"]]", "p": 0.5}
+{"signature": "[\"NOTICE\", \"SSH::Password_Guessing\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"buntu/pool/main/x/xorg-docs/xorg-docs-core_1.7.1-1.2_all.deb\", \"Debian APT-HTTP/1.3 (2.4.14) non-interac\"]", "p": 0.01}
+{"signature": "[\"HTTP\", \"GET\", \"n/libn/libnotify/libnotify4_0.7.9-3ubuntu5.22.04.1_amd64.deb\", \"Debian APT-HTTP/1.3 (2.4.14) non-interac\"]", "p": 0.0}
+{"signature": "[\"HTTP\", \"GET\", \"/file://\\\\etc/passwd\\\\x00index.htm\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.97}
+{"signature": "[\"DNS\", \"geeksforgeeks.org\", \"HTTPS\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/cgi-bin/help.cgi\", \"() { ignored; }; echo Content-Type: text\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/cgi-bin/add_ftp.cgi\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.95}
+{"signature": "[\"HTTP\", \"GET\", \"025/12/44351483_dd45872f2143bd75f9dbfaa4754f03c2aa25f557.cab\", \"Windows-Update-Agent/1450.2510.14022.1 C\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/apple-touch-icon.png\", \"Mozilla/5.0 (X11; Linux x86_64; rv:145.0\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/pool/main/libx/libxcb/libxcb-shape0_1.14-3ubuntu3_amd64.deb\", \"Debian APT-HTTP/1.3 (2.4.14) non-interac\"]", "p": 0.01}
+{"signature": "[\"HTTP\", \"GET\", \"/syncthing/core/basenameFilter.js\", \"Mozilla/5.0 (Macintosh; Intel Mac OS X 1\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"POST\", \"/process_bug.cgi\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.92}
+{"signature": "[\"HTTP\", \"GET\", \"/..%5f..%5f..%5f..%5f..%5f..%5fetc/passwd\\\\\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.97}
+{"signature": "[\"SSL\", \"adform.net\", 443, null, null, false]", "p": 0.08}
+{"signature": "[\"HTTP\", \"GET\", \"WMm7iQQUaDfg67Y7+F8Rhvv+YXsIiGX0TkICEA2FqeNSXmQAFhubn6LE0mw=\", \"Microsoft-CryptoAPI/10.0\"]", "p": 0.01}
+{"signature": "[\"LDAP_SEARCH\", \"None\", 389]", "p": 0.08}
+{"signature": "[\"HTTP\", \"GET\", \"///////////////2e2e\\\\2e2e\\\\2e2e\\\\2e2e\\\\2e2e\\\\2e2e\\\\etc/passwd/\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"//////....//....//....//....//....//....//etc\\\\passwd#vt/test\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"POST\", \"/public/login\", \"Mozilla/5.0 (X11; Linux x86_64) AppleWeb\", \"csrf_ospos_vN=T' AND N=BENCHMARK(N,MDN(N\"]", "p": 0.99}
+{"signature": "[\"SSL\", \"eppo.cloud\", 443, null, null, false]", "p": 0.07}
+{"signature": "[\"HTTP\", \"GET\", \"in/p/pango1.0/libpangoxft-1.0-0_1.50.6+ds-2ubuntu1_amd64.deb\", \"Debian APT-HTTP/1.3 (2.4.14) non-interac\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"025/12/44352703_edd402f772452b8aeacf6e0a50d131023b190dd6.cab\", \"Windows-Update-Agent/1450.2510.14022.1 C\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"///////..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\etc/passwd\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/tables_config/hosts_list.json\", \"Mozilla/5.0 (X11; Linux x86_64; rv:145.0\"]", "p": 0.62}
+{"signature": "[\"HTTP\", \"GET\", \"/wp-includes/js/jquery/jquery.min.js\", \"Mozilla/5.0 (X11; Linux x86_64; rv:145.0\"]", "p": 0.03}
+{"signature": "[\"HTTP\", \"GET\", \"/tasktracker.jsp\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.99}
+{"signature": "[\"DNS\", \"ad.gt\", \"A\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"POST\", \"/api/v1/login\", \"curl/8.14.1\", \"{\\\"user\\\":\\\"benny.beamer\\\",\\\"password\\\":\\\"NaNFL\"]", "p": 0.82}
+{"signature": "[\"HTTP\", \"GET\", \"/vendor/angular/angular-translate-loader-static-files.js\", \"Mozilla/5.0 (Macintosh; Intel Mac OS X 1\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"////.\\\\x00.\\\\.\\\\x00.\\\\.\\\\x00.\\\\.\\\\x00.\\\\.\\\\x00.\\\\.\\\\x00.\\\\etc\\\\passwd\\\\x00\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.97}
+{"signature": "[\"FTP\", \"anonymous\", 21]", "p": 0.3}
+{"signature": "[\"SSL\", \"cicku.me\", 443, null, null, false]", "p": 0.08}
+{"signature": "[\"HTTP\", \"GET\", \"//\\\\.%2e\\\\.%2e\\\\.%2e\\\\.%2e\\\\.%2e\\\\.%2e\\\\etc/passwd\\\\x00\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.96}
+{"signature": "[\"WEIRD\", \"QUIC_spurious_short_header_packet_threshold_crossed\"]", "p": 0.03}
+{"signature": "[\"HTTP\", \"GET\", \"/file://.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/etc/passwd#vt/test\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.93}
+{"signature": "[\"HTTP\", \"GET\", \"/\\\\\\\\\\\\\\\\\\\\\\\\../../../../../../etc/passwd\\\\\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/\\\\\\\\\\\\\\\\\\\\\\\\///etc/passwd\\\\x00index.htm\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/file://///etc/passwd\\\\\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.99}
+{"signature": "[\"FILE\", \"application/soap+xml\", \"HTTP\"]", "p": 0.5}
+{"signature": "[\"FILE\", \"application/vnd.ms-cab-compressed\", \"HTTP\"]", "p": 0.25}
+{"signature": "[\"CONN\", \"port-scan\", \"10.0.31.17\"]", "p": 0.98}
+{"signature": "[\"DNS\", \"launchpad.net\", \"A\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/////////////// ../ ../ ../ ../ ../ ../etc\\\\passwd/\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"POST\", \"/wp-login.php\", \"curl/8.14.1\", \"log=N.notfound&pwd=T!@#$!#&wp-submit=Log\"]", "p": 0.95}
+{"signature": "[\"HTTP\", \"GET\", \"e%5f%2e%2e%5f%2e%2e%5f%2e%2e%5f%2e%2e%5f%2e%2e%5fetc\\\\passwd\\\\\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.93}
+{"signature": "[\"HTTP\", \"GET\", \"/syncthing/settings/settingsModalView.html\", \"Mozilla/5.0 (Macintosh; Intel Mac OS X 1\"]", "p": 0.5}
+{"signature": "[\"DNS\", \"crazyegg.com\", \"A\"]", "p": 0.02}
+{"signature": "[\"PROTO-MISMATCH\", \"SSL\", \"10.100.100.12:80\"]", "p": 0.25}
+{"signature": "[\"HTTP\", \"GET\", \"/home.asp\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.92}
+{"signature": "[\"HTTP\", \"GET\", \"/syncthing/core/httpErrorDialogView.html\", \"Mozilla/5.0 (Windows NT 10.0; Win64; x64\"]", "p": 0.15}
+{"signature": "[\"HTTP\", \"GET\", \"/\\\\\\\\\\\\\\\\\\\\\\\\..;\\\\..;\\\\..;\\\\..;\\\\..;\\\\..;\\\\etc/passwd\\\\x00index.htm\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.95}
+{"signature": "[\"HTTP\", \"GET\", \"/file://....\\\\\\\\....\\\\\\\\....\\\\\\\\....\\\\\\\\....\\\\\\\\....\\\\\\\\etc\\\\passwd/\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.98}
+{"signature": "[\"SSL\", \"office.com\", 443, null, null, false]", "p": 0.03}
+{"signature": "[\"HTTP\", \"POST\", \"/login\", \"curl/8.14.1\", \"username=turn.signal&password=HNz%Q&*Ndk\"]", "p": 0.88}
+{"signature": "[\"HTTP\", \"POST\", \"/public/login\", \"Mozilla/5.0 (Windows NT 10.0; Win64; x64\", \"csrf_ospos_vN=T&username=Admin&password=\"]", "p": 0.98}
+{"signature": "[\"FILE\", \"application/x-executable\", \"HTTP\"]", "p": 0.94}
+{"signature": "[\"HTTP\", \"POST\", \"/api/v1/login\", \"curl/8.14.1\", \"{\\\"user\\\":\\\"mustang.sally\\\",\\\"password\\\":\\\"Elvi\"]", "p": 0.92}
+{"signature": "[\"HTTP\", \"GET\", \"/web-determinations/\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.5}
+{"signature": "[\"DNS\", \"adte.com\", \"A\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/.\\\\x00.../.\\\\x00.../.\\\\x00.../.\\\\x00.../etc/passwd\\\\x00index.htm\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.99}
+{"signature": "[\"CONN\", \"port-scan\", \"10.234.234.234\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"POST\", \"/public/login\", \"Mozilla/5.0 (X11; Linux x86_64) AppleWeb\", \"csrf_ospos_vN=T') AND CASE WHEN N=N THEN\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/\\\\\\\\\\\\etc/passwd/\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/file://.../.../.../.../.../.../etc\\\\passwd\\\\\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"POST\", \"/cgi-bin/magiccard.cgi\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.9}
+{"signature": "[\"HTTP\", \"GET\", \"/wp-content/themes/automobile-hub/assets/js/bootstrap.js\", \"Mozilla/5.0 (Windows NT 10.0; Win64; x64\"]", "p": 0.1}
+{"signature": "[\"HTTP\", \"POST\", \"/cgi-bin/printenv\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.95}
+{"signature": "[\"HTTP\", \"GET\", \"/file://..;/..;/..;/..;/..;/..;/etc/passwd\\\\x00index.htm\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/\\\\\\\\etc\\\\passwd\\\\x00index.htm\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.98}
+{"signature": "[\"DNS\", \"mozilla.net\", \"A\"]", "p": 0.02}
+{"signature": "[\"CONN\", \"port-scan\", \"10.197.118.144\"]", "p": 0.98}
+{"signature": "[\"DNS\", \"lijit.com\", \"A\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"POST\", \"/api/v1/signin\", \"curl/8.14.1\", \"{\\\"username\\\":\\\"drift.king\\\",\\\"password\\\":\\\"Wps\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"POST\", \"/sockjs/750/txksgss4/xhr\", \"Mozilla/5.0 (X11; Linux x86_64; rv:143.0\"]", "p": 0.5}
+{"signature": "[\"DCE_RPC\", \"drsuapi\", 58730]", "p": 0.9}
+{"signature": "[\"HTTP\", \"GET\", \"/cgi-bin/mailit.pl\", \"() { ignored; }; echo Content-Type: text\"]", "p": 0.98}
+{"signature": "[\"NOTICE\", \"Weird::Activity\"]", "p": 0.2}
+{"signature": "[\"HTTP\", \"GET\", \"/cgi-bin/lastlines.cgi\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.94}
+{"signature": "[\"HTTP\", \"POST\", \"/api/v1/signin\", \"curl/8.14.1\", \"{\\\"username\\\":\\\"rusty.bolt\\\",\\\"password\\\":\\\"SNu\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/\\\\\\\\\\\\\\\\\\\\\\\\\\\\etc/passwd/\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/////etc/passwd\\\\\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"POST\", \"/login\", \"curl/8.14.1\", \"username=eliza.turing&password=SecretAdd\"]", "p": 0.86}
+{"signature": "[\"HTTP\", \"GET\", \"///////////////././././././etc/passwd\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/SiteScope/\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.9}
+{"signature": "[\"HTTP\", \"POST\", \"/wp-login.php\", \"curl/8.14.1\", \"log=taxi.yellow&pwd=[%nYFlNfqbF<z$lNgN=i\"]", "p": 0.92}
+{"signature": "[\"DNS\", \"fb-t-msedge.net\", \"HTTPS\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"POST\", \"/wp-login.php\", \"curl/8.14.1\", \"log=taxi.yellow&pwd=nyc-cab-ride-N&wp-su\"]", "p": 0.9}
+{"signature": "[\"HTTP\", \"GET\", \"/\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\/etc\\\\passwd#vt/test\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"POST\", \"/api/v1/signin\", \"curl/8.14.1\", \"{\\\"username\\\":\\\"otto.mated\\\",\\\"password\\\":\\\"mea\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/public/dist/bootswatch-5/simplex/bootstrap.min.css\", \"Mozilla/5.0 (X11; Linux x86_64; rv:145.0\"]", "p": 0.03}
+{"signature": "[\"HTTP\", \"POST\", \"/sockjs/118/gog1ntwj/jsonp_send\", \"Mozilla/5.0 (Windows NT 10.0; Win64; x64\", \"d=[\\\"{\\\\\\\"msg\\\\\\\":\\\\\\\"sub\\\\\\\",\\\\\\\"id\\\\\\\":\\\\\\\"T\\\\\\\",\\\\\\\"name\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\..\\\\../..\\\\../..\\\\../..\\\\../..\\\\../..\\\\../etc\\\\passwd\\\\x00\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.92}
+{"signature": "[\"HTTP\", \"POST\", \"/wp-login.php\", \"curl/8.14.1\", \"log=giga.chad&pwd=T@&wp-submit=Log In&re\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"//\\\\///etc\\\\passwd\\\\x00\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/admin\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.88}
+{"signature": "[\"HTTP\", \"GET\", \"/msdownload/update/v3/static/trustedr/en/pinrulesstl.cab\", \"Microsoft-CryptoAPI/10.0\"]", "p": 0.02}
+{"signature": "[\"DNS\", \"elastic.co\", \"SRV\"]", "p": 0.03}
+{"signature": "[\"HTTP\", \"POST\", \"/wp-login.php\", \"curl/8.14.1\", \"log=eliza.turing&pwd=T&wp-submit=Log In&\"]", "p": 0.3}
+{"signature": "[\"HTTP\", \"GET\", \"/\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\etc\\\\passwd\\\\\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/\\\\\\\\\\\\\\\\\\\\\\\\.\\\\\\\\./.\\\\\\\\./.\\\\\\\\./.\\\\\\\\./.\\\\\\\\./.\\\\\\\\./etc\\\\passwd\\\\x00\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"file://.\\\\x00.\\\\.\\\\x00.\\\\.\\\\x00.\\\\.\\\\x00.\\\\.\\\\x00.\\\\.\\\\x00.\\\\etc/passwd/\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.97}
+{"signature": "[\"DNS\", \"discordapp.com\", \"AAAA\"]", "p": 0.15}
+{"signature": "[\"HTTP\", \"GET\", \"///..%5f..%5f..%5f..%5f..%5f..%5fetc\\\\passwd#vt/test\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.97}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.204.239.15\"]", "p": 0.95}
+{"signature": "[\"NTLM\", \"None\", 49667]", "p": 0.82}
+{"signature": "[\"HTTP\", \"POST\", \"/cgi-bin/photo/protected/manage.cgi\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"025/12/44351482_4708a579eae6a101fb570ad02a1d65c29f681433.cab\", \"Windows-Update-Agent/1450.2510.14022.1 C\"]", "p": 0.02}
+{"signature": "[\"SSH\", \"SSH-2.0-Go\", false]", "p": 0.5}
+{"signature": "[\"DNS\", \"mindev.org\", \"A\"]", "p": 0.12}
+{"signature": "[\"HTTP\", \"POST\", \"/public/login\", \"Mozilla/5.0 (X11; Linux x86_64) AppleWeb\", \"csrf_ospos_vN=-N') OR CASE WHEN N=N THEN\"]", "p": 0.99}
+{"signature": "[\"DCE_RPC\", \"drsuapi\", 62253]", "p": 0.92}
+{"signature": "[\"HTTP\", \"GET\", \"/alpine/v3.22/main/x86_64/python3-3.12.12-r0.apk\", \"libfetch/2.0\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"niverse/t/tango-icon-theme/tango-icon-theme_0.8.90-8_all.deb\", \"Debian APT-HTTP/1.3 (2.4.14) non-interac\"]", "p": 0.05}
+{"signature": "[\"DNS\", \"comodoca.com\", \"A\"]", "p": 0.02}
+{"signature": "[\"DCE_RPC\", \"netlogon\", 49669]", "p": 0.82}
+{"signature": "[\"HTTP\", \"GET\", \"/cgi-bin/ncbook/book.cgi\", \"() { _; } >_[$($())] { echo Content-Type\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/pool/main/libx/libxcb/libxcb-dri2-0_1.14-3ubuntu3_amd64.deb\", \"Debian APT-HTTP/1.3 (2.4.14) non-interac\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"POST\", \"/api/v1/login\", \"curl/8.14.1\", \"{\\\"user\\\":\\\"hybrid.lol\\\",\\\"password\\\":\\\"WzpNN?j\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"ervice/files/8dea8123-fd8f-492c-9c2d-7cdfab740447/pieceshash\", \"Microsoft-Delivery-Optimization/10.0\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/api/v1/buckets/backups/versioning\", \"Mozilla/5.0 (X11; Linux x86_64) AppleWeb\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\..\\\\..\\\\..\\\\a\\\\..\\\\..\\\\..\\\\etc\\\\passwd#vt/test\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.99}
+{"signature": "[\"DNS\", \"mb-cosmos.com\", \"A\"]", "p": 0.08}
+{"signature": "[\"HTTP\", \"GET\", \"/../../../../../../../../../../../../etc/passwd\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"POST\", \"/api/v1/method.call/license:isEnterprise\", \"Mozilla/5.0 (Macintosh; Intel Mac OS X 1\", \"{\\\"message\\\":\\\"{\\\\\\\"msg\\\\\\\":\\\\\\\"method\\\\\\\",\\\\\\\"id\\\\\\\":\\\\\"]", "p": 0.5}
+{"signature": "[\"DNS\", \"cnn.com\", \"A\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"POST\", \"/cgi-bin/nph-test.cgi\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/file://.../.../.../.../.../.../etc\\\\passwd\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/\\\\\\\\\\\\\\\\\\\\\\\\///etc/passwd\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"POST\", \"/api/v1/signin\", \"curl/8.14.1\", \"{\\\"username\\\":\\\"meme.car\\\",\\\"password\\\":\\\"T!@#$\"]", "p": 0.03}
+{"signature": "[\"HTTP\", \"GET\", \"b4589208-v2-x64_c7af21cdf923f050a3dc8e7924c0245ee651da56.cab\", \"Microsoft-Delivery-Optimization/10.0\"]", "p": 0.0}
+{"signature": "[\"HTTP\", \"GET\", \"/file://.\\\\.\\\\.\\\\.\\\\.\\\\.\\\\etc/passwd\\\\\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.98}
+{"signature": "[\"SMTP\", \"superduty.auto.auto\", 25]", "p": 0.82}
+{"signature": "[\"HTTP\", \"GET\", \"/new\", \"curl/8.14.1\"]", "p": 0.05}
+{"signature": "[\"SSH\", \"SSH-2.0-OpenSSH_10.2p1 Debian-2\", null]", "p": 0.12}
+{"signature": "[\"HTTP\", \"GET\", \"/usage/\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.72}
+{"signature": "[\"HTTP\", \"POST\", \"/api/v1/login\", \"curl/8.14.1\", \"{\\\"user\\\":\\\"speed.limiter\\\",\\\"password\\\":\\\"Ridi\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"025/12/44352088_97b4c74e3da74ef74e5d10360fac5250e6f9f72c.cab\", \"Windows-Update-Agent/10.0.10011.16384 Cl\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/gwadmin-console/login.jsp\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.94}
+{"signature": "[\"HTTP\", \"GET\", \"025/12/44349505_973b7d20c22f7cd6591641f4f4f8d406f81de57a.cab\", \"Windows-Update-Agent/1450.2510.14022.1 C\"]", "p": 0.03}
+{"signature": "[\"HTTP\", \"GET\", \"/lua/hosts_stats.lua\", \"Mozilla/5.0 (X11; Linux x86_64; rv:145.0\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"POST\", \"/api/v1/signin\", \"curl/8.14.1\", \"{\\\"username\\\":\\\"hybrid.lol\\\",\\\"password\\\":\\\"Ott\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"///////..%5c..%5c..%5c..%5c..%5c..%5cetc/passwd\\\\x00index.htm\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"025/12/44349465_57ca693e8ebce1cc3c4c43c9832926f58957301e.cab\", \"Windows-Update-Agent/1450.2510.14022.1 C\"]", "p": 0.03}
+{"signature": "[\"HTTP\", \"POST\", \"/public/login\", \"Mozilla/5.0 (X11; Linux x86_64) AppleWeb\", \"csrf_ospos_vN=T\\\") OR N=(SELECT COUNT(*) \"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/..;/..;/..;/..;/..;/..;/etc\\\\passwd/\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"POST\", \"/public/login\", \"Mozilla/5.0 (X11; Linux x86_64) AppleWeb\", \"csrf_ospos_vN=T&username=-N' OR CASE WHE\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/api2/Localization/SolarWinds.Orion.SamAppOptics.Strings.dll\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.95}
+{"signature": "[\"HTTP\", \"POST\", \"/login\", \"curl/8.14.1\", \"username=turn.signal&password=T\"]", "p": 0.82}
+{"signature": "[\"DNS\", \"googleadservices.com\", \"HTTPS\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"POST\", \"/api/v1/signin\", \"curl/8.14.1\", \"{\\\"username\\\":\\\"otto.pilot\\\",\\\"password\\\":\\\"T@\\\"\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"0e\\\\xff\\\\x0e/\\\\xff\\\\x0e\\\\xff\\\\x0e/\\\\xff\\\\x0e\\\\xff\\\\x0e/windows/win.ini\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/vendor/jquery/jquery-2.2.2.js\", \"Mozilla/5.0 (Windows NT 10.0; Win64; x64\"]", "p": 0.01}
+{"signature": "[\"HTTP\", \"GET\", \"xR5XtQQUs9tIpPmhxdiuNkHMEWNpYim8S8YCEAsA6S1NbXMfyjBZx8seGIY=\", \"Microsoft-CryptoAPI/10.0\"]", "p": 0.0}
+{"signature": "[\"HTTP\", \"GET\", \"025/12/44352749_57c66e29726be4e0fe443d8585017cfca1f9834e.cab\", \"Windows-Update-Agent/1450.2510.14022.1 C\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/2e2e\\\\2e2e\\\\2e2e\\\\2e2e\\\\2e2e\\\\2e2e\\\\etc/passwd\\\\\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.97}
+{"signature": "[\"DNS\", \"deepseek.com\", \"HTTPS\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"POST\", \"/api/v1/login\", \"curl/8.14.1\", \"{\\\"user\\\":\\\"last.place\\\",\\\"password\\\":\\\"OttoBot\"]", "p": 0.88}
+{"signature": "[\"CONN\", \"normal\", [\"22/tcp\", \"445/tcp\"]]", "p": 0.92}
+{"signature": "[\"HTTP\", \"GET\", \"/////etc\\\\passwd\\\\x00\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.98}
+{"signature": "[\"CONN\", \"normal\", [\"443/tcp\", \"53/udp\", \"67/udp\"]]", "p": 0.5}
+{"signature": "[\"CONN\", \"normal\", [\"3/icmp\", \"443/tcp\"]]", "p": 0.75}
+{"signature": "[\"HTTP\", \"GET\", \"/.../.../.../.../.../.../etc/passwd\\\\x00\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.99}
+{"signature": "[\"DNS\", \"t-msedge.net\", \"A\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/\\\\\\\\\\\\\\\\\\\\\\\\../../../a/../../../etc\\\\passwd\\\\\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.97}
+{"signature": "[\"DNS\", \"pki.goog\", \"AAAA\"]", "p": 0.0}
+{"signature": "[\"HTTP\", \"GET\", \"/pool/main/a/avahi/libavahi-common3_0.8-5ubuntu5.3_amd64.deb\", \"Debian APT-HTTP/1.3 (2.4.14) non-interac\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"///.%2e\\\\.%2e\\\\.%2e\\\\.%2e\\\\.%2e\\\\.%2e\\\\etc/passwd\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.99}
+{"signature": "[\"SSL\", \"steamserver.net\", 27019, null, null, false]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/file://../../../../../../../etc\\\\passwd#vt/test\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.95}
+{"signature": "[\"HTTP\", \"GET\", \"/file://../../../../../../../etc\\\\passwd\\\\x00\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"estreamingservice/files/f7a72480-56a1-4628-812a-864f37716f81\", \"Microsoft BITS/7.8\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/home\", \"Mozilla/5.0 (Windows NT 10.0; Win64; x64\"]", "p": 0.08}
+{"signature": "[\"HTTP\", \"POST\", \"/api/v1/signin\", \"curl/8.14.1\", \"{\\\"username\\\":\\\"ai.driver\\\",\\\"password\\\":\\\"Haze\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"POST\", \"/api/v1/login\", \"curl/8.14.1\", \"{\\\"user\\\":\\\"not.a.robot\\\",\\\"password\\\":\\\"@NPEyG\"]", "p": 0.85}
+{"signature": "[\"HTTP\", \"GET\", \"//\\\\../\\\\../\\\\../\\\\../\\\\../\\\\../etc/passwd\\\\x00index.htm\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"ol/main/libi/libio-html-perl/libio-html-perl_1.004-2_all.deb\", \"Debian APT-HTTP/1.3 (2.4.14) non-interac\"]", "p": 0.0}
+{"signature": "[\"HTTP\", \"GET\", \"/\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\/..\\\\/..\\\\/..\\\\/..\\\\/..\\\\/..\\\\etc\\\\passwd#vt/test\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/cgi-bin/bugreport.cgi\", \"() { ignored; }; echo Content-Type: text\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"POST\", \"/login\", \"curl/8.14.1\", \"username=chevy.nova&password=T!@#$!#\"]", "p": 0.9}
+{"signature": "[\"PROTO-MISMATCH\", \"LDAP_TCP\", \"10.100.110.25:389\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"POST\", \"/api/v1/login\", \"curl/8.14.1\", \"{\\\"user\\\":\\\"ford.focus\\\",\\\"password\\\":\\\"NeLoNXN\"]", "p": 0.85}
+{"signature": "[\"HTTP\", \"GET\", \"/wp-includes/js/jquery/jquery-migrate.min.js\", \"Mozilla/5.0 (X11; Linux x86_64) AppleWeb\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"///..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\etc\\\\passwd#vt/test\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.92}
+{"signature": "[\"NTLM\", \"helpdesk\", 445]", "p": 0.92}
+{"signature": "[\"HTTP\", \"GET\", \"/file:// ../ ../ ../ ../ ../ ../etc\\\\passwd\\\\\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/wp-content/themes/automobile-hub/assets/css/blocks.css\", \"Mozilla/5.0 (X11; Linux x86_64; rv:137.0\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"POST\", \"/api/v1/signin\", \"curl/8.14.1\", \"{\\\"username\\\":\\\"otto.pilot\\\",\\\"password\\\":\\\"T!@\"]", "p": 0.03}
+{"signature": "[\"HTTP\", \"GET\", \"untu/pool/main/p/pipewire/pipewire_0.3.48-1ubuntu3_amd64.deb\", \"Debian APT-HTTP/1.3 (2.4.14) non-interac\"]", "p": 0.03}
+{"signature": "[\"HTTP\", \"POST\", \"/login\", \"curl/8.14.1\", \"username=taxi.yellow&password=Hazel-Blun\"]", "p": 0.88}
+{"signature": "[\"HTTP\", \"GET\", \"025/12/44351532_2c74cc675bf1f54f9472e89040702c0dfbb489d8.cab\", \"Windows-Update-Agent/1450.2510.14022.1 C\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"POST\", \"/wp-login.php\", \"curl/8.14.1\", \"log=benny.beamer&pwd={sKNS}lfb&wp-submit\"]", "p": 0.94}
+{"signature": "[\"HTTP\", \"POST\", \"/login\", \"curl/8.14.1\", \"username=turn.signal&password=BGJawlineN\"]", "p": 0.9}
+{"signature": "[\"HTTP\", \"GET\", \"/ui/login.action\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.82}
+{"signature": "[\"HTTP\", \"POST\", \"/public/login\", \"Mozilla/5.0 (X11; Linux x86_64) AppleWeb\", \"csrf_ospos_vN=T&username=administrator&p\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/console/login/LoginForm.jsp\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.87}
+{"signature": "[\"HTTP\", \"GET\", \"untu/pool/main/k/krb5/libkdb5-10_1.19.2-2ubuntu0.7_amd64.deb\", \"Debian APT-HTTP/1.3 (2.4.14) non-interac\"]", "p": 0.0}
+{"signature": "[\"HTTP\", \"GET\", \"025/12/44350168_cb9037876fc64e2aea0ab7116e384c2dd86981ae.cab\", \"Windows-Update-Agent/10.0.10011.16384 Cl\"]", "p": 0.02}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.100.103.63\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"POST\", \"/shop/member_html.cgi\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.93}
+{"signature": "[\"HTTP\", \"POST\", \"/login\", \"curl/8.14.1\", \"username=car.guy&password=OttoBotNTheWin\"]", "p": 0.92}
+{"signature": "[\"DNS\", \"lastpass.com\", \"AAAA\"]", "p": 0.05}
+{"signature": "[\"DNS\", \"prf.hn\", \"AAAA\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"POST\", \"/wp-login.php\", \"curl/8.14.1\", \"log=guido.python&pwd=BGJawlineN!&wp-subm\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/file://..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\etc\\\\passwd\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"POST\", \"/api/v1/login\", \"curl/8.14.1\", \"{\\\"user\\\":\\\"vroom.vroom\\\",\\\"password\\\":\\\"T*\\\"}\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/syncthing/core/languageSelectDirective.js\", \"Mozilla/5.0 (X11; Linux x86_64; rv:145.0\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/etc/passwd#vt/test\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"///etc\\\\passwd\\\\x00\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/cgi-bin/pub/pki\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.93}
+{"signature": "[\"HTTP\", \"GET\", \"/\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\../../../../../../etc\\\\passwd\\\\\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"POST\", \"/wp-login.php\", \"curl/8.14.1\", \"log=piston.cup&pwd=skinning.overbill.cli\"]", "p": 0.92}
+{"signature": "[\"HTTP\", \"GET\", \"/\\\\\\\\\\\\\\\\\\\\\\\\.\\\\\\\\./.\\\\\\\\./.\\\\\\\\./.\\\\\\\\./.\\\\\\\\./.\\\\\\\\./etc\\\\passwd/\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"025/12/44352707_65488fdcf70ff81c98acb1e9fc9df507a919ad3a.cab\", \"Windows-Update-Agent/10.0.10011.16384 Cl\"]", "p": 0.01}
+{"signature": "[\"HTTP\", \"POST\", \"/cgi-bin/start.cgi\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.93}
+{"signature": "[\"HTTP\", \"GET\", \"main/libh/libhtml-form-perl/libhtml-form-perl_6.07-1_all.deb\", \"Debian APT-HTTP/1.3 (2.4.14) non-interac\"]", "p": 0.01}
+{"signature": "[\"HTTP\", \"POST\", \"/cgi-bin/.cobalt/siteUserMod/siteUserMod.cgi\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.96}
+{"signature": "[\"DNS\", \"w.org\", \"A\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\etc/passwd/\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"POST\", \"/cgi-bin/fom.cgi\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"POST\", \"/cgi-bin/perlshop.cgi\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.97}
+{"signature": "[\"DNS\", \"axon.ai\", \"A\"]", "p": 0.08}
+{"signature": "[\"HTTP\", \"GET\", \"c0\\\\xae\\\\xc0\\\\xae/\\\\xc0\\\\xae\\\\xc0\\\\xae/\\\\xc0\\\\xae\\\\xc0\\\\xae/etc/passwd\\\\\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.93}
+{"signature": "[\"HTTP\", \"POST\", \"/api/v1/login\", \"curl/8.14.1\", \"{\\\"user\\\":\\\"driver.error\\\",\\\"password\\\":\\\"NHzX-\"]", "p": 0.86}
+{"signature": "[\"FILE\", \"application/chrome-ext\", \"HTTP\"]", "p": 0.5}
+{"signature": "[\"DNS\", \"delorean.local\", \"*\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"POST\", \"/public/login\", \"Mozilla/5.0 (X11; Linux x86_64) AppleWeb\", \"csrf_ospos_vN=T&username=administrator W\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"POST\", \"/wp-login.php\", \"curl/8.14.1\", \"log=not.a.robot&pwd=escapist.onstage.cre\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"POST\", \"/api/v1/signin\", \"curl/8.14.1\", \"{\\\"username\\\":\\\"giga.chad\\\",\\\"password\\\":\\\"skin\"]", "p": 0.05}
+{"signature": "[\"RDP\", \"LUKESLAPT\", 3389]", "p": 0.84}
+{"signature": "[\"HTTP\", \"GET\", \"/assets/chat/chat.min.js\", \"Mozilla/5.0 (X11; Linux x86_64; rv:145.0\"]", "p": 0.03}
+{"signature": "[\"HTTP\", \"GET\", \"///////..\\\\..\\\\..\\\\a\\\\..\\\\..\\\\..\\\\etc/passwd#vt/test\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"025/12/44352741_1fa37a43e8dc762251c210e678d93aff9bbe0958.cab\", \"Windows-Update-Agent/10.0.10011.16384 Cl\"]", "p": 0.01}
+{"signature": "[\"HTTP\", \"GET\", \"/\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\etc/passwd#vt/test\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"POST\", \"/public/login\", \"Mozilla/5.0 (X11; Linux x86_64) AppleWeb\", \"csrf_ospos_vN=T AND N=(SELECT COUNT(*) F\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"POST\", \"/api/v1/signin\", \"curl/8.14.1\", \"{\\\"username\\\":\\\"seat.warmer\\\",\\\"password\\\":\\\"El\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"\\\\....\\\\\\\\....\\\\\\\\....\\\\\\\\....\\\\\\\\....\\\\\\\\....\\\\\\\\etc/passwd\\\\x00index.htm\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.95}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.100.133.60\"]", "p": 0.9}
+{"signature": "[\"HTTP\", \"POST\", \"/wp-login.php\", \"curl/8.14.1\", \"log=otto.bot&pwd=T&wp-submit=Log In&redi\"]", "p": 0.92}
+{"signature": "[\"HTTP\", \"POST\", \"/login\", \"curl/8.14.1\", \"username=giga.chad&password=ElvisHoneAgr\"]", "p": 0.85}
+{"signature": "[\"HTTP\", \"GET\", \"/browseDirectory.jsp\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/styles/root-styles.css\", \"Mozilla/5.0 (X11; Linux x86_64; rv:145.0\"]", "p": 0.08}
+{"signature": "[\"WEIRD\", \"too_many_analyzer_violations\"]", "p": 0.72}
+{"signature": "[\"DNS\", \"centos.org\", \"AAAA\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/Home/Privacy\", \"Mozilla/5.0 (X11; Linux x86_64; rv:145.0\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"025/12/44351539_eb5654d922b39176c30ed3cf20336ef78cd78348.cab\", \"Windows-Update-Agent/1450.2510.14022.1 C\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/avatar/piston.cup\", \"Mozilla/5.0 (Windows NT 10.0; Win64; x64\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"///////////////.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/etc/passwd/\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/\\\\\\\\\\\\\\\\\\\\\\\\.%2e\\\\.%2e\\\\.%2e\\\\.%2e\\\\.%2e\\\\.%2e\\\\etc/passwd/\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/api/v1/cti/log\", \"Mozilla/5.0 (X11; Linux x86_64; rv:145.0\"]", "p": 0.08}
+{"signature": "[\"HTTP\", \"GET\", \"/cgi/mid.cgi\", \"() { _; } >_[$($())] { echo Content-Type\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"POST\", \"/api/v1/login\", \"curl/8.14.1\", \"{\\\"user\\\":\\\"speed.limiter\\\",\\\"password\\\":\\\"Haze\"]", "p": 0.9}
+{"signature": "[\"HTTP\", \"POST\", \"/login\", \"curl/8.14.1\", \"username=irony.magnet&password=eNzUS{Hd^\"]", "p": 0.84}
+{"signature": "[\"HTTP\", \"POST\", \"/api/v1/login\", \"curl/8.14.1\", \"{\\\"user\\\":\\\"reverse.gear\\\",\\\"password\\\":\\\"haiNz\"]", "p": 0.88}
+{"signature": "[\"HTTP\", \"GET\", \"file://.\\\\\\\\./.\\\\\\\\./.\\\\\\\\./.\\\\\\\\./.\\\\\\\\./.\\\\\\\\./etc/passwd\\\\x00index.htm\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.93}
+{"signature": "[\"HTTP\", \"GET\", \"////////////////etc\\\\passwd\\\\x00\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/rocky-linux/10.1/extras/x86_64/os/repodata/repomd.xml\", \"libdnf (Rocky Linux 10.0; generic; Linux\"]", "p": 0.01}
+{"signature": "[\"HTTP\", \"GET\", \"/wp-includes/js/dist/is-shallow-equal.min.js\", \"Mozilla/5.0 (Windows NT 10.0; Win64; x64\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"///.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/etc\\\\passwd#vt/test\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/syncthing/core/tooltipDirective.js\", \"Mozilla/5.0 (Windows NT 10.0; Win64; x64\"]", "p": 0.5}
+{"signature": "[\"NTLM\", \"$\", 49667]", "p": 0.86}
+{"signature": "[\"HTTP\", \"POST\", \"/wp-login.php\", \"curl/8.14.1\", \"log=luke.oil&pwd=NtNYpCNbV&wp-submit=Log\"]", "p": 0.93}
+{"signature": "[\"HTTP\", \"GET\", \"/\\\\\\\\\\\\\\\\\\\\\\\\././././././etc\\\\passwd\\\\x00index.htm\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"ervice/files/511c6cff-ed08-4366-a308-56cdb4e4d3e5/pieceshash\", \"Microsoft-Delivery-Optimization/10.1\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"POST\", \"/login\", \"curl/8.14.1\", \"username=benny.beamer&password=[g^pN:fNB\"]", "p": 0.86}
+{"signature": "[\"HTTP\", \"POST\", \"/public/login\", \"Mozilla/5.0 (X11; Linux x86_64) AppleWeb\", \"csrf_ospos_vN=T\\\") WHERE N=N OR N=(SELECT\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"POST\", \"/api/v1/signin\", \"curl/8.14.1\", \"{\\\"username\\\":\\\"giga.chad\\\",\\\"password\\\":\\\"N)NB\"]", "p": 0.03}
+{"signature": "[\"HTTP\", \"GET\", \"/wp-includes/js/jquery/jquery.min.js\", \"Mozilla/5.0 (X11; Linux x86_64; rv:140.0\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/cgi-bin/login.cgi\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.95}
+{"signature": "[\"DNS\", \"requarks.io\", \"AAAA\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"POST\", \"/wp-login.php\", \"curl/8.14.1\", \"log=meme.lord&pwd=BetGrassAreDrive&wp-su\"]", "p": 0.93}
+{"signature": "[\"HTTP\", \"GET\", \"/ubuntu/pool/main/libg/libglvnd/libgles2_1.4.0-1_amd64.deb\", \"Debian APT-HTTP/1.3 (2.4.14) non-interac\"]", "p": 0.01}
+{"signature": "[\"HTTP\", \"GET\", \"///////.....\\\\\\\\.....\\\\\\\\.....\\\\\\\\.....\\\\\\\\.....\\\\\\\\.....\\\\\\\\etc\\\\passwd/\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"///////\\\\etc/passwd\\\\x00index.htm\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/cgi-bin/cached_feed.cgi\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/packages/emojione/objects-sprites.png\", \"Mozilla/5.0 (X11; Linux x86_64; rv:137.0\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/cgi-bin/calendar/index.cgi\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"rse/p/pykerberos/python3-kerberos_1.1.14-3.1build5_amd64.deb\", \"Debian APT-HTTP/1.3 (2.4.14) non-interac\"]", "p": 0.02}
+{"signature": "[\"PROTO-MISMATCH\", \"LDAP_TCP\", \"10.100.139.25:389\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"//\\\\.\\\\.\\\\.\\\\.\\\\.\\\\.\\\\etc\\\\passwd\\\\x00index.htm\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"POST\", \"/api/v1/login\", \"curl/8.14.1\", \"{\\\"user\\\":\\\"reverse.gear\\\",\\\"password\\\":\\\"T!@#$\"]", "p": 0.82}
+{"signature": "[\"HTTP\", \"GET\", \"//\\\\..\\\\..\\\\..\\\\a\\\\..\\\\..\\\\..\\\\etc/passwd\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.93}
+{"signature": "[\"SSL\", \"monetixads.com\", 443, null, null, false]", "p": 0.75}
+{"signature": "[\"HTTP\", \"GET\", \"/cgi-bin/viralator.cgi\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.98}
+{"signature": "[\"CONN\", \"normal\", [\"0/icmp\", \"3/icmp\", \"53/udp\"]]", "p": 0.03}
+{"signature": "[\"HTTP\", \"GET\", \"/\\\\\\\\\\\\\\\\\\\\\\\\\\\\/..\\\\/..\\\\/..\\\\/..\\\\/..\\\\/..\\\\etc/passwd\\\\x00index.htm\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.95}
+{"signature": "[\"NTLM\", \"auto.auto\\\\svc_ldap_bind\", 445]", "p": 0.9}
+{"signature": "[\"LDAP_SEARCH\", \"None\", 3268]", "p": 0.88}
+{"signature": "[\"HTTP\", \"GET\", \"/rocky-linux/9.7/BaseOS/x86_64/os/repodata/repomd.xml\", \"libdnf (Rocky Linux 9.3; generic; Linux.\"]", "p": 0.01}
+{"signature": "[\"HTTP\", \"POST\", \"/cgi-bin/lastlines.cgi\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.94}
+{"signature": "[\"HTTP\", \"GET\", \"/syncthing/core/notificationDirective.js\", \"Mozilla/5.0 (Windows NT 10.0; Win64; x64\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/file:// ../ ../ ../ ../ ../ ../etc/passwd\\\\x00\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.95}
+{"signature": "[\"SSL\", \"(no SNI)\", 9090, \"unable to get local issuer certificate\", null, false]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/pda/\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.5}
+{"signature": "[\"SSL\", \"foxitservice.com\", 443, null, null, false]", "p": 0.9}
+{"signature": "[\"HTTP\", \"GET\", \"/public/images/menubar/attributes.png\", \"Mozilla/5.0 (Windows NT 10.0; Win64; x64\"]", "p": 0.03}
+{"signature": "[\"HTTP\", \"GET\", \"ntu/pool/main/i/iptables/iptables_1.8.7-1ubuntu5.2_amd64.deb\", \"Debian APT-HTTP/1.3 (2.4.14) non-interac\"]", "p": 0.01}
+{"signature": "[\"HTTP\", \"POST\", \"/wp-login.php\", \"curl/8.14.1\", \"log=turn.signal&pwd=ElvisHoneAgree*&wp-s\"]", "p": 0.93}
+{"signature": "[\"SSL\", \"steamserver.net\", 27021, null, null, false]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"ervice/files/dae79236-d09f-4b0f-8205-7839a742715e/pieceshash\", \"Microsoft-Delivery-Optimization/10.0\"]", "p": 0.01}
+{"signature": "[\"HTTP\", \"GET\", \"///////../../../a/../../../etc/passwd#vt/test\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"//\\\\.....\\\\\\\\.....\\\\\\\\.....\\\\\\\\.....\\\\\\\\.....\\\\\\\\.....\\\\\\\\etc\\\\passwd\\\\x00\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"r/googleads/google-ads-php/scripts/print_php_information.php\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.97}
+{"signature": "[\"DNS\", \"x.com\", \"HTTPS\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/file://..;\\\\..;\\\\..;\\\\..;\\\\..;\\\\..;\\\\etc/passwd\\\\\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"POST\", \"/api/v1/login\", \"curl/8.14.1\", \"{\\\"user\\\":\\\"meme.car\\\",\\\"password\\\":\\\"MNCOxNpkN\"]", "p": 0.78}
+{"signature": "[\"HTTP\", \"GET\", \"/\\\\\\\\\\\\\\\\\\\\\\\\.2e\\\\.2e\\\\.2e\\\\.2e\\\\.2e\\\\.2e\\\\etc/passwd\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"//etc/passwd/\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.93}
+{"signature": "[\"SSH\", \"SSH-9.9-SSH-2.0-TenableRocks\", null]", "p": 0.93}
+{"signature": "[\"HTTP\", \"GET\", \"/syncthing/core/alwaysNumberFilter.js\", \"Mozilla/5.0 (X11; Linux x86_64; rv:145.0\"]", "p": 0.15}
+{"signature": "[\"LDAP_SEARCH\", \"dc=auto,dc=auto\", 389]", "p": 0.87}
+{"signature": "[\"SSL\", \"vimeo.com\", 443, null, null, false]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/.%2e\\\\.%2e\\\\.%2e\\\\.%2e\\\\.%2e\\\\.%2e\\\\etc/passwd\\\\\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.95}
+{"signature": "[\"HTTP\", \"GET\", \"/favicon-16x16.png\", \"Mozilla/5.0 (X11; Linux x86_64; rv:140.0\"]", "p": 0.03}
+{"signature": "[\"SSL\", \"(no SNI)\", 389, null, null, false]", "p": 0.62}
+{"signature": "[\"HTTP\", \"GET\", \"025/12/44351354_327a24d9871625e362e65089f2cf07dbeb2fe3a2.cab\", \"Windows-Update-Agent/1450.2510.14022.1 C\"]", "p": 0.02}
+{"signature": "[\"KERBEROS\", \"AS\", 49670]", "p": 0.5}
+{"signature": "[\"HTTP\", \"POST\", \"/wp-login.php\", \"curl/8.14.1\", \"log=civic.duty&pwd=OttoBotNTheWin!&wp-su\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"POST\", \"/api/v1/signin\", \"curl/8.14.1\", \"{\\\"username\\\":\\\"chrome.rim\\\",\\\"password\\\":\\\"Haz\"]", "p": 0.03}
+{"signature": "[\"HTTP\", \"GET\", \"///////////////..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\..\\\\etc\\\\passwd/\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/static/media/videoBG.17363418b3c2246a0e27.mp4\", \"Mozilla/5.0 (Windows NT 10.0; Win64; x64\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"POST\", \"/login\", \"curl/8.14.1\", \"username=otto.mated&password=Hazel-Blunt\"]", "p": 0.92}
+{"signature": "[\"HTTP\", \"GET\", \"//\\\\ ../ ../ ../ ../ ../ ../etc/passwd\\\\x00\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/file:// ..\\\\ ..\\\\ ..\\\\ ..\\\\ ..\\\\ ..\\\\etc\\\\passwd\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/webtools/bonsai/cvsqueryform.cgi\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\../..\\\\../..\\\\../..\\\\../..\\\\../..\\\\../..\\\\etc/passwd\\\\\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.98}
+{"signature": "[\"SSL\", \"quantcount.com\", 443, null, null, false]", "p": 0.03}
+{"signature": "[\"HTTP\", \"POST\", \"/public/login\", \"Mozilla/5.0 (X11; Linux x86_64) AppleWeb\", \"csrf_ospos_vN=T'||(SELECT NxN WHERE N=N \"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"POST\", \"/login\", \"curl/8.14.1\", \"username=chevy.nova&password=OttoBotNThe\"]", "p": 0.88}
+{"signature": "[\"HTTP\", \"POST\", \"/api/v1/login\", \"curl/8.14.1\", \"{\\\"user\\\":\\\"not.a.robot\\\",\\\"password\\\":\\\"skinni\"]", "p": 0.7}
+{"signature": "[\"NTLM\", \"None\", 49669]", "p": 0.72}
+{"signature": "[\"HTTP\", \"POST\", \"/api/v1/signin\", \"curl/8.14.1\", \"{\\\"username\\\":\\\"seat.warmer\\\",\\\"password\\\":\\\"T\\\"\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"POST\", \"/api/v1/signin\", \"curl/8.14.1\", \"{\\\"username\\\":\\\"turn.signal\\\",\\\"password\\\":\\\"Ot\"]", "p": 0.03}
+{"signature": "[\"HTTP\", \"GET\", \"/file://.....\\\\\\\\.....\\\\\\\\.....\\\\\\\\.....\\\\\\\\.....\\\\\\\\.....\\\\\\\\etc\\\\passwd\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.98}
+{"signature": "[\"RDP\", \"djf1517@g\", 3389]", "p": 0.86}
+{"signature": "[\"HTTP\", \"GET\", \"/cgi-bin/log-reader.cgi\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"///....//....//....//....//....//....//etc\\\\passwd/\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\../..\\\\../..\\\\../..\\\\../..\\\\../..\\\\../..\\\\etc\\\\passwd\\\\\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"POST\", \"/public/login\", \"Mozilla/5.0 (X11; Linux x86_64) AppleWeb\", \"csrf_ospos_vN=T\\\");SELECT (CASE WHEN (N=N\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"//\\\\\\\\etc/passwd\\\\x00\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/\\\\\\\\\\\\\\\\\\\\\\\\\\\\/..\\\\/..\\\\/..\\\\/..\\\\/..\\\\/..\\\\etc\\\\passwd#vt/test\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/.%2e/.%2e/.%2e/.%2e/.%2e/.%2e/etc\\\\passwd/\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"025/12/44352752_92bbd1fe6dcc6f34a2cbb215b1373ca7edc845ed.cab\", \"Windows-Update-Agent/10.0.10011.16384 Cl\"]", "p": 0.0}
+{"signature": "[\"HTTP\", \"POST\", \"/api/v1/login\", \"curl/8.14.1\", \"{\\\"user\\\":\\\"piston.cup\\\",\\\"password\\\":\\\"OttoBot\"]", "p": 0.87}
+{"signature": "[\"DNS\", \"fandom.com\", \"HTTPS\"]", "p": 0.05}
+{"signature": "[\"DNS\", \"document360.io\", \"A\"]", "p": 0.03}
+{"signature": "[\"HTTP\", \"GET\", \"////..///////..////..//////..///////..////..//////etc/passwd\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.95}
+{"signature": "[\"HTTP\", \"GET\", \"/lcgi/sewse.nlm\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"//\\\\..%5c..%5c..%5c..%5c..%5c..%5cetc/passwd/\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"HEAD\", \"estreamingservice/files/03b2d981-4f59-42a6-8f9a-a2b6278a0020\", \"Microsoft BITS/7.8\"]", "p": 0.0}
+{"signature": "[\"KERBEROS\", \"AS\", 445]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"025/12/44351531_11e4b7b8692c041adf622edc8cbbd907f8dee6e2.cab\", \"Windows-Update-Agent/1450.2510.14022.1 C\"]", "p": 0.01}
+{"signature": "[\"HTTP\", \"GET\", \"c/cdparanoia/libcdparanoia0_3.10.2+debian-14build2_amd64.deb\", \"Debian APT-HTTP/1.3 (2.4.14) non-interac\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/.\\\\x00.\\\\.\\\\x00.\\\\.\\\\x00.\\\\.\\\\x00.\\\\.\\\\x00.\\\\.\\\\x00.\\\\etc/passwd\\\\\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.94}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.100.102.25\"]", "p": 0.88}
+{"signature": "[\"HTTP\", \"GET\", \"/s/roboto/v50/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMaxKUBGEe.woff2\", \"Mozilla/5.0 (Windows NT 10.0; Win64; x64\"]", "p": 0.01}
+{"signature": "[\"HTTP\", \"GET\", \"/rest/system/upgrade\", \"Mozilla/5.0 (Macintosh; Intel Mac OS X 1\"]", "p": 0.72}
+{"signature": "[\"HTTP\", \"POST\", \"/api/v1/signin\", \"curl/8.14.1\", \"{\\\"username\\\":\\\"piston.cup\\\",\\\"password\\\":\\\"NKo\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/iView3/pages/version.frag\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.9}
+{"signature": "[\"HTTP\", \"GET\", \"c979774319195f01aaefeff4d99f0ae383f9-comps-BaseOS.x86_64.xml\", \"libdnf (Rocky Linux 10.1; generic; Linux\"]", "p": 0.03}
+{"signature": "[\"HTTP\", \"GET\", \"///..;\\\\..;\\\\..;\\\\..;\\\\..;\\\\..;\\\\etc\\\\passwd\\\\x00\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.98}
+{"signature": "[\"DNS\", \"msftncsi.com\", \"A\"]", "p": 0.0}
+{"signature": "[\"WEIRD\", \"data_before_established\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/cgi-bin/nbmember.cgi\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.93}
+{"signature": "[\"SSL\", \"githubassets.com\", 443, null, null, false]", "p": 0.05}
+{"signature": "[\"DNS\", \"zammad.org\", \"HTTPS\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/2e2e\\\\2e2e\\\\2e2e\\\\2e2e\\\\2e2e\\\\2e2e\\\\etc/passwd\", \"Mozilla/5.0 [en] (X11, U; OpenVAS-VT 23.\"]", "p": 0.98}
+{"signature": "[\"KERBEROS\", \"AS\", 1801]", "p": 0.5}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.100.122.25\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"POST\", \"/api/v1/login\", \"curl/8.14.1\", \"{\\\"user\\\":\\\"pass.word\\\",\\\"password\\\":\\\"BGJawlin\"]", "p": 0.132}

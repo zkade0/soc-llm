@@ -1,0 +1,22 @@
+#!/bin/bash
+# suricata-run PCAP OUTDIR  ->  OUTDIR/eve.json   (V8-PLAN.md S1; called by day_ingest.py when on PATH)
+# Suricata + ET Open (suricata-update) on one pcap (.gz is decompressed to a temp file and removed). HOME_NET is the
+# team network (env HOME_NET, default 10.100.0.0/16 = the pipeline's --team-net default): in CCDC the red team is
+# also on private 10.x addresses, so Suricata's default HOME_NET (all RFC 1918) would hide it inside "home" and
+# EXTERNAL_NET rules would never fire. Engine logs go to a temp dir; only eve.json is handed back.
+set -u
+pcap=$1; out=$2
+export PATH=/opt/homebrew/bin:$PATH
+HN=${HOME_NET:-[10.100.0.0/16]}
+work=$(mktemp -d -t suricata-run) || exit 1
+trap 'rm -rf "$work"' EXIT
+case "$pcap" in
+  *.gz) gzip -dc "$pcap" > "$work/in.pcap" || exit 1; pcap="$work/in.pcap" ;;
+esac
+mkdir -p "$work/log"
+suricata -r "$pcap" -l "$work/log" -k none --runmode autofp \
+  --set "vars.address-groups.HOME_NET=$HN" --set 'vars.address-groups.EXTERNAL_NET=!$HOME_NET' \
+  > "$work/stdout.log" 2>&1
+rc=$?
+[ -f "$work/log/eve.json" ] && mv "$work/log/eve.json" "$out/eve.json"
+exit $rc

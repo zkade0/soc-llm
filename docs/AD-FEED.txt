@@ -1,0 +1,21 @@
+== 1. netmap red list ==
+  event            AD sources  netmap red/c2  missed  where the missed ones sit (netmap role)
+  quals                     7              2       5  {'collapsed (scoring / other / rotating node)': 5}
+  invitationals2           15              7       8  {'collapsed (scoring / other / rotating node)': 8}
+  invitationals3            6              3       3  {'collapsed (scoring / other / rotating node)': 3}
+  invitationals4           58             56       2  {'collapsed (scoring / other / rotating node)': 2}
+  invitationals5           27              1      26  {'collapsed (scoring / other / rotating node)': 26}
+  invitationals6           26              1      25  {'collapsed (scoring / other / rotating node)': 25}
+
+== 2. scoring-engine rule (flow_profile label) on AD-attack sources ==
+  quals            {'normal': 2, 'scan?': 4, 'scoring-engine?': 1}
+  invitationals2   {'scoring-engine?': 6, 'scan?': 7, 'no profile (< 20 flows)': 1, 'normal': 1}
+  invitationals3   {'scan?': 5, 'normal': 1}
+  invitationals4   {'scan?': 3, 'normal': 39, 'scoring-engine?': 16}
+  invitationals5   {'scan?': 2, 'normal': 20, 'scoring-engine?': 1, 'no profile (< 20 flows)': 4}
+  invitationals6   {'scan?': 22, 'normal': 4}
+
+== 3. R2 label model + 'ad' LF (fitted unlabelled on 2478 sampled hosts, 6 events) ==
+  learned: ad says 1 in 0.040 of malicious hosts, 0.0019 of benign
+  inv5 hand-labelled sources with a profile: 107 (19 malicious; 3 are AD-attack sources)
+  six LFs 0.649  ->  + ad 0.652  (+0.002, DeLong p = 0.2150)

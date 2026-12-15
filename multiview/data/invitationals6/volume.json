@@ -1,0 +1,10 @@
+{
+ "wire_GB": 1086.6,
+ "flows": 24768732,
+ "span_hours": 8.0,
+ "avg_rate_Mbps": 301.8,
+ "live_teams": 45,
+ "hosts_serving": 490,
+ "span_hours_raw": 334.82,
+ "note": "raw ts span inflated by 591 events with bad timestamps; competition window = 8h (2026-01-24 17:00-01:00 UTC)"
+}

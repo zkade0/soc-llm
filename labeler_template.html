@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Signature Labeler</title>
+<style>
+:root { --bg:#f7f7f5; --card:#fff; --ink:#1d1d1b; --muted:#6b6b66; --line:#e2e1dc; --mal:#b3261e; --ben:#1f7a4d;
+        --uns:#8a6d00; --accent:#2f5bd3; --code:#f0efea; --malbg:#fbe9e7; --benbg:#e6f4ec; --infobg:#eef1f8; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#161615; --card:#201f1e; --ink:#ecebe6;
+        --muted:#a3a29b; --line:#3a3936; --mal:#f2867d; --ben:#6fd3a0; --uns:#e5c45a; --accent:#8fb0ff; --code:#2a2927;
+        --malbg:#3a2321; --benbg:#1d3328; --infobg:#232a3a; } }
+:root[data-theme="dark"] { --bg:#161615; --card:#201f1e; --ink:#ecebe6; --muted:#a3a29b; --line:#3a3936; --mal:#f2867d;
+        --ben:#6fd3a0; --uns:#e5c45a; --accent:#8fb0ff; --code:#2a2927; --malbg:#3a2321; --benbg:#1d3328; --infobg:#232a3a; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.45 system-ui, sans-serif; }
+main { max-width: 1000px; margin: 0 auto; padding: 16px; }
+header { display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between; margin-bottom:12px; }
+h1 { font-size:18px; margin:0; }
+.bar { height:6px; background:var(--line); border-radius:3px; overflow:hidden; flex:1 1 200px; }
+.bar > div { height:100%; background:var(--accent); }
+.card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; margin-bottom:12px; }
+.meta { color:var(--muted); font-size:13px; display:flex; flex-wrap:wrap; gap:14px; margin-bottom:8px; }
+.badge { display:inline-block; padding:1px 8px; border-radius:99px; background:var(--code); font-weight:600; color:var(--ink); }
+pre.ex { white-space:pre-wrap; word-break:break-all; background:var(--code); padding:12px; border-radius:8px; margin:0;
+         font:13px/1.5 ui-monospace, monospace; }
+.hint { padding:6px 10px; border-radius:6px; margin:4px 0; font-size:14px; }
+.hint.mal { background:var(--malbg); } .hint.mal::before { content:"⚠ leans attack: "; font-weight:600; color:var(--mal); }
+.hint.ben { background:var(--benbg); } .hint.ben::before { content:"✓ leans benign: "; font-weight:600; color:var(--ben); }
+.hint.info { background:var(--infobg); } .hint.info::before { content:"ℹ "; font-weight:600; }
+.guide { font-size:14px; color:var(--ink); }
+.guide b { color:var(--accent); }
+.hosts { display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap:12px; }
+table { border-collapse:collapse; width:100%; font-size:13px; }
+td { padding:3px 6px; border-bottom:1px solid var(--line); vertical-align:top; }
+td:first-child { color:var(--muted); width:45%; }
+.hot { color:var(--mal); font-weight:600; }
+.row { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:6px 0; }
+.lbl { color:var(--muted); font-size:13px; min-width:92px; }
+button { font:inherit; padding:7px 13px; border-radius:8px; border:1px solid var(--line); background:var(--card); color:var(--ink); cursor:pointer; }
+button.mal { border-color:var(--mal); color:var(--mal); } button.ben { border-color:var(--ben); color:var(--ben); }
+button.uns { border-color:var(--uns); color:var(--uns); }
+button.on.mal { background:var(--mal); color:var(--card); } button.on.ben { background:var(--ben); color:var(--card); }
+button.on.uns { background:var(--uns); color:var(--card); }
+button.conf { min-width:40px; padding:7px 0; } button.conf.on { background:var(--accent); color:var(--card); border-color:var(--accent); }
+button:disabled { opacity:.35; cursor:default; }
+input[type=text] { font:inherit; flex:1 1 220px; padding:8px; border-radius:8px; border:1px solid var(--line); background:var(--card); color:var(--ink); }
+details pre { white-space:pre-wrap; font-size:13px; }
+.keys { color:var(--muted); font-size:12px; }
+kbd { border:1px solid var(--line); border-bottom-width:2px; border-radius:4px; padding:0 4px; font-size:11px; }
+.scale { color:var(--muted); font-size:12px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Label __EVENT__ <span id="pos" class="keys"></span></h1>
+    <div class="bar"><div id="prog"></div></div>
+    <span id="count" class="keys"></span>
+    <button id="export">Export CSV</button>
+  </header>
+  <div class="card">
+    <div class="meta" id="meta"></div>
+    <pre class="ex" id="ex"></pre>
+  </div>
+  <div class="card"><b>Cues from the facts</b> <span class="keys">(computed from the data, not from any model)</span><div id="hints"></div></div>
+  <div class="card actions">
+    <div class="row"><span class="lbl">Verdict</span>
+      <button class="mal" data-l="1">Malicious <kbd>M</kbd></button>
+      <button class="ben" data-l="0">Benign <kbd>B</kbd></button>
+      <button class="uns" data-l="u">Unsure / skip <kbd>U</kbd></button></div>
+    <div class="row"><span class="lbl">Confidence</span><span id="confs"></span></div>
+    <div class="row"><span class="lbl"></span><span class="scale">1–3 a guess · 4–5 leaning · 6–7 fairly sure · 8–9 sure · 10 certain (keys <kbd>1</kbd>–<kbd>9</kbd>, <kbd>0</kbd> = 10)</span></div>
+    <div class="row"><span class="lbl">Note</span><input type="text" id="note" placeholder="optional — press N to type, Enter to save">
+      <button id="prev">← Prev</button><button id="next">Next →</button><button id="todo">Next unlabelled</button></div>
+  </div>
+  <div class="card guide" id="guide"></div>
+  <div class="hosts" id="hosts"></div>
+  <p class="keys">Pick <kbd>M</kbd> or <kbd>B</kbd>, then a confidence number — it saves and moves on. <kbd>U</kbd> skips (skipping is better
+    than guessing). <kbd>←</kbd>/<kbd>→</kbd> move. Autosaves in this browser; <b>Export CSV</b> when done and now and then as a backup.</p>
+  <details class="card"><summary><b>Scoring-engine rule (docs/LABELING.md)</b></summary><pre id="rule"></pre></details>
+</main>
+<script>
+const DATA = /*__DATA__*/[];
+const RULE = /*__RULE__*/"";
+const KEY = "label-__EVENT__";
+const GUIDE = {
+  HTTP: "<b>HTTP request.</b> Attack signs: attack-tool user agents (gobuster, sqlmap, Nikto, WPScan, Nmap, hydra), " +
+        "SQL/script/path tricks in the URL (UNION SELECT, ../../, &lt;script&gt;, /etc/passwd, cmd=), many 404s from one " +
+        "source (directory brute force). Benign: normal browser/app user agents on normal pages, OS/software updates, " +
+        "the scoring engine checking a site (simple GETs from outside the team networks).",
+  CONN: "<b>Connection summary</b> (one source, one minute). Scoring engine (benign): outside the team networks, reaches " +
+        "many teams on service ports, most connections complete (SF). Scan (attack): connections mostly fail " +
+        "(S0/REJ), many hosts or hundreds+ of ports. A team host making a few outbound connections is usually normal.",
+  DNS:  "<b>DNS lookup.</b> Benign: big vendors (Microsoft, Google, Apple, Ubuntu…), mDNS/LLMNR multicast, the " +
+        "competition's own domains. Suspicious: very long random-looking names (tunnelling), lookups of 'nmap' or " +
+        "attacker domains, lots of failed lookups from one host.",
+  SSL:  "<b>TLS connection.</b> Benign: big-vendor server names, normal browsers. Suspicious: odd/self-signed names " +
+        "contacted repeatedly by a team host, or tools' default certs.",
+  SSH:  "<b>SSH.</b> Many failed logins = brute force (attack). A successful login from a host that also scans or " +
+        "brute-forces = attack. Scoring engine logins check that SSH works (benign).",
+  NTLM: "<b>Windows authentication.</b> Normal inside a team's domain. Attack signs: from an outside or known-scanning " +
+        "host, many failures, or right after the same source scanned/exploited.",
+  KERBEROS: "<b>Kerberos</b> — as NTLM: normal inside a domain; suspicious from outside hosts or attack-tool sources.",
+  DCE_RPC: "<b>Windows RPC.</b> Normal between domain machines; red uses it for lateral movement — check the source.",
+  FILE: "<b>File transfer.</b> Executables (x-dosexec) pushed from a non-update server are suspicious; updates and " +
+        "web content are normal.",
+  WEIRD: "<b>Zeek 'weird'</b> — protocol oddities. Often harmless (broken clients); attack if the source is a scanner.",
+  "PROTO-MISMATCH": "<b>Protocol on an unexpected port.</b> Often harmless; C2 or tunnels also look like this — check the hosts.",
+  RDP: "<b>Remote desktop.</b> Normal admin use inside teams; suspicious from scanners/outside hosts or many attempts.",
+  NOTICE: "<b>Zeek notice</b> — Zeek itself flagged something; usually leans attack, but read what it is.",
+  FTP: "<b>FTP.</b> Logins/transfers: check whether the source is a scanner/brute-forcer or the scoring engine.",
+  LDAP_SEARCH: "<b>LDAP query.</b> Normal in a domain; red enumerates AD this way — check the source.",
+};
+let st = {}; try { st = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) {}
+let cur = 0;
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
+const esc = s => String(s).replace(/[&<>]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+const done = s => s && (s.label === "u" || ((s.label === "1" || s.label === "0") && s.conf));
+const confs = document.getElementById("confs");
+for (let k = 1; k <= 10; k++) { const b = document.createElement("button"); b.className = "conf"; b.textContent = k; b.dataset.c = k; confs.appendChild(b); }
+function hostTable(title, h) {
+  if (!h) return "";
+  const rows = Object.entries(h).filter(([k]) => k !== "ip").map(([k, v]) => {
+    const hot = (k === "attack_tool_UAs" || k === "alerts_notices") && v > 0;
+    const val = typeof v === "number" && !Number.isInteger(v) ? v.toFixed(2) : v;
+    return `<tr><td>${esc(k.replace(/_/g, " "))}</td><td class="${hot ? "hot" : ""}">${esc(val)}</td></tr>`;
+  }).join("");
+  return `<div class="card"><b>${title}</b> <code>${esc(h.ip)}</code><table>${rows}</table></div>`;
+}
+function show() {
+  const d = DATA[cur], s = st[d.i] || {};
+  document.getElementById("pos").textContent = `#${cur + 1} of ${DATA.length}`;
+  document.getElementById("meta").innerHTML = `<span class="badge">${esc(d.type)}</span><span>${esc(d.events)} events</span>` +
+    `<span>${esc(d.source_hosts)} source hosts</span><span>seen ${esc(d.first_seen)}–${esc(d.last_seen)} UTC</span>`;
+  document.getElementById("ex").textContent = d.example;
+  document.getElementById("hints").innerHTML = (d.hints || []).map(h => `<div class="hint ${h.kind}">${esc(h.text)}</div>`).join("");
+  document.getElementById("guide").innerHTML = GUIDE[d.type] || "<b>" + esc(d.type) + ".</b> Judge by the hosts: is the source a scanner / attack-tool user, or normal traffic?";
+  document.getElementById("hosts").innerHTML = hostTable("Source", d.src) + hostTable("Destination", d.dst);
+  document.querySelectorAll("button[data-l]").forEach(b => b.classList.toggle("on", s.label === b.dataset.l));
+  document.querySelectorAll("button.conf").forEach(b => { b.classList.toggle("on", String(s.conf) === b.dataset.c);
+    b.disabled = !(s.label === "1" || s.label === "0"); });
+  document.getElementById("note").value = s.note || "";
+  const n = DATA.filter(x => done(st[x.i])).length, lab = Object.values(st).filter(x => (x.label === "1" || x.label === "0") && x.conf).length;
+  document.getElementById("count").textContent = `${n} / ${DATA.length} done (${lab} labelled, ${n - lab} skipped)`;
+  document.getElementById("prog").style.width = (100 * n / DATA.length) + "%";
+}
+function setLabel(l) { const i = DATA[cur].i; st[i] = Object.assign(st[i] || {}, {label: l}); if (l === "u") delete st[i].conf;
+  save(); if (l === "u" || st[i].conf) move(1); else show(); }
+function setConf(c) { const i = DATA[cur].i, s = st[i] || {}; if (!(s.label === "1" || s.label === "0")) return;
+  s.conf = c; st[i] = s; save(); move(1); }
+function move(k) { cur = Math.max(0, Math.min(DATA.length - 1, cur + k)); show(); }
+document.querySelectorAll("button[data-l]").forEach(b => b.onclick = () => setLabel(b.dataset.l));
+document.querySelectorAll("button.conf").forEach(b => b.onclick = () => setConf(+b.dataset.c));
+document.getElementById("prev").onclick = () => move(-1);
+document.getElementById("next").onclick = () => move(1);
+document.getElementById("todo").onclick = () => { const j = DATA.findIndex(d => !done(st[d.i])); if (j >= 0) { cur = j; show(); } };
+const note = document.getElementById("note");
+note.onkeydown = e => { if (e.key === "Enter") { const i = DATA[cur].i; st[i] = Object.assign(st[i] || {}, {note: note.value}); save(); note.blur(); } e.stopPropagation(); };
+document.addEventListener("keydown", e => {
+  const k = e.key.toLowerCase();
+  if (k === "m") setLabel("1"); else if (k === "b") setLabel("0"); else if (k === "u") setLabel("u");
+  else if (/^[0-9]$/.test(k)) setConf(k === "0" ? 10 : +k);
+  else if (e.key === "ArrowLeft") move(-1); else if (e.key === "ArrowRight") move(1);
+  else if (k === "n") { e.preventDefault(); note.focus(); }
+});
+document.getElementById("export").onclick = () => {
+  const q = s => `"${String(s ?? "").replace(/"/g, '""')}"`;
+  const lines = ["i,label,confidence,note,type,example"].concat(DATA.map(d => {
+    const s = st[d.i] || {}; const ok = (s.label === "1" || s.label === "0") && s.conf;
+    return [d.i, ok ? s.label : "", ok ? s.conf : "", q(s.note), d.type, q(d.example)].join(",");
+  }));
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([lines.join("\n")], {type: "text/csv"}));
+  a.download = "labels___EVENT__.csv"; a.click();
+};
+document.getElementById("rule").textContent = RULE;
+const first = DATA.findIndex(d => !done(st[d.i])); cur = first >= 0 ? first : 0;
+show();
+</script>
+</body>
+</html>

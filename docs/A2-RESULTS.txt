@@ -1,0 +1,6 @@
+== A2 behaviour-first triage: known actors (netmap red sources) through queue -> cloud; calls vs per-signature ==
+   caught = in the queue AND cloud p >= 0.5; metered $0.00021/call
+
+  invitationals5   hosts  3615  queue  344 (9.5%), cloud-judged 342/344, flagged 176
+                   red sources 5: in queue 5, caught 5
+                   calls: behaviour-first 344 ($0.07) vs per-signature cloud on everything 70,691 ($14.85); A4 cascade at 5 % ~3,817, at 30 % ~22,056

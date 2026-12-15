@@ -1,0 +1,61 @@
+quals             432 teacher-labelled profiles (210 malicious)
+invitationals2    346 teacher-labelled profiles (147 malicious)
+invitationals3    375 teacher-labelled profiles (157 malicious)
+invitationals4    446 teacher-labelled profiles (231 malicious)
+invitationals5    390 teacher-labelled profiles (130 malicious)
+invitationals6    486 teacher-labelled profiles (295 malicious)
+
+== 1. leave-one-event-out: student AUC against the teacher's call on the held-out event ==
+  quals            n= 432  AUC 0.782 [0.741-0.823]
+  invitationals2   n= 346  AUC 0.809 [0.759-0.855]
+  invitationals3   n= 375  AUC 0.822 [0.783-0.864]
+  invitationals4   n= 446  AUC 0.775 [0.733-0.816]
+  invitationals5   n= 390  AUC 0.835 [0.783-0.878]
+  invitationals6   n= 486  AUC 0.666 [0.618-0.717]
+
+== 2. R4 planted attacks at the rules' daily budget: student (trained on the other events) vs rules vs iForest ==
+  attack     place   rules                 iforest               student               
+  portscan   fresh   67% [59%-73%]         56% [17%-89%]         41% [9%-73%]          
+  portscan   hidden  18% [9%-28%]          45% [27%-62%]         10% [2%-20%]          
+  sweep      fresh   18% [11%-26%]         10% [0%-23%]          9% [0%-22%]           
+  sweep      hidden  4% [1%-9%]            11% [5%-17%]          1% [0%-2%]            
+  bruteforce fresh   43% [34%-51%]         66% [32%-92%]         0% [0%-0%]            
+  bruteforce hidden  12% [4%-20%]          32% [19%-48%]         3% [0%-7%]            
+  exfil      hidden  29% [18%-42%]         43% [25%-61%]         13% [7%-19%]          
+  flood      fresh   100% [100%-100%]      100% [100%-100%]      100% [100%-100%]      
+  flood      hidden  54% [46%-63%]         81% [72%-89%]         62% [51%-73%]         
+  beacon     hidden  15% [7%-23%]          9% [5%-14%]           3% [1%-7%]            
+  all                36% [32%-40%]         45% [33%-56%]         24% [19%-30%]         
+  student - rules, paired: -11.9% [-19.1% to -4.4%]
+  iforest - rules, paired: +9.2% [-3.4% to +21.1%]
+
+== 4. teacher vs student vs rules on the same planted attacks (teacher sample) ==
+  attack     place      n  teacher             student             rules               
+  beacon     hidden    30  53% [37%-73%]       60% [43%-77%]       23% [10%-40%]       
+  bruteforce fresh     30  40% [23%-57%]       0% [0%-0%]          40% [23%-57%]       
+  bruteforce hidden    30  70% [53%-87%]       47% [30%-67%]       7% [0%-17%]         
+  exfil      hidden    30  70% [53%-87%]       97% [90%-100%]      27% [13%-43%]       
+  flood      fresh     30  100% [100%-100%]    100% [100%-100%]    100% [100%-100%]    
+  flood      hidden    30  100% [100%-100%]    100% [100%-100%]    60% [43%-77%]       
+  portscan   fresh     30  100% [100%-100%]    100% [100%-100%]    77% [60%-90%]       
+  portscan   hidden    30  87% [73%-97%]       80% [63%-93%]       10% [0%-23%]        
+  sweep      fresh     30  87% [73%-97%]       77% [60%-90%]       27% [13%-43%]       
+  sweep      hidden    29  69% [52%-86%]       48% [31%-66%]       7% [0%-17%]         
+  all                 299  78% [73%-82%]       71% [66%-76%]       38% [33%-43%]       
+  ordinary hosts flagged (n=1799):  teacher 37%, student 23%, rules 0% by construction (sampled from non-alarm hosts)
+
+== 3. what the student learned (all events; standardised weights, + = more malicious) ==
+   +0.57  fail_frac
+   -0.43  log teams
+   -0.36  est_frac
+   +0.22  log flows
+   +0.17  log egress_MB
+   -0.11  log ports
+   +0.08  log out_in_ratio
+   +0.07  beacon_series
+   +0.06  log dsts
+   +0.05  log ingress_MB
+   +0.04  log tool UAs
+   -0.02  log med_dur_s
+   -0.01  log tunnel DNS
+   +0.00  log alerts/notices

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>SOC-LLM — WRCCDC 2026, five events</title>
+<style>
+  :root{--navy:#0E1726;--ink:#16202E;--mut:#5B6B7A;--teal:#0FA6A1;--tealdeep:#0C4C49;--orange:#E8833C;
+        --bg:#F6F8FA;--card:#FFFFFF;--border:#DCE3EA;--good:#0FA6A1;--bad:#D7483B;}
+  *{box-sizing:border-box} html,body{margin:0}
+  body{font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+  header{background:var(--navy);color:#E9EFF5;padding:22px 28px;border-bottom:4px solid var(--teal)}
+  header h1{margin:0;font-size:22px;font-weight:600;letter-spacing:.2px}
+  header p{margin:6px 0 0;color:#8AA0B4;font-size:14px}
+  nav{display:flex;gap:4px;flex-wrap:wrap;background:var(--navy);padding:0 20px 14px}
+  nav button{background:#17273b;color:#cdd9e5;border:1px solid #243750;border-radius:8px 8px 0 0;padding:9px 16px;
+             font-size:14px;cursor:pointer;font-weight:600}
+  nav button.on{background:var(--bg);color:var(--ink);border-color:var(--bg)}
+  main{max-width:1200px;margin:0 auto;padding:24px}
+  .panel{display:none} .panel.on{display:block}
+  h2{font-size:19px;margin:28px 0 12px;font-weight:600} h2:first-child{margin-top:4px}
+  .sub{color:var(--mut);margin:-6px 0 14px;font-size:13.5px}
+  table{border-collapse:collapse;width:100%;background:var(--card);border:1px solid var(--border);border-radius:10px;overflow:hidden;font-size:13.5px}
+  th,td{padding:9px 12px;text-align:right;border-bottom:1px solid var(--border)}
+  th:first-child,td:first-child{text-align:left}
+  thead th{background:#eef3f7;color:var(--mut);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.4px}
+  tbody tr:last-child td{border-bottom:none} tbody tr:hover{background:#f3f7fa}
+  .cards{display:flex;gap:14px;flex-wrap:wrap;margin:6px 0 10px}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 18px;min-width:150px;flex:1}
+  .card .n{font-size:30px;font-weight:700;color:var(--tealdeep)} .card .l{color:var(--mut);font-size:12.5px;margin-top:3px}
+  .chip{display:inline-block;background:#e3f0ef;color:var(--tealdeep);border-radius:20px;padding:3px 11px;margin:2px 4px 2px 0;font-size:12.5px;font-weight:600}
+  .chip.o{background:#fbe9db;color:#9a4f17}
+  .bar{height:16px;background:var(--teal);border-radius:4px;display:inline-block;vertical-align:middle}
+  .barwrap{display:flex;align-items:center;gap:8px}
+  .barbg{flex:1;background:#eef3f7;border-radius:4px;overflow:hidden}
+  .note{background:var(--card);border:1px solid var(--border);border-left:4px solid var(--teal);border-radius:8px;padding:12px 16px;margin:12px 0;color:var(--ink);font-size:14px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media(max-width:860px){.grid2{grid-template-columns:1fr}}
+  iframe{width:100%;height:640px;border:1px solid var(--border);border-radius:10px;background:#fff}
+  .ifwrap h3{margin:16px 0 6px;font-size:15px} .ifwrap .cap{color:var(--mut);font-size:12.5px;margin:0 0 6px}
+  svg text{font:11px sans-serif;fill:var(--mut)}
+  footer{color:var(--mut);font-size:12.5px;padding:20px 28px;border-top:1px solid var(--border);margin-top:20px}
+  code{background:#eef3f7;padding:1px 5px;border-radius:4px;font-size:12.5px}
+</style>
+</head>
+<body>
+<header>
+  <h1>SOC-LLM — local-LLM SOC triage across five WRCCDC 2026 events</h1>
+  <p>Qualifier + five invitationals · ~31.9M network events · 5.46 TB · a 4B local model, a cloud reference, and behaviour over the whole window</p>
+</header>
+<nav id="nav"></nav>
+<main>
+  <section id="overview" class="panel on"></section>
+  <section id="ev" class="panel"></section>
+</main>
+<footer>
+  Generated from <code>flow_profile.py</code>, <code>netmap.py</code>, <code>beacon.py</code>, <code>day_classify.py</code> (local 4B) and
+  <code>cloud_adjudicate.py</code> (DeepSeek Flash silver labels). Connection graphs = <code>viz_netflow.py</code>; behaviour scatters = <code>viz_flows.py</code>.
+  Data in <code>data/&lt;event&gt;/</code>. Kaden Zobel · Southern Utah University.
+</footer>
+<script>
+const EV = [
+ {id:"quals",   name:"Qualifier",      events:4698049, teams:29, sigs:1802318, clf:32437,  cov:39.9, hosts:1208,
+   mix:{scan:107,flood:0,exfil:1,scoring:1348,c2:24},  auc:0.988, agree:96.6, tool:"feroxbuster (2.85M URL hits)"},
+ {id:"invitationals2", name:"Invitational 2", events:1287646, teams:33, sigs:57716, clf:5522, cov:93.7, hosts:330,
+   mix:{scan:29,flood:7,exfil:0,scoring:1808,c2:11},   auc:0.863, agree:76.2, tool:"nmap-heavy (25.8k)"},
+ {id:"invitationals3", name:"Invitational 3", events:12299126, teams:32, sigs:4485067, clf:6044, cov:16.4, hosts:0,
+   mix:{scan:42,flood:8,exfil:0,scoring:1497,c2:25},   auc:0.793, agree:63.2, tool:"dirbuster (27.8k URL hits)"},
+ {id:"invitationals4", name:"Invitational 4", events:5292927, teams:42, sigs:87869, clf:13001, cov:95.9, hosts:604,
+   mix:{scan:74,flood:10,exfil:1,scoring:1796,c2:63},  auc:0.851, agree:81.8, tool:"108 red/C2 hosts (most of the season)"},
+ {id:"inv5", name:"Invitational 5 (baseline)", events:2263201, teams:25, sigs:70691, clf:70691, cov:100, hosts:260,
+   mix:{scan:12,flood:8,exfil:0,scoring:2970,c2:70},   auc:null, agree:null, tool:"gobuster+sqlmap; 199 hand labels"},
+ {id:"invitationals6", name:"Invitational 6", events:6108640, teams:45, sigs:183070, clf:35462, cov:94.9, hosts:490,
+   mix:{scan:107,flood:7,exfil:1,scoring:2237,c2:71},  auc:0.986, agree:95.4, tool:"feroxbuster (1.31M URL hits)"},
+];
+const VOL = { // [wire traffic GB, avg rate Mbps] per event (orig_ip_bytes+resp_ip_bytes over the window)
+  quals:[1807,437], invitationals2:[424,119], invitationals3:[538,148], invitationals4:[1174,339], inv5:[430,134], invitationals6:[1087,302]};
+const TOTAL_TB = 5.46, TOTAL_FLOWS_M = 178, PEAK_MBPS = 437, AVG_MBPS = 253;
+const CROSS = {
+  archetypes_all:["scan","scoring-engine","beacon/C2"],
+  flood_in:5,
+  tradecraft_all:["nmap","C2 on port 80","dropped executables"],
+  gobuster_in:3, feroxbuster_in:2,
+  shapes_recurring:"7 behavioural actor-shapes recur in all 6 events",
+};
+const TIMELINE = { // inv5, threat confirmable at ~20 observations, hours into the window
+  bins:[0,0.5,1,1.5,2,2.5,3,3.5,4,4.5,5,5.5,6,6.5,7],
+  c2:[0,41,64,66,69,69,69,69,70,70,70,70,70,70,70],
+  scan:[0,7,8,10,10,11,11,12,12,12,12,12,12,12,12],
+  flood:[0,7,7,7,7,7,7,7,7,7,8,8,8,8,8],
+};
+const fmt=n=>n>=1e6?(n/1e6).toFixed(1)+"M":n>=1e3?(n/1e3).toFixed(n>=1e4?0:1)+"k":""+n;
+
+/* ---------- OVERVIEW ---------- */
+function overview(){
+  const o=document.getElementById("overview"); let h="";
+  h+=`<div class="cards">
+    <div class="card"><div class="n">${EV.length}</div><div class="l">competition events</div></div>
+    <div class="card"><div class="n">${TOTAL_TB} TB</div><div class="l">network traffic scanned</div></div>
+    <div class="card"><div class="n">31.9M</div><div class="l">events · ${TOTAL_FLOWS_M}M flows</div></div>
+    <div class="card"><div class="n">206</div><div class="l">team networks</div></div>
+    <div class="card"><div class="n">~3,000</div><div class="l">host profiles / event</div></div>
+  </div>
+  <div class="note" style="border-left-color:var(--tealdeep)">
+    <b>Could three Mac minis do this live?</b> Yes. The traffic peaked at <b>${PEAK_MBPS} Mbps</b> (quals; ${AVG_MBPS} Mbps
+    average) — well under what one machine running Zeek sustains (each Mac ingested ~280 Mbps on ~2 of its 12 cores). The model needs ~1 verdict/s and one Mac does ~2.5 — no cluster required; three Macs just process a season faster. And the 4B kept pace with the signature
+    stream (quals: 32k signatures cleared in ~70 min inside a 9-hour window, ~8× headroom). The bottleneck was never compute.</div>`;
+
+  h+=`<h2>The five events at a glance</h2>
+  <table><thead><tr><th>event</th><th>traffic</th><th>avg rate</th><th>network events</th><th>teams</th><th>distinct sigs</th>
+    <th>4B-scored</th><th>coverage</th><th>C2 / scan / flood</th><th>4B vs cloud AUC</th></tr></thead><tbody>`;
+  for(const e of EV){
+    const m=e.mix, v=VOL[e.id];
+    h+=`<tr><td><b>${e.name}</b></td><td>${(v[0]/1000).toFixed(2)} TB</td><td>${v[1]} Mbps</td><td>${fmt(e.events)}</td><td>${e.teams}</td><td>${fmt(e.sigs)}</td>
+      <td>${fmt(e.clf)}</td><td>${e.cov}%</td><td>${m.c2} / ${m.scan} / ${m.flood}</td>
+      <td>${e.auc?e.auc.toFixed(3):'<span style="color:#5B6B7A">baseline</span>'}</td></tr>`;
+  }
+  h+=`</tbody></table>
+  <p class="sub">Distinct-signature count explodes on quals (1.8M) and inv3 (4.5M) — HTTP path brute-forcing (feroxbuster, dirbuster) mints a signature per URL — yet host profiles stay ~3,000 every event. That's why behaviour, not alerts, is the right unit.</p>`;
+
+  h+=`<div class="grid2">
+    <div><h2>Does the local 4B track the cloud?</h2>
+      <div class="sub">4B AUC vs the DeepSeek-Flash silver label, on events it was never tuned on.</div>${aucBars()}</div>
+    <div><h2>The adversary is consistent across events</h2>
+      <div class="note"><b>In all ${EV.length} events:</b> archetypes ${CROSS.archetypes_all.map(c=>`<span class="chip">${c}</span>`).join("")}<br>
+      <b>Tradecraft:</b> ${CROSS.tradecraft_all.map(t=>`<span class="chip o">${t}</span>`).join("")}<br>
+      <span class="sub">gobuster in ${CROSS.gobuster_in}/${EV.length} · feroxbuster in ${CROSS.feroxbuster_in}/${EV.length} · flood/DoS in ${CROSS.flood_in}/${EV.length} · ${CROSS.shapes_recurring}.</span></div>
+      <h2 style="margin-top:18px">It finds the C2s as the day unfolds</h2>
+      <div class="sub">inv5 · threats confirmable once ~20 observations accumulate.</div>${timelineSvg()}</div>
+  </div>`;
+
+  h+=`<h2>Cost: own it vs rent it</h2>
+  <div class="note">Full cloud on every signature: <b>$59–157 / competition, every time.</b>
+   Local cluster: <b>~$3,900 one-time</b> (3 Mac minis) + <b>~$0.46</b> electricity/competition, offline, no recurring bill.
+   The behavioural tier triages a whole day for <b>~$0.18</b>. See <code>docs/COST.md</code>.</div>`;
+  o.innerHTML=h;
+}
+function aucBars(){
+  let h=`<div style="background:var(--card);border:1px solid var(--border);border-radius:10px;padding:14px 16px">`;
+  for(const e of EV){ if(e.auc===null) continue;
+    const pct=((e.auc-0.5)/0.5*100).toFixed(0);
+    h+=`<div style="margin:9px 0"><div style="display:flex;justify-content:space-between;font-size:13px">
+      <span><b>${e.name}</b></span><span>${e.auc.toFixed(3)} · ${e.agree}% agree</span></div>
+      <div class="barwrap"><div class="barbg"><div class="bar" style="width:${pct}%;background:${e.auc>=0.85?'var(--teal)':'var(--orange)'}"></div></div></div></div>`;
+  }
+  h+=`<div class="sub" style="margin-top:8px">bar = AUC scaled from 0.5 (chance) to 1.0. quals' sample skews malicious, inflating it.</div></div>`;
+  return h;
+}
+function timelineSvg(){
+  const W=430,H=190,pl=36,pb=24,pt=10,pr=8, bins=TIMELINE.bins, n=bins.length-1;
+  const x=i=>pl+(W-pl-pr)*(i/n), y=v=>pt+(H-pt-pb)*(1-v/75);
+  const line=(arr,c)=>`<polyline fill="none" stroke="${c}" stroke-width="2.5" points="${arr.map((v,i)=>x(i)+','+y(v)).join(" ")}"/>`;
+  let g=`<svg viewBox="0 0 ${W} ${H}" width="100%" style="background:var(--card);border:1px solid var(--border);border-radius:10px">`;
+  for(let v=0;v<=70;v+=35) g+=`<line x1="${pl}" y1="${y(v)}" x2="${W-pr}" y2="${y(v)}" stroke="#eef3f7"/><text x="4" y="${y(v)+3}">${v}</text>`;
+  for(let hh=0;hh<=7;hh++) g+=`<text x="${x(hh*2)-3}" y="${H-8}">${hh}h</text>`;
+  g+=line(TIMELINE.c2,"#0C4C49")+line(TIMELINE.scan,"#E8833C")+line(TIMELINE.flood,"#9FB3C0");
+  g+=`<text x="${pl+6}" y="${pt+12}" fill="#0C4C49" font-weight="700">C2 ▲ 41→70</text></svg>`;
+  g+=`<div class="sub">C2 (teal) · scanners (orange) · floods (grey). 41 of 70 C2 channels in the first 30 min; all 70 by hour 4.</div>`;
+  return g;
+}
+
+/* ---------- PER-EVENT ---------- */
+function eventPanel(e){
+  const m=e.mix, p=document.getElementById("ev");
+  const v=VOL[e.id];
+  let h=`<h2>${e.name}</h2>
+  <div class="cards">
+    <div class="card"><div class="n">${(v[0]/1000).toFixed(2)} TB</div><div class="l">traffic · ${v[1]} Mbps avg</div></div>
+    <div class="card"><div class="n">${fmt(e.events)}</div><div class="l">network events</div></div>
+    <div class="card"><div class="n">${e.teams}</div><div class="l">live teams</div></div>
+    <div class="card"><div class="n">${m.c2}</div><div class="l">C2 / beacon hosts</div></div>
+    <div class="card"><div class="n">${m.scan}</div><div class="l">scanners</div></div>
+    <div class="card"><div class="n">${m.flood}</div><div class="l">flood / DoS</div></div>
+    <div class="card"><div class="n">${e.auc?e.auc.toFixed(3):'—'}</div><div class="l">4B vs cloud AUC</div></div>
+  </div>
+  <div class="note">Scoring-engine (benign) profiles: <b>${m.scoring}</b> · distinct signatures: <b>${fmt(e.sigs)}</b> ·
+   4B scored the <b>${fmt(e.clf)}</b> signatures seen ≥10× (${e.cov}% of events). Notable: ${e.tool}.</div>
+  <div class="ifwrap"><h3>Who talked to whom — the connection graph</h3>
+    <p class="cap">From Zeek conn.log. Node size = volume; red edges = failure-dominated (scan-like); team hosts collapsed.</p>
+    <iframe src="data/${e.id}/netflow.html" loading="lazy"></iframe></div>
+  <div class="ifwrap"><h3>Behaviour fingerprints — fan-out vs failure &amp; egress</h3>
+    <p class="cap">Every host profiled; scanners upper-right, scoring-engine in low-failure columns, exfil/flood up the egress axis.</p>
+    <iframe src="data/${e.id}/flows.html" loading="lazy"></iframe></div>`;
+  p.innerHTML=h;
+}
+
+/* ---------- NAV ---------- */
+function build(){
+  const nav=document.getElementById("nav");
+  const tabs=[{id:"__ov",name:"Overview"}].concat(EV.map(e=>({id:e.id,name:e.name})));
+  tabs.forEach((t,i)=>{const b=document.createElement("button");b.textContent=t.name;b.dataset.id=t.id;
+    if(i===0)b.className="on";b.onclick=()=>show(t.id,b);nav.appendChild(b);});
+  overview();
+}
+function show(id,btn){
+  document.querySelectorAll("#nav button").forEach(b=>b.classList.toggle("on",b===btn));
+  const ov=document.getElementById("overview"), ev=document.getElementById("ev");
+  if(id==="__ov"){ov.classList.add("on");ev.classList.remove("on");}
+  else{ov.classList.remove("on");ev.classList.add("on");eventPanel(EV.find(e=>e.id===id));window.scrollTo(0,0);}
+}
+build();
+</script>
+</body>
+</html>

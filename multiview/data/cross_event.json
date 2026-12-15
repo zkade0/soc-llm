@@ -1,0 +1,454 @@
+{
+ "events": [
+  "quals",
+  "inv2",
+  "inv3",
+  "inv4",
+  "inv5",
+  "inv6"
+ ],
+ "mix": {
+  "quals": {
+   "normal": 901,
+   "scan?": 107,
+   "scoring-engine?": 1348,
+   "exfil?": 1,
+   "beacon/C2?": 24
+  },
+  "inv2": {
+   "flood/DoS?": 7,
+   "scan?": 29,
+   "normal": 519,
+   "beacon/C2?": 11,
+   "scoring-engine?": 1808
+  },
+  "inv3": {
+   "scan?": 42,
+   "normal": 1542,
+   "flood/DoS?": 8,
+   "beacon/C2?": 25,
+   "scoring-engine?": 1497
+  },
+  "inv4": {
+   "scan?": 74,
+   "flood/DoS?": 10,
+   "normal": 1112,
+   "beacon/C2?": 63,
+   "scoring-engine?": 1796,
+   "exfil?": 1
+  },
+  "inv5": {
+   "flood/DoS?": 8,
+   "scan?": 12,
+   "normal": 302,
+   "beacon/C2?": 70,
+   "scoring-engine?": 2970
+  },
+  "inv6": {
+   "scan?": 107,
+   "flood/DoS?": 7,
+   "normal": 857,
+   "beacon/C2?": 71,
+   "scoring-engine?": 2237,
+   "exfil?": 1
+  }
+ },
+ "archetype_events": {
+  "scan?": 6,
+  "flood/DoS?": 5,
+  "exfil?": 3,
+  "scoring-engine?": 6,
+  "beacon/C2?": 6
+ },
+ "universal_archetypes": [
+  "scan?",
+  "scoring-engine?",
+  "beacon/C2?"
+ ],
+ "tradecraft_events": {
+  "c2:non-http-on-80-target": 6,
+  "tool:feroxbuster": 2,
+  "tool:nmap": 6,
+  "served-executable": 6,
+  "tool:gobuster": 3,
+  "tool:wpscan": 2,
+  "tool:dirbuster": 1,
+  "tool:sqlmap": 2
+ },
+ "universal_tradecraft": [
+  "c2:non-http-on-80-target",
+  "tool:nmap",
+  "served-executable"
+ ],
+ "tradecraft_by_event": {
+  "quals": {
+   "c2:non-http-on-80-target": 59905,
+   "tool:feroxbuster": 2853402,
+   "tool:nmap": 5202,
+   "served-executable": 989,
+   "tool:gobuster": 303928
+  },
+  "inv2": {
+   "c2:non-http-on-80-target": 467,
+   "tool:nmap": 25849,
+   "served-executable": 116
+  },
+  "inv3": {
+   "tool:wpscan": 674,
+   "c2:non-http-on-80-target": 1064,
+   "tool:dirbuster": 27820,
+   "tool:nmap": 7582,
+   "served-executable": 292
+  },
+  "inv4": {
+   "c2:non-http-on-80-target": 252357,
+   "tool:nmap": 4066,
+   "served-executable": 305,
+   "tool:gobuster": 52818,
+   "tool:sqlmap": 12
+  },
+  "inv5": {
+   "tool:nmap": 733,
+   "c2:non-http-on-80-target": 75377,
+   "tool:gobuster": 43160,
+   "tool:wpscan": 224,
+   "served-executable": 16,
+   "tool:sqlmap": 3598
+  },
+  "inv6": {
+   "c2:non-http-on-80-target": 822,
+   "served-executable": 64,
+   "tool:feroxbuster": 1312986,
+   "tool:nmap": 5578
+  }
+ },
+ "recurring_signatures": {
+  "('scan?', 'fan3', 'beac1', 'eg3', 'fail')": [
+   "inv4",
+   "inv6",
+   "quals"
+  ],
+  "('scan?', 'fan2', 'beac1', 'eg1', 'fail')": [
+   "inv2",
+   "inv3",
+   "inv4",
+   "inv5",
+   "inv6",
+   "quals"
+  ],
+  "('scan?', 'fan2', 'beac1', 'eg0', 'fail')": [
+   "inv2",
+   "inv3",
+   "inv4",
+   "quals"
+  ],
+  "('scan?', 'fan2', 'beac0', 'eg1', 'fail')": [
+   "inv2",
+   "inv3",
+   "inv4",
+   "inv5",
+   "inv6",
+   "quals"
+  ],
+  "('scoring-engine?', 'fan2', 'beac1', 'eg1', 'est')": [
+   "inv2",
+   "inv4",
+   "quals"
+  ],
+  "('scoring-engine?', 'fan2', 'beac0', 'eg1', 'est')": [
+   "inv2",
+   "inv3",
+   "inv4",
+   "inv5",
+   "inv6",
+   "quals"
+  ],
+  "('scoring-engine?', 'fan2', 'beac0', 'eg0', 'mix')": [
+   "inv2",
+   "inv3",
+   "inv4",
+   "inv5",
+   "inv6",
+   "quals"
+  ],
+  "('scoring-engine?', 'fan2', 'beac0', 'eg0', 'est')": [
+   "inv2",
+   "inv3",
+   "inv4",
+   "inv5",
+   "inv6",
+   "quals"
+  ],
+  "('scoring-engine?', 'fan2', 'beac0', 'eg1', 'mix')": [
+   "inv3",
+   "inv4",
+   "inv6",
+   "quals"
+  ],
+  "('scan?', 'fan2', 'beac0', 'eg0', 'fail')": [
+   "inv2",
+   "inv3",
+   "inv4",
+   "inv5",
+   "inv6",
+   "quals"
+  ],
+  "('scoring-engine?', 'fan2', 'beac1', 'eg0', 'mix')": [
+   "inv4",
+   "quals"
+  ],
+  "('beacon/C2?', 'fan0', 'beac1', 'eg0', 'est')": [
+   "inv2",
+   "inv3",
+   "inv4",
+   "inv5",
+   "inv6",
+   "quals"
+  ],
+  "('flood/DoS?', 'fan0', 'beac1', 'eg3', 'fail')": [
+   "inv2",
+   "inv4",
+   "inv5"
+  ],
+  "('flood/DoS?', 'fan0', 'beac0', 'eg3', 'fail')": [
+   "inv2",
+   "inv3",
+   "inv4",
+   "inv5",
+   "inv6"
+  ],
+  "('scan?', 'fan3', 'beac0', 'eg1', 'fail')": [
+   "inv2",
+   "inv4",
+   "inv5"
+  ],
+  "('scan?', 'fan3', 'beac1', 'eg2', 'fail')": [
+   "inv2",
+   "inv3",
+   "inv5"
+  ],
+  "('scoring-engine?', 'fan1', 'beac0', 'eg1', 'est')": [
+   "inv2",
+   "inv5"
+  ],
+  "('flood/DoS?', 'fan1', 'beac1', 'eg3', 'fail')": [
+   "inv2",
+   "inv3",
+   "inv4",
+   "inv5",
+   "inv6"
+  ],
+  "('scoring-engine?', 'fan1', 'beac0', 'eg0', 'est')": [
+   "inv2",
+   "inv3",
+   "inv4",
+   "inv5",
+   "inv6"
+  ],
+  "('flood/DoS?', 'fan0', 'beac0', 'eg2', 'fail')": [
+   "inv3",
+   "inv5"
+  ],
+  "('scan?', 'fan1', 'beac0', 'eg0', 'fail')": [
+   "inv3",
+   "inv5"
+  ],
+  "('scoring-engine?', 'fan1', 'beac0', 'eg0', 'mix')": [
+   "inv3",
+   "inv4",
+   "inv5",
+   "inv6"
+  ]
+ },
+ "ip_reuse_red": {
+  "10.2.1.5": [
+   "inv2",
+   "inv6",
+   "quals"
+  ],
+  "10.234.234.234": [
+   "inv2",
+   "inv3",
+   "inv4",
+   "inv5",
+   "quals"
+  ],
+  "10.226.38.231": [
+   "inv2",
+   "inv3"
+  ],
+  "10.213.37.35": [
+   "inv2",
+   "inv3",
+   "inv5"
+  ],
+  "10.207.139.254": [
+   "inv2",
+   "inv3"
+  ],
+  "10.195.72.205": [
+   "inv3",
+   "inv4"
+  ],
+  "10.193.202.204": [
+   "inv4",
+   "inv5"
+  ],
+  "10.0.31.17": [
+   "inv4",
+   "inv5"
+  ],
+  "10.198.226.77": [
+   "inv4",
+   "inv5"
+  ]
+ },
+ "ip_reuse_sources": {
+  "10.2.1.5": [
+   "inv2",
+   "inv6",
+   "quals"
+  ],
+  "10.193.63.150": [
+   "inv6",
+   "quals"
+  ],
+  "10.2.1.6": [
+   "inv6",
+   "quals"
+  ],
+  "::1": [
+   "inv2",
+   "inv3",
+   "inv4",
+   "inv5",
+   "inv6",
+   "quals"
+  ],
+  "10.202.145.80": [
+   "inv4",
+   "quals"
+  ],
+  "10.1.3.20": [
+   "inv2",
+   "inv3",
+   "inv4",
+   "inv5",
+   "inv6"
+  ],
+  "10.1.3.6": [
+   "inv2",
+   "inv3",
+   "inv4",
+   "inv5",
+   "inv6"
+  ],
+  "10.1.3.5": [
+   "inv2",
+   "inv3",
+   "inv4",
+   "inv5",
+   "inv6"
+  ],
+  "10.1.3.3": [
+   "inv2",
+   "inv3",
+   "inv4",
+   "inv5",
+   "inv6"
+  ],
+  "10.1.3.1": [
+   "inv2",
+   "inv3",
+   "inv4",
+   "inv5",
+   "inv6"
+  ],
+  "10.1.3.2": [
+   "inv2",
+   "inv3",
+   "inv4",
+   "inv5",
+   "inv6"
+  ],
+  "10.234.234.234": [
+   "inv2",
+   "inv3",
+   "inv4",
+   "inv5",
+   "inv6"
+  ],
+  "10.246.65.85": [
+   "inv2",
+   "inv5"
+  ],
+  "10.239.119.101": [
+   "inv2",
+   "inv6"
+  ],
+  "10.1.3.4": [
+   "inv3",
+   "inv4",
+   "inv5",
+   "inv6"
+  ],
+  "10.0.31.17": [
+   "inv3",
+   "inv4",
+   "inv5"
+  ],
+  "10.195.72.205": [
+   "inv3",
+   "inv4",
+   "inv6"
+  ],
+  "10.242.170.75": [
+   "inv3",
+   "inv5"
+  ],
+  "10.198.163.25": [
+   "inv3",
+   "inv6"
+  ],
+  "10.198.226.77": [
+   "inv4",
+   "inv5"
+  ],
+  "10.249.80.218": [
+   "inv4",
+   "inv5"
+  ],
+  "10.225.222.123": [
+   "inv5",
+   "inv6"
+  ],
+  "10.226.99.201": [
+   "inv5",
+   "inv6"
+  ],
+  "10.219.52.61": [
+   "inv5",
+   "inv6"
+  ],
+  "10.245.198.129": [
+   "inv5",
+   "inv6"
+  ],
+  "10.201.95.189": [
+   "inv5",
+   "inv6"
+  ],
+  "10.207.15.34": [
+   "inv5",
+   "inv6"
+  ],
+  "10.248.176.123": [
+   "inv5",
+   "inv6"
+  ],
+  "10.202.206.27": [
+   "inv5",
+   "inv6"
+  ]
+ }
+}

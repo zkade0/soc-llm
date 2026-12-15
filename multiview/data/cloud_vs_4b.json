@@ -1,0 +1,52 @@
+[
+ {
+  "event": "quals",
+  "overlap": 498,
+  "mean_4b": 0.907,
+  "mean_cloud": 0.909,
+  "pearson": 0.865,
+  "agree_0.5": 0.966,
+  "auc_4b_vs_cloud": 0.988,
+  "cloud_mal_frac": 0.95
+ },
+ {
+  "event": "invitationals2",
+  "overlap": 499,
+  "mean_4b": 0.458,
+  "mean_cloud": 0.503,
+  "pearson": 0.771,
+  "agree_0.5": 0.762,
+  "auc_4b_vs_cloud": 0.863,
+  "cloud_mal_frac": 0.575
+ },
+ {
+  "event": "invitationals3",
+  "overlap": 500,
+  "mean_4b": 0.32,
+  "mean_cloud": 0.409,
+  "pearson": 0.513,
+  "agree_0.5": 0.632,
+  "auc_4b_vs_cloud": 0.793,
+  "cloud_mal_frac": 0.516
+ },
+ {
+  "event": "invitationals4",
+  "overlap": 500,
+  "mean_4b": 0.527,
+  "mean_cloud": 0.56,
+  "pearson": 0.654,
+  "agree_0.5": 0.818,
+  "auc_4b_vs_cloud": 0.851,
+  "cloud_mal_frac": 0.62
+ },
+ {
+  "event": "invitationals6",
+  "overlap": 499,
+  "mean_4b": 0.841,
+  "mean_cloud": 0.818,
+  "pearson": 0.904,
+  "agree_0.5": 0.954,
+  "auc_4b_vs_cloud": 0.986,
+  "cloud_mal_frac": 0.848
+ }
+]

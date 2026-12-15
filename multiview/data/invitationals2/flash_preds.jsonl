@@ -1,0 +1,499 @@
+{"signature": "[\"HTTP\", \"HEAD\", \"/admin_area/index.cfm\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"020/01/30727820_8b8f1daba7861652ba8a99b41f348ddd49b4f8cf.cab\", \"Windows-Update-Agent/10.0.10011.16384 Cl\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/_mt/mt.cgi\", \"() { _; } >_[$($())] { echo Content-Type\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/changelog.txt\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/query.cgi\", \"() { ignored; }; echo Content-Type: text\"]", "p": 0.97}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.0.31.18\"]", "p": 0.92}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (Linux; Android 10; CLT-L29)\"]", "p": 0.12}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (iPhone; CPU iPhone OS 15_4_\"]", "p": 0.03}
+{"signature": "[\"SSL\", \"akamaized.net\", 443, null, null, false]", "p": 0.03}
+{"signature": "[\"KERBEROS\", \"AP\", 445]", "p": 0.86}
+{"signature": "[\"HTTP\", \"GET\", \"/index.action\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"POST\", \"/realms/master/protocol/openid-connect/token\", \"python-requests/2.32.5\", \"client_id=account-console&username=rpate\"]", "p": 0.94}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"msnbot/1.1 ( http://search.msn.com/msnbo\"]", "p": 0.72}
+{"signature": "[\"HTTP\", \"GET\", \"/main/g/gcc-defaults/gcc-x86-64-linux-gnu_14.2.0-1_amd64.deb\", \"Debian APT-HTTP/1.3 (3.0.3)\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"HEAD\", \"/admin.asp\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (X11; Linux i686; rv:28.0) G\"]", "p": 0.5}
+{"signature": "[\"NTLM\", \"svc_svc_svc\", 445]", "p": 0.93}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (Linux; Android 11; M2007J3S\"]", "p": 0.08}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (X11; Linux 3.8-6.dmz.1-liqu\"]", "p": 0.85}
+{"signature": "[\"HTTP\", \"GET\", \"/index.php\", \"Mozilla/5.0 (Windows NT 6.1; Win64; x64;\"]", "p": 0.5}
+{"signature": "[\"SSL\", \"nelreports.net\", 443, null, null, false]", "p": 0.88}
+{"signature": "[\"HTTP\", \"GET\", \"/HNAP1/\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/cgi-bin/mt-static/mt-load.cgi\", \"() { ignored; }; echo Content-Type: text\"]", "p": 0.99}
+{"signature": "[\"NTLM\", \"mint\", 445]", "p": 0.9}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (X11; U; Linux ppc; en-US; r\"]", "p": 0.5}
+{"signature": "[\"CONN\", \"normal\", [\"22/tcp\", \"53/udp\"]]", "p": 0.5}
+{"signature": "[\"HTTP\", \"HEAD\", \"/administrator/login.asp\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.95}
+{"signature": "[\"SSL\", \"opera.com\", 443, \"ok\", null, false]", "p": 0.02}
+{"signature": "[\"WEIRD\", \"HTTP_bad_content_length\"]", "p": 0.3}
+{"signature": "[\"HTTP\", \"POST\", \"/api/views/fields\", \"Mozilla/5.0 (Windows NT 10.0; Win64; x64\", \"{\\\"timerange\\\":{\\\"type\\\":\\\"absolute\\\",\\\"from\\\":\\\"\"]", "p": 0.12}
+{"signature": "[\"DNS\", \"zemanta.com\", \"A\"]", "p": 0.04}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (Windows NT 6.2; WOW64) Appl\"]", "p": 0.08}
+{"signature": "[\"DCE_RPC\", \"netlogon\", 49667]", "p": 0.82}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Opera/9.80 (S60; SymbOS; Opera Mobi/499;\"]", "p": 0.0}
+{"signature": "[\"HTTP\", \"PRI\", 8000]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Twitterbot/1.0\"]", "p": 0.1}
+{"signature": "[\"HTTP\", \"HEAD\", \"/panel-administracion/index.jsp\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/p.sh\", \"curl/8.11.1\"]", "p": 0.95}
+{"signature": "[\"HTTP\", \"HEAD\", \"/admin2.php\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"POST\", \"/OA_HTML/configurator/UiServlet\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\", \"redirectFromJsp=N&getUiType=<@urlencode_\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"018/10/27556551_4511c7e87f6ecfdb50ce113890688ee457ee48b7.cab\", \"Windows-Update-Agent/10.0.10011.16384 Cl\"]", "p": 0.0}
+{"signature": "[\"HTTP\", \"GET\", \"/api/v1/buckets/dinosaur-inspiration/versioning\", \"Mozilla/5.0 (X11; Linux x86_64; rv:140.0\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/ui/api/v1/system/auth/screen/footer\", \"Mozilla/5.0 (Windows NT 10.0; Win64; x64\"]", "p": 0.03}
+{"signature": "[\"CONN\", \"normal\", [\"22/tcp\", \"80/tcp\", \"8080/tcp\"]]", "p": 0.92}
+{"signature": "[\"HTTP\", \"GET\", \"/sse\", \"\"]", "p": 0.7}
+{"signature": "[\"DNS\", \"team12-badlands.local\", null]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/logout\", \"\"]", "p": 0.08}
+{"signature": "[\"CONN\", \"normal\", [\"137/udp\", \"138/udp\"]]", "p": 0.5}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.199.4.37\"]", "p": 0.91}
+{"signature": "[\"PROTO-MISMATCH\", \"SSL\", \"10.100.100.104:8080\"]", "p": 0.7}
+{"signature": "[\"HTTP\", \"GET\", \"/debug/\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"HEAD\", \"/channel_detail.php\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"WEIRD\", \"SYN_seq_jump\"]", "p": 0.1}
+{"signature": "[\"HTTP\", \"GET\", \"/watershell.tar.gz\", \"Wget/1.21.2\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/api/system/inputs\", \"Mozilla/5.0 (Macintosh; Intel Mac OS X 1\"]", "p": 0.1}
+{"signature": "[\"HTTP\", \"HEAD\", \"/\", \"AnyConnect Darwin_i386 3.1.05160\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/pool/main/b/base-files/motd-news-config_12ubuntu4.7_all.deb\", \"Debian APT-HTTP/1.3 (2.4.9) non-interact\"]", "p": 0.03}
+{"signature": "[\"HTTP\", \"HEAD\", \"/admincp/index.html\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.98}
+{"signature": "[\"DNS\", \"fernbank\", \"*\"]", "p": 0.1}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (Linux; U; Android 4.4.2; en\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (Linux; Android 11; Pixel 4)\"]", "p": 0.15}
+{"signature": "[\"HTTP\", \"HEAD\", \"/admincontrol/login.asp\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (X11; U; Linux x86_64; en-AU\"]", "p": 0.08}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (Symbian/3; Series60/5.2 Nok\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"HEAD\", \"/admin/adminLogin.html\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/credit/\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"HEAD\", \"/phpMyAdmin-2.6.4/\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"025/10/44004520_1694bc4088c01ffe42a3a78d3acd9a3ab52c58cb.cab\", \"Windows-Update-Agent/10.0.10011.16384 Cl\"]", "p": 0.03}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (Linux; Android 12; SM-G998U\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/dms/\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.96}
+{"signature": "[\"DNS\", \"team18-badlands.local\", null]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/4.1 (compatible; MSIE 5.0; Symbi\"]", "p": 0.82}
+{"signature": "[\"HTTP\", \"GET\", \"/servlets/\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.99}
+{"signature": "[\"DNS\", \"he.net\", \"A\"]", "p": 0.1}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.100.106.12\"]", "p": 0.5}
+{"signature": "[\"DNS\", \"wccomps.org\", \"AAAA\"]", "p": 0.5}
+{"signature": "[\"DNS\", \"ntop.org\", \"AAAA\"]", "p": 0.06}
+{"signature": "[\"SSL\", \"casalemedia.com\", 443, null, null, false]", "p": 0.04}
+{"signature": "[\"DNS\", \"mediawiki.org\", \"HTTPS\"]", "p": 0.03}
+{"signature": "[\"HTTP\", \"GET\", \"/index.php\", \"Mozilla/5.0 (Linux; Android 11; HD1913) \"]", "p": 0.1}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"msnbot-media/1.1 ( http://search.msn.com\"]", "p": 0.5}
+{"signature": "[\"RDP\", \"codom\", 3389]", "p": 0.9}
+{"signature": "[\"HTTP\", \"GET\", \"025/10/44083037_ae1880c2accf4f28d311d5804fb0607dbcb92115.cab\", \"Windows-Update-Agent/10.0.10011.16384 Cl\"]", "p": 0.03}
+{"signature": "[\"NTLM\", \"Administrator\", 445]", "p": 0.92}
+{"signature": "[\"HTTP\", \"HEAD\", \"/rss.php\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"DNS\", \"cogentco.com\", \"A\"]", "p": 0.05}
+{"signature": "[\"DNS\", \"princeton.edu\", \"AAAA\"]", "p": 0.5}
+{"signature": "[\"DNS\", \"fwupd.org\", \"A\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"HEAD\", \"/wwwlog/\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.95}
+{"signature": "[\"HTTP\", \"HEAD\", \"/respaldo.sql\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (Linux; Android 12; M2101K6G\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"WebZIP/3.5 (http://www.spidersoft.com)\"]", "p": 0.85}
+{"signature": "[\"HTTP\", \"HEAD\", \"/admincontrol.asp\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/share/\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"INF/maven/com.atlassian.jira/jira-webapp-dist/pom.properties\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"HEAD\", \"/webadmin.aspx\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.98}
+{"signature": "[\"SSL\", \"quantumdex.io\", 443, null, null, false]", "p": 0.78}
+{"signature": "[\"SSH\", \"SSH-2.0-TenableRocks\", null]", "p": 0.97}
+{"signature": "[\"PROTO-MISMATCH\", \"HTTP\", \"10.100.100.37:5985\"]", "p": 0.7}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (Linux; Android 10; DL1036) \"]", "p": 0.08}
+{"signature": "[\"HTTP\", \"GET\", \"/ubuntu/pool/main/a/apt/apt-utils_2.4.14_amd64.deb\", \"Debian APT-HTTP/1.3 (2.4.9) non-interact\"]", "p": 0.01}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (Linux; U; Android 1.5; de-d\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/csamc52/webadmin\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.85}
+{"signature": "[\"DNS\", \"nic.uk\", \"A\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"HEAD\", \"/pages/admin/admin-login.php\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"KERBEROS\", \"TGS\", 88]", "p": 0.86}
+{"signature": "[\"SSL\", \"futureplc.com\", 443, null, null, false]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (Windows NT 6.1; WOW64; Trid\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"MobileSafari/600.1.4 CFNetwork/711.1.12 \"]", "p": 0.5}
+{"signature": "[\"LDAP_SEARCH\", \"None\", 3268]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/webapps/login/index.html\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/cluster/cluster\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/main/g/gcc-defaults/cpp-x86-64-linux-gnu_14.2.0-1_amd64.deb\", \"Debian APT-HTTP/1.3 (3.0.3)\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/_vti_pvt/service.pwd\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"LDAP_SEARCH\", \"dc=great,dc=cretaceous\", 389]", "p": 0.97}
+{"signature": "[\"CONN\", \"port-scan\", \"10.192.46.117\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/gwadmin-console/login.jsp\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.85}
+{"signature": "[\"DNS\", \"graylog.cloud\", \"HTTPS\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"HEAD\", \"/certa.nsf\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.95}
+{"signature": "[\"HTTP\", \"GET\", \"//idcplg\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.92}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (BeOS; U; BeOS BePC; en-US; \"]", "p": 0.5}
+{"signature": "[\"DNS\", \"doubleclick.net\", \"HTTPS\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/assets/js/monaco.7b7c6632.js\", \"Mozilla/5.0 (Windows NT 10.0; Win64; x64\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"r_config/org.graylog2.indexer.searches.SearchesClusterConfig\", \"Mozilla/5.0 (Macintosh; Intel Mac OS X 1\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/api/contentstream/settings/admin\", \"Mozilla/5.0 (Macintosh; Intel Mac OS X 1\"]", "p": 0.85}
+{"signature": "[\"HTTP\", \"GET\", \"l/main/libx/libxpm/libxpm4_3.5.12-1ubuntu0.22.04.2_amd64.deb\", \"Debian APT-HTTP/1.3 (2.4.9) non-interact\"]", "p": 0.03}
+{"signature": "[\"CONN\", \"normal\", [\"443/udp\", \"53/udp\"]]", "p": 0.08}
+{"signature": "[\"HTTP\", \"GET\", \"025/10/44004571_8e3d95e906bbc01decd4aa080f82098a48334973.cab\", \"Windows-Update-Agent/10.0.10011.16384 Cl\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/pkiops/certs/MicWinProPCA2011_2011-10-19.crt\", \"Microsoft-CryptoAPI/10.0\"]", "p": 0.0}
+{"signature": "[\"HTTP\", \"GET\", \"/Dashboard/Dashboard.html\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/directorymanager/\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/spino.html\", \"Mozilla/5.0 (Windows NT 10.0; WOW64) App\"]", "p": 0.05}
+{"signature": "[\"SSH\", \"SSH-2.0-OpenSSH_7.6p1 Ubuntu-4ubuntu0.3\", false]", "p": 0.6}
+{"signature": "[\"HTTP\", \"HEAD\", \"/NessusClient.swf\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.95}
+{"signature": "[\"DNS\", \"ISATAP\", \"NIMLOC\"]", "p": 0.82}
+{"signature": "[\"HTTP\", \"GET\", \"/index.php\", \"Mozilla/5.0 (Linux; Android 8.0.0; Pixel\"]", "p": 0.15}
+{"signature": "[\"HTTP\", \"HEAD\", \"/logs/\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.94}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (Linux; Android 7.0; Nexus 9\"]", "p": 0.03}
+{"signature": "[\"HTTP\", \"GET\", \"/main/g/gcc-11/gcc-11-base_11.4.0-1ubuntu1~22.04.2_amd64.deb\", \"Debian APT-HTTP/1.3 (2.4.9) non-interact\"]", "p": 0.03}
+{"signature": "[\"DNS\", \"vidazoo.services\", \"HTTPS\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"HEAD\", \"/joomla/administrator\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"HEAD\", \"/administrator/account.php\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"CONN\", \"normal\", [\"3/icmp\"]]", "p": 0.12}
+{"signature": "[\"CONN\", \"normal\", [\"137/udp\", \"443/tcp\", \"53/udp\"]]", "p": 0.9}
+{"signature": "[\"DNS\", \"twitter.com\", \"HTTPS\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/nifi/\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.84}
+{"signature": "[\"HTTP\", \"HEAD\", \"/bookmark.nsf\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"HEAD\", \"/adminarea/login.asp\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.99}
+{"signature": "[\"DNS\", \"digitaloceanspaces.com\", \"A\"]", "p": 0.08}
+{"signature": "[\"WEIRD\", \"dnp3_corrupt_header_checksum\"]", "p": 0.78}
+{"signature": "[\"HTTP\", \"HEAD\", \"/x_logo.gif\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.95}
+{"signature": "[\"HTTP\", \"GET\", \"/appraiseradl/2018_10_18_05_01_x64.cab\", \"WicaAgent\"]", "p": 0.02}
+{"signature": "[\"DNS\", \"microsoftonline.com\", \"HTTPS\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/debian/pool/main/x/xz-utils/xz-utils_5.8.1-1_amd64.deb\", \"Debian APT-HTTP/1.3 (3.0.3)\"]", "p": 0.01}
+{"signature": "[\"SSL\", \"onetag-sys.com\", 443, null, null, false]", "p": 0.1}
+{"signature": "[\"HTTP\", \"GET\", \"/assets/img/logo.svg\", \"Mozilla/5.0 (X11; Linux x86_64; rv:143.0\"]", "p": 0.0}
+{"signature": "[\"HTTP\", \"GET\", \"10393183db33dc30ceda9159e105143e5011e9d541beeed8d61db60f42da\", \"Debian APT-HTTP/1.3 (2.4.9) non-interact\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"025/09/43867358_02f1932d2ab7e72e36a35e62fdb5617d38628d8c.cab\", \"Windows-Update-Agent/10.0.10011.16384 Cl\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (Windows NT 6.2) AppleWebKit\"]", "p": 0.12}
+{"signature": "[\"HTTP\", \"GET\", \"/scmadmin/LocalIndex.html\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.82}
+{"signature": "[\"HTTP\", \"HEAD\", \"javascript/fckeditor/editor/filemanager/connectors/test.html\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.99}
+{"signature": "[\"CONN\", \"normal\", [\"0/icmp\", \"443/tcp\"]]", "p": 0.1}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.100.114.37\"]", "p": 0.5}
+{"signature": "[\"DNS\", \"awsdns-57.com\", \"A\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/ddrint/\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (Windows; U; Windows NT 6.0 \"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"HEAD\", \"/admin/admin.jsp\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (Linux; Android 11; RMX2027)\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"615796a5df83d3c8db4fce17b355a4bd41a97ac8e12649ca96faccbe6cab\", \"Debian APT-HTTP/1.3 (3.0.3)\"]", "p": 0.0}
+{"signature": "[\"HTTP\", \"GET\", \"/index.php\", \"Mozilla/5.0 (Linux; Android 12; SM-G780G\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (Linux; Android 11; Redmi No\"]", "p": 0.07}
+{"signature": "[\"HTTP\", \"HEAD\", \"/bb-admin/index.asp\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (Linux; Android 6.0.1; SM-G9\"]", "p": 0.2}
+{"signature": "[\"HTTP\", \"GET\", \"022/07/37188650_f99dc35493b65a10fc5376f2f02e77f505ee625d.cab\", \"Windows-Update-Agent/10.0.10011.16384 Cl\"]", "p": 0.01}
+{"signature": "[\"HTTP\", \"GET\", \"/albatross/A3Suite\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.78}
+{"signature": "[\"SSL\", \"archive.org\", 443, null, null, false]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/repository/CRL/Intel External Basic Policy CA(1).crl\", \"Microsoft-CryptoAPI/10.0\"]", "p": 0.0}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (X11; FreeBSD amd64; rv:54.0\"]", "p": 0.08}
+{"signature": "[\"HTTP\", \"GET\", \"/scripts/\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"SSL\", \"liquibase.com\", 443, null, null, false]", "p": 0.1}
+{"signature": "[\"SSL\", \"3lift.com\", 443, null, null, false]", "p": 0.12}
+{"signature": "[\"HTTP\", \"GET\", \"/misc/drupal.js\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.82}
+{"signature": "[\"HTTP\", \"PROPFIND\", \"/\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\", \"<?xml version=\\\"N.N\\\"?>\\r <a:propfind xmlns\"]", "p": 0.92}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (iPhone; CPU iPhone OS 9_2 l\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/directories/\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/DMR/\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.98}
+{"signature": "[\"DNS\", \"thrtle.com\", \"A\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"HEAD\", \"/admincontrol/login.aspx\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Opera/9.30 (Nintendo Wii; U; ; 2047-7; e\"]", "p": 0.15}
+{"signature": "[\"HTTP\", \"GET\", \"/dms2/Login.jsp\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.75}
+{"signature": "[\"FILE\", \"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet\", \"HTTP\"]", "p": 0.1}
+{"signature": "[\"HTTP\", \"GET\", \"/index.php\", \"Mozilla/5.0 (iPhone; CPU iPhone OS 15_4 \"]", "p": 0.12}
+{"signature": "[\"SSL\", \"google-analytics.com\", 443, null, null, false]", "p": 0.03}
+{"signature": "[\"DNS\", \"sharethrough.com\", \"A\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/fileadmin/\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 1.0}
+{"signature": "[\"HTTP\", \"GET\", \"/reports/\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/dbbackup.txt\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"NTLM\", \"TREX$\", 49668]", "p": 0.82}
+{"signature": "[\"HTTP\", \"GET\", \"/avatars/e30b48c311c34db5d2cdb375dd5e7a29\", \"Mozilla/5.0 (Macintosh; Intel Mac OS X 1\"]", "p": 0.05}
+{"signature": "[\"DNS\", \"canonical.com\", null]", "p": 0.03}
+{"signature": "[\"HTTP\", \"GET\", \"/..../..../..../..../..../..../..../..../..../winnt/win.ini\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.98}
+{"signature": "[\"SSH\", \"SSH-1.5-SSH-2.0-TenableRocks\", null]", "p": 0.5}
+{"signature": "[\"DNS\", \"akamaitechnologies.com\", \"A\"]", "p": 0.03}
+{"signature": "[\"HTTP\", \"HEAD\", \"/phpMyAdmin-2.8.0-rc2/\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"SSL\", \"adnxs.com\", 443, null, null, false]", "p": 0.03}
+{"signature": "[\"HTTP\", \"HEAD\", \"/admin2/index.jsp\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/datafiles/\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/oo/\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.78}
+{"signature": "[\"DNS\", \"nist.gov\", \"A\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Peach/1.01 (Ubuntu 8.04 LTS; U; en)\"]", "p": 0.01}
+{"signature": "[\"SSL\", \"google.be\", 443, null, null, false]", "p": 0.05}
+{"signature": "[\"SSL\", \"googlezip.net\", 443, null, null, false]", "p": 0.05}
+{"signature": "[\"HTTP\", \"POST\", \"/realms/master/protocol/openid-connect/token\", \"python-requests/2.32.5\", \"client_id=account-console&username=flin&\"]", "p": 0.93}
+{"signature": "[\"HTTP\", \"HEAD\", \"/admin/login.jsp\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/ajordan/GCWebapp/tree-view/branch/main/\", \"Mozilla/5.0 (Macintosh; Intel Mac OS X 1\"]", "p": 0.9}
+{"signature": "[\"SSL\", \"everesttech.net\", 443, \"ok\", null, false]", "p": 0.05}
+{"signature": "[\"HTTP\", \"POST\", \"/ui/api/v1/access/auth/login\", \"Mozilla/5.0 (Macintosh; Intel Mac OS X 1\", \"{\\\"username\\\":\\\"Admin\\\",\\\"password\\\":\\\"T\\\"}\"]", "p": 0.93}
+{"signature": "[\"HTTP\", \"GET\", \"/SchneiderUPS/\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.9}
+{"signature": "[\"HTTP\", \"GET\", \"/cobalt-images/\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"POST\", \"/\", \"Mozilla/5.0 (compatible; Nmap Scripting \", \"<?xml version=\\\"N.N\\\" encoding=\\\"UTF-N\\\"?> <\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/properties/description.dhtml\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.82}
+{"signature": "[\"HTTP\", \"HEAD\", \"/administrator/account.html\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"08e2e6f6afe41e7abd0ab16cdb4a80ca730b69f9f5d2ace002e6ed7b0f6e\", \"Debian APT-HTTP/1.3 (2.4.9) non-interact\"]", "p": 0.01}
+{"signature": "[\"HTTP\", \"GET\", \"/INSTALL.pgsql.txt\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"025/10/44004476_5ff5c43a0f51c2280df0dda0e83e859addb0ebff.cab\", \"Windows-Update-Agent/10.0.10011.16384 Cl\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/ad_click.asp\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.85}
+{"signature": "[\"HTTP\", \"GET\", \"/api/v1/repos/rnormandy/rideAPI/commits\", \"python-requests/2.32.5\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (Windows NT 6.3; Win64; x64)\"]", "p": 0.05}
+{"signature": "[\"CONN\", \"normal\", [\"0/icmp\", \"53/udp\"]]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/index.php\", \"Mozilla/5.0 (Linux; U; Android 1.5; de-d\"]", "p": 0.88}
+{"signature": "[\"SSL\", \"adroll.com\", 443, null, null, false]", "p": 0.05}
+{"signature": "[\"DNS\", \"pastebin.com\", \"A\"]", "p": 0.6}
+{"signature": "[\"SSL\", \"cloudflare-ech.com\", 443, null, null, false]", "p": 0.08}
+{"signature": "[\"HTTP\", \"PUT\", \"/test/ransom.txt\", \"MinIO (linux; amd64) minio-go/v7.0.90 mc\", \"Nb;chunk-signature=T\\r \\u0c30\\u0c46\\u0c21\\u0c4d\\u200c\\u0c1f\\u0c40\\u0c2e\\u0c4d \\u0c39\\u0c3e\\u0c2f\\u0c4d \\u0c1a\\u0c46\\u0c2a\"]", "p": 0.96}
+{"signature": "[\"DNS\", \"pypi.org\", \"A\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/chassis/config/GeneralChassisConfig.html\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.78}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (X11; U; Linux i686; it; rv:\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"HEAD\", \"/administrator/index.php\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"HEAD\", \"/officescan/console/html/ClientInstall/officescannt.htm\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"023/06/39192594_68b190454c86e18d936dae16b73b684d7de503ab.cab\", \"Windows-Update-Agent/10.0.10011.16384 Cl\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/index.php\", \"Opera/9.0 (Macintosh; PPC Mac OS X; U; e\"]", "p": 0.5}
+{"signature": "[\"FILE\", \"application/x-dosexec\", \"HTTP\"]", "p": 0.93}
+{"signature": "[\"HTTP\", \"GET\", \"tX+BgQQU7NfjgtJxXWRM3y5nP+e6mK4cD08CEAitQLJg0pxMn17Nqb2Trtk=\", \"Microsoft-CryptoAPI/10.0\"]", "p": 0.0}
+{"signature": "[\"HTTP\", \"GET\", \"/upnp/BasicDevice.xml\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.82}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (Linux; U; Android 1.1; en-g\"]", "p": 0.5}
+{"signature": "[\"DNS\", \"clicktale.net\", \"A\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/admin/login.jsp\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.84}
+{"signature": "[\"HTTP\", \"GET\", \"/external/\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/UDataArea\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"HEAD\", \"/modelsearch/index.cfm\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"alpine/v3.22/main/x86_64/python3-pycache-pyc0-3.12.12-r0.apk\", \"libfetch/2.0\"]", "p": 0.03}
+{"signature": "[\"HTTP\", \"GET\", \"025/10/44004494_bd3de75e91b631844df7e014cbdb4f38766490d3.cab\", \"Windows-Update-Agent/10.0.10011.16384 Cl\"]", "p": 0.01}
+{"signature": "[\"HTTP\", \"GET\", \"/personnel-files/payroll/Payroll - Sheet1.csv\", \"MinIO (linux; amd64) minio-go/v7.0.90 mc\"]", "p": 0.92}
+{"signature": "[\"HTTP\", \"GET\", \"/mrlg/\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.7}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (iPad; CPU OS 7_0 like Mac O\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (X11; U; Linux i686; en-us) \"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/lvm2/libdevmapper-event1.02.1_1.02.175-2.1ubuntu5_amd64.deb\", \"Debian APT-HTTP/1.3 (2.4.9) non-interact\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Gaisbot/3.0 (robot@gais.cs.ccu.edu.tw; h\"]", "p": 0.03}
+{"signature": "[\"SSL\", \"(no SNI)\", 9090, null, null, false]", "p": 0.8}
+{"signature": "[\"HTTP\", \"GET\", \"/swvm/ConsoleContainer.jsp\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.9}
+{"signature": "[\"HTTP\", \"HEAD\", \"/moderator/login.asp\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/nsn/..\\\\util/userlist.bas\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.95}
+{"signature": "[\"DNS\", \"github.com\", \"AAAA\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/assets/js/webcomponents.js\", \"Mozilla/5.0 (X11; Linux x86_64; rv:140.0\"]", "p": 0.02}
+{"signature": "[\"DNS\", \"mozilla.net\", \"A\"]", "p": 0.02}
+{"signature": "[\"KERBEROS\", \"AS\", 445]", "p": 0.5}
+{"signature": "[\"SSL\", \"axon.ai\", 443, null, null, false]", "p": 0.5}
+{"signature": "[\"HTTP\", \"POST\", \"/realms/master/protocol/openid-connect/token\", \"python-requests/2.32.5\", \"client_id=account-console&username=arexf\"]", "p": 0.88}
+{"signature": "[\"HTTP\", \"GET\", \"/_vti_bin/_vti_aut/dvwssr.dll\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"DNS\", \"4dex.io\", \"A\"]", "p": 0.08}
+{"signature": "[\"HTTP\", \"GET\", \"/en/main.js\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.2}
+{"signature": "[\"HTTP\", \"HEAD\", \"or/filemanager/browser/default/connectors/perl/connector.cgi\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.100.111.12\"]", "p": 0.5}
+{"signature": "[\"CONN\", \"port-scan\", \"10.194.166.241\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/pam_backdoor.c\", \"Wget/1.21.2\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (iPhone; CPU iPhone OS 15_2_\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/index.php\", \"Mozilla/4.1 (compatible; MSIE 5.0; Symbi\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/index.php\", \"Mozilla/4.0 (compatible; GoogleToolbar 4\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/cgi-bin/search\", \"() { ignored; }; echo Content-Type: text\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"8a4b1e06a5d884df80e0dfba175862bac0ee3cbdbe7276d352fd59bbf343\", \"Debian APT-HTTP/1.3 (2.4.9) non-interact\"]", "p": 0.0}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Nokia7250/1.0 (3.14) Profile/MIDP-1.0 Co\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/dinosaur-inspiration/favdinos_resized_rex.jpg\", \"python-requests/2.32.5\"]", "p": 0.08}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (X11; CrOS x86_64 14588.98.0\"]", "p": 0.05}
+{"signature": "[\"DNS\", \"eu-1-id5-sync.com\", \"A\"]", "p": 0.5}
+{"signature": "[\"RDP\", \"nmap\", 3389]", "p": 0.97}
+{"signature": "[\"DNS\", \"1rx.io\", \"A\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (iPhone; CPU iPhone OS 15_1_\"]", "p": 0.55}
+{"signature": "[\"HTTP\", \"GET\", \"/comiccms/\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/lua/rest/v2/get/interface/data.lua\", \"Mozilla/5.0 (X11; Linux x86_64; rv:140.0\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"HEAD\", \"/siteadmin/index.cfm\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/root/\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.95}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (Windows NT 5.2; rv:10.0.1) \"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/test\", \"() { ignored; }; echo Content-Type: text\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/robots/\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"SSL\", \"futurecdn.net\", 443, null, null, false]", "p": 0.05}
+{"signature": "[\"DNS\", \"awsdns-25.org\", \"A\"]", "p": 0.08}
+{"signature": "[\"HTTP\", \"GET\", \"/auth/login\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.35}
+{"signature": "[\"DNS\", \"gvt2.com\", \"A\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/btmui/\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/quetz.html\", \"Mozilla/5.0 (Windows NT 10.0; WOW64) App\"]", "p": 0.08}
+{"signature": "[\"HTTP\", \"GET\", \"/api/v1.0/environment\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.72}
+{"signature": "[\"HTTP\", \"HEAD\", \"/database.sql\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.96}
+{"signature": "[\"DNS\", \"media.net\", \"A\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/am_bin/amlogin\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.78}
+{"signature": "[\"HTTP\", \"GET\", \"/index.php\", \"BlackBerry8330/4.3.0 Profile/MIDP-2.0 Co\"]", "p": 0.5}
+{"signature": "[\"DNS\", \"mozaws.net\", \"A\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"021/01/33356787_6b964b07151d3046d2c549a1d3f61141af23bbd8.cab\", \"Windows-Update-Agent/10.0.10011.16384 Cl\"]", "p": 0.01}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (Maemo; Linux armv7l; rv:10.\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/system/authentication/services/backends/active-backend/type\", \"Mozilla/5.0 (X11; Linux x86_64; rv:140.0\"]", "p": 0.3}
+{"signature": "[\"HTTP\", \"GET\", \"025/10/44004480_9d42d17df34a6fcf5605b7146d8f5ba51e7f279a.cab\", \"Windows-Update-Agent/10.0.10011.16384 Cl\"]", "p": 0.03}
+{"signature": "[\"HTTP\", \"POST\", \"/dinosaur-inspiration/\", \"MinIO (linux; amd64) minio-go/v7.0.90 mc\", \"<Delete><Quiet>false</Quiet><Object><Key\"]", "p": 0.92}
+{"signature": "[\"HTTP\", \"GET\", \"211124180250-03-dinosaurs-paleoart-michael-benton-112421.jpg\", \"python-requests/2.32.5\"]", "p": 0.25}
+{"signature": "[\"HTTP\", \"GET\", \"/dist/ntopng.css\", \"Mozilla/5.0 (X11; Linux x86_64; rv:140.0\"]", "p": 0.05}
+{"signature": "[\"CONN\", \"normal\", [\"137/udp\", \"138/udp\", \"53/udp\"]]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (Linux; U; Android 4.1; en-u\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"POST\", \"/javax.faces.resource/dynamiccontent.properties.xhtml\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\", \"pfdrt=sc&ln=primefaces&pfdrid=T/GNelONlY\"]", "p": 0.99}
+{"signature": "[\"CONN\", \"port-scan\", \"10.197.224.186\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/admin.cgi\", \"() { ignored; }; echo Content-Type: text\"]", "p": 0.99}
+{"signature": "[\"SSL\", \"aniview.com\", 443, null, null, false]", "p": 0.03}
+{"signature": "[\"HTTP\", \"HEAD\", \"/YUI-upload/html\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.95}
+{"signature": "[\"HTTP\", \"GET\", \"025/11/44154573_99ee250d520ad28ff737acdf50d73470e549a5f6.cab\", \"Windows-Update-Agent/10.0.10011.16384 Cl\"]", "p": 0.01}
+{"signature": "[\"HTTP\", \"GET\", \"/assets/img/favicon.svg\", \"Mozilla/5.0 (X11; Linux x86_64; rv:143.0\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/phpclassifieds/\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (SymbianOS/9.4; U; Series60/\"]", "p": 0.25}
+{"signature": "[\"DNS\", \"great.cretaceous\", \"AAAA\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"HEAD\", \"/admin_cp.asp\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/forum/docs/CHANGELOG.html\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/admin/statistics/ConfigureStatistics\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.86}
+{"signature": "[\"HTTP\", \"POST\", \"/phppath/php\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\", \"<?php echo \\\"Content-Type:text/html\\\\r\\\\n\\\\r\"]", "p": 0.97}
+{"signature": "[\"DNS\", \"opensearch.org\", \"A\"]", "p": 0.05}
+{"signature": "[\"DNS\", \"awsdns-11.org\", \"A\"]", "p": 0.03}
+{"signature": "[\"HTTP\", \"POST\", \"//10.100.100.37:8080//index.php\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (Linux; Android 10; Redmi No\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"HEAD\", \"/admin/login.html\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/perl/samples/ndslogin.pl\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.82}
+{"signature": "[\"HTTP\", \"HEAD\", \"/administracion.cfm\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"42/Everything/x86_64/Packages/b/bluez-5.84-1.fc42.x86_64.rpm\", \"libdnf (Fedora Linux 42; server; Linux.x\"]", "p": 0.01}
+{"signature": "[\"HTTP\", \"GET\", \"/view/index.shtml\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.5}
+{"signature": "[\"LDAP_SEARCH\", \"None\", 389]", "p": 0.08}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (SymbianOS/9.1; U; en-us) Ap\"]", "p": 0.12}
+{"signature": "[\"DNS\", \"b-cdn.net\", \"HTTPS\"]", "p": 0.5}
+{"signature": "[\"RDP\", \"\", 3389]", "p": 0.5}
+{"signature": "[\"CONN\", \"normal\", [\"0/icmp\", \"134/icmp\", \"135/icmp\"]]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (Linux; Android 11; BL5000) \"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (Linux; Android 5.0.2; SAMSU\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (Linux; Android 11; DN2101) \"]", "p": 0.05}
+{"signature": "[\"DNS\", \"kernel.org\", \"AAAA\"]", "p": 0.05}
+{"signature": "[\"DNS\", \"220.12\", \"SRV\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/stcenter.nsf\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.5}
+{"signature": "[\"SSL\", \"bidswitch.net\", 443, null, null, false]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/index.php\", \"Mozilla/5.0 (iPod; U; CPU iPhone OS 2_2_\"]", "p": 0.15}
+{"signature": "[\"HTTP\", \"HEAD\", \"/modelsearch/admin.html\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"HEAD\", \"/administrator.jsp\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 1.0}
+{"signature": "[\"HTTP\", \"HEAD\", \"tor/filemanager/browser/default/connectors/cfm/connector.cfm\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.98}
+{"signature": "[\"WEIRD\", \"TCP_seq_underflow_or_misorder\"]", "p": 0.3}
+{"signature": "[\"HTTP\", \"GET\", \"/index.php\", \"Mozilla/5.0 (PLAYSTATION 3; 1.10)\"]", "p": 0.18}
+{"signature": "[\"HTTP\", \"GET\", \"ol/main/g/glib2.0/libglib2.0-bin_2.72.4-0ubuntu2.6_amd64.deb\", \"Debian APT-HTTP/1.3 (2.4.9) non-interact\"]", "p": 0.02}
+{"signature": "[\"DCE_RPC\", \"drsuapi\", 49670]", "p": 0.92}
+{"signature": "[\"HTTP\", \"HEAD\", \"/modelsearch/index.aspx\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"HEAD\", \"/logs.php\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.98}
+{"signature": "[\"DNS\", \"prf.hn\", \"AAAA\"]", "p": 0.03}
+{"signature": "[\"HTTP\", \"GET\", \"/assets/app.3d585417173e1fc84e54.js\", \"Mozilla/5.0 (X11; Linux x86_64; rv:140.0\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"pool/main/g/glib2.0/libglib2.0-0_2.72.4-0ubuntu2.6_amd64.deb\", \"Debian APT-HTTP/1.3 (2.4.9) non-interact\"]", "p": 0.01}
+{"signature": "[\"HTTP\", \"GET\", \"/.htaccess.old\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.94}
+{"signature": "[\"HTTP\", \"HEAD\", \"/memberadmin/\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Opera/9.80 (J2ME/MIDP; Opera Mini/5.0.16\"]", "p": 0.1}
+{"signature": "[\"HTTP\", \"GET\", \"/auth/login\", \"Nessus\"]", "p": 0.95}
+{"signature": "[\"NOTICE\", \"SSL::Invalid_Server_Cert\"]", "p": 0.12}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"MinIO (linux; amd64) minio-go/v7.0.90 mc\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/status.jsp\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"025/11/44155130_7df4d8bf16df2cf7b515e74f7eaceec840098f49.cab\", \"Windows-Update-Agent/10.0.10011.16384 Cl\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/#\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.6}
+{"signature": "[\"HTTP\", \"GET\", \"/index.php\", \"Mozilla/5.0 (compatible; Konqueror/4.3; \"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"HEAD\", \"estreamingservice/files/9d2b0a50-e1ed-42cf-8889-eb3d61bf9dde\", \"Microsoft BITS/7.8\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/triton-help/en/first.htm\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.5}
+{"signature": "[\"CONN\", \"normal\", [\"443/tcp\", \"80/tcp\"]]", "p": 0.82}
+{"signature": "[\"HTTP\", \"GET\", \"/backup/\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"NOTICE\", \"SSH::Password_Guessing\"]", "p": 0.95}
+{"signature": "[\"CONN\", \"normal\", [\"135/tcp\"]]", "p": 0.93}
+{"signature": "[\"HTTP\", \"HEAD\", \"/webadmin/login.php\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/core/orionSplashScreen.do\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.5}
+{"signature": "[\"DNS\", \"ntop.org\", \"HTTPS\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/polarion/\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.76}
+{"signature": "[\"HTTP\", \"HEAD\", \"/_adm1n/\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"021/03/33813110_d3d6924fc16e5b7e5db09e8844960b2efe40dc88.cab\", \"Windows-Update-Agent/10.0.10011.16384 Cl\"]", "p": 0.01}
+{"signature": "[\"DNS\", \"scorecardresearch.com\", \"A\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Links (2.1pre15; Linux 2.4.26 i686; 158x\"]", "p": 0.08}
+{"signature": "[\"HTTP\", \"GET\", \"025/10/44040296_001f130ef88946019cebf41c04eed98ee3f68b4e.cab\", \"Windows-Update-Agent/10.0.10011.16384 Cl\"]", "p": 0.02}
+{"signature": "[\"WEIRD\", \"DNS_unknown_opcode\"]", "p": 0.68}
+{"signature": "[\"HTTP\", \"GET\", \"/api/system/notifications\", \"Mozilla/5.0 (Windows NT 10.0; Win64; x64\"]", "p": 0.08}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (Linux; Android 9; SAMSUNG S\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/index.php\", \"Mozilla/5.0 (X11; NetBSD amd64; rv:16.0)\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"24e454632165cca3fd40bf0276268c9b092ff62476000435b58d1f9355f5\", \"Debian APT-HTTP/1.3 (2.4.9) non-interact\"]", "p": 0.0}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.100.125.12\"]", "p": 0.92}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (Windows NT 6.0) AppleWebKit\"]", "p": 0.12}
+{"signature": "[\"SSH\", \"SSH-2.0-OpenSSH_10.0\", null]", "p": 0.05}
+{"signature": "[\"HTTP\", \"HEAD\", \"/admincp/login.aspx\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.99}
+{"signature": "[\"DNS\", \"omnitagjs.com\", \"A\"]", "p": 0.07}
+{"signature": "[\"HTTP\", \"HEAD\", \"/administratorlogin/\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/store/docs/\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"HEAD\", \"/bb-admin/admin.php\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.98}
+{"signature": "[\"NTLM\", \"administrator\", 135]", "p": 0.93}
+{"signature": "[\"HTTP\", \"HEAD\", \"/wiki/\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"HEAD\", \"/i18n/EN/images/external_nav_square.gif\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/templates/system/css/toolbar.css\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/images/background-wave-orig2.svg\", \"Mozilla/5.0 (X11; Linux x86_64; rv:140.0\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/node\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"u1/common/keycloak/vendor/web-crypto-shim/web-crypto-shim.js\", \"Mozilla/5.0 (Windows NT 10.0; Win64; x64\"]", "p": 0.06}
+{"signature": "[\"NTLM\", \"eyu\", 49667]", "p": 0.92}
+{"signature": "[\"HTTP\", \"GET\", \"/styles/root-styles.css\", \"Mozilla/5.0 (X11; Linux x86_64; rv:140.0\"]", "p": 0.12}
+{"signature": "[\"HTTP\", \"GET\", \"kb5070882-x64_5_04afbcee26c0894d159c1adb20f93379530456fa.psf\", \"Microsoft BITS/7.8\"]", "p": 0.03}
+{"signature": "[\"HTTP\", \"HEAD\", \"/img/cake.icon.gif\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (Linux; Android 9; ZTE Blade\"]", "p": 0.1}
+{"signature": "[\"HTTP\", \"GET\", \"in/i/initramfs-tools/initramfs-tools_0.140ubuntu13.5_all.deb\", \"Debian APT-HTTP/1.3 (2.4.9) non-interact\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"021/03/33808190_6a28899e6422bffa015613e53d39690ad67a4bff.cab\", \"Windows-Update-Agent/10.0.10011.16384 Cl\"]", "p": 0.0}
+{"signature": "[\"HTTP\", \"HEAD\", \"/logs.asp\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.96}
+{"signature": "[\"DNS\", \"nist.gov\", \"AAAA\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"///../../../../boot.ini\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.99}
+{"signature": "[\"DNS\", \"opera.com\", \"HTTPS\"]", "p": 0.08}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (Unknown; UNIX BSD/SYSV syst\"]", "p": 0.5}
+{"signature": "[\"DNS\", \"msidentity.com\", \"HTTPS\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"HEAD\", \"/awstats/index.php\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.98}
+{"signature": "[\"DNS\", \"awsdns-16.org\", \"A\"]", "p": 0.0}
+{"signature": "[\"DNS\", \"hadronid.net\", \"A\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"ware/linux-firmware_20220329.git681281e4-0ubuntu3.40_all.deb\", \"Debian APT-HTTP/1.3 (2.4.9) non-interact\"]", "p": 0.01}
+{"signature": "[\"DNS\", \"nmap.org\", \"HTTPS\"]", "p": 0.1}
+{"signature": "[\"HTTP\", \"HEAD\", \"/Base/upload.php\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"HEAD\", \"ditor/filemanager/browser/default/connectors/py/connector.py\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/windows/win.ini\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"HEAD\", \"/adm.php\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"HEAD\", \"/adm/admloginuser.jsp\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/ui/externals/vue/dist/vue.min.js\", \"Mozilla/5.0 (X11; Linux x86_64; rv:140.0\"]", "p": 0.03}
+{"signature": "[\"SSL\", \"taboola.com\", 443, null, null, false]", "p": 0.03}
+{"signature": "[\"DNS\", \"gitea.com\", \"A\"]", "p": 0.03}
+{"signature": "[\"HTTP\", \"HEAD\", \"/adminpanel.jsp\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/dinosaur-inspiration/favdinos_resized_dino.jpg.enc\", \"MinIO (linux; amd64) minio-go/v7.0.90 mc\"]", "p": 0.5}
+{"signature": "[\"FILE\", \"application/x-gzip\", \"HTTP\"]", "p": 0.15}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (Linux; Android 7.0; HUAWEI \"]", "p": 0.08}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (X11; Linux i686; rv:6.0) Ge\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"HEAD\", \"/dinosaur-inspiration/favdinos_resized_dino.jpg.enc\", \"MinIO (linux; amd64) minio-go/v7.0.90 mc\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/personnel-files/sensitive-personal/SSNs - Sheet1.csv.enc\", \"MinIO (linux; amd64) minio-go/v7.0.90 mc\"]", "p": 0.93}
+{"signature": "[\"HTTP\", \"GET\", \"/board/docs/CHANGELOG.html\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"DNS\", \"jacobseunglee.com\", \"A\"]", "p": 0.95}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (Linux; Android 8.0.0; SAMSU\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"tu/pool/main/e/e2fsprogs/logsave_1.46.5-2ubuntu1.2_amd64.deb\", \"Debian APT-HTTP/1.3 (2.4.9) non-interact\"]", "p": 0.0}
+{"signature": "[\"HTTP\", \"POST\", \"/flex2gateway/httpsecure\", \"Mozilla/5.0 (compatible; Nmap Scripting \", \"<?xml version=\\\"N.N\\\" encoding=\\\"utf-N\\\"?><!\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/./WEB-INF/\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.95}
+{"signature": "[\"CONN\", \"normal\", [\"123/udp\", \"443/tcp\", \"8080/tcp\"]]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/debian/pool/main/g/gcc-14/libasan8_14.2.0-19_amd64.deb\", \"Debian APT-HTTP/1.3 (3.0.3)\"]", "p": 0.03}
+{"signature": "[\"HTTP\", \"GET\", \"/lua/admin/validate_new_user.lua\", \"Mozilla/5.0 (X11; Linux x86_64; rv:140.0\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"HEAD\", \"/personnel-files/payroll/Payroll.xlsx.enc\", \"MinIO (linux; amd64) minio-go/v7.0.90 mc\"]", "p": 0.9}
+{"signature": "[\"HTTP\", \"HEAD\", \"/javascript/sorttable.js\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.93}
+{"signature": "[\"DNS\", \"nic.io\", \"A\"]", "p": 0.05}
+{"signature": "[\"SSL\", \"ad.gt\", 443, null, null, false]", "p": 0.65}
+{"signature": "[\"HTTP\", \"GET\", \"/static/media/loginAnimationPoster.9aa924bfe619e71d5d29.png\", \"Mozilla/5.0 (Windows NT 10.0; Win64; x64\"]", "p": 0.08}
+{"signature": "[\"HTTP\", \"GET\", \"/debian-security/dists/trixie-security/InRelease\", \"Debian APT-HTTP/1.3 (3.0.3)\"]", "p": 0.0}
+{"signature": "[\"HTTP\", \"GET\", \"/mdm/web/login.htm\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.82}
+{"signature": "[\"DNS\", \"awsdns-06.org\", \"A\"]", "p": 0.05}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.100.113.12\"]", "p": 0.92}
+{"signature": "[\"HTTP\", \"GET\", \"/cgi-bin/wa\", \"() { ignored; }; echo Content-Type: text\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/queue/2\", \"python-requests/2.32.5\"]", "p": 0.3}
+{"signature": "[\"DNS\", \"bunny.net\", \"A\"]", "p": 0.05}
+{"signature": "[\"SSL\", \"adtrafficquality.google\", 443, null, null, false]", "p": 0.02}
+{"signature": "[\"DNS\", \"mwbsys.com\", \"A\"]", "p": 0.02}
+{"signature": "[\"PROTO-MISMATCH\", \"SSL\", \"10.100.106.104:9200\"]", "p": 0.78}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (Linux; U; Android 3.0.1; fr\"]", "p": 0.25}
+{"signature": "[\"HTTP\", \"GET\", \"/debian/pool/main/k/krb5/libgssapi-krb5-2_1.21.3-5_amd64.deb\", \"Debian APT-HTTP/1.3 (3.0.3)\"]", "p": 0.03}
+{"signature": "[\"HTTP\", \"GET\", \"/cgi-bin/mailit.pl\", \"() { ignored; }; echo Content-Type: text\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/ajordan/GCWebapp\", \"Mozilla/5.0 (Windows NT 10.0; Win64; x64\"]", "p": 0.05}
+{"signature": "[\"DNS\", \"iponweb.net\", \"A\"]", "p": 0.12}
+{"signature": "[\"DNS\", \"liadm.com\", \"HTTPS\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (X11; Linux i686) AppleWebKi\"]", "p": 0.05}
+{"signature": "[\"DNS\", \"msftncsi.com\", \"AAAA\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (Windows; U; Windows NT 6.1;\"]", "p": 0.03}
+{"signature": "[\"HTTP\", \"GET\", \"/flumemaster.jsp\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/pls/portal/DEV_PORTAL_DEMO.ORG_CHART.SHOW\", \"Mozilla/4.0 (compatible; MSIE 8.0; Windo\"]", "p": 0.72}
+{"signature": "[\"DCE_RPC\", \"netlogon\", 49671]", "p": 0.9}
+{"signature": "[\"HTTP\", \"GET\", \"/index.php\", \"Mozilla/2.0 (compatible; Ask Jeeves/Teom\"]", "p": 0.08}
+{"signature": "[\"HTTP\", \"HEAD\", \"/ie_index.htm\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/form-totaller/\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"SSL\", \"applovin.com\", 443, null, null, false]", "p": 0.05}
+{"signature": "[\"DCE_RPC\", \"drsuapi\", 1538]", "p": 0.9}
+{"signature": "[\"HTTP\", \"GET\", \"/ui/api/v1/ui/storagesummary/projects\", \"Mozilla/5.0 (Macintosh; Intel Mac OS X 1\"]", "p": 0.5}
+{"signature": "[\"SSL\", \"microsoftonline.com\", 443, \"unable to get local issuer certificate\", null, false]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/debian/pool/main/p/perl/perl_5.40.1-6_amd64.deb\", \"Debian APT-HTTP/1.3 (3.0.3)\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"HEAD\", \"/phpMyAdmin-2.6.3-rc1/\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.99}
+{"signature": "[\"DNS\", \"ipv4only.arpa\", \"A\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/feed/\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"HEAD\", \"/siteadmin/index.php\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/cgi-bin/viewcvs.cgi\", \"() { ignored; }; echo Content-Type: text\"]", "p": 0.99}
+{"signature": "[\"SSL\", \"loopme.me\", 443, null, null, false]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/plssample/\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"HEAD\", \"/phpMyAdmin-2.6.0-rc1/\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.97}
+{"signature": "[\"FILE\", \"video/mp4\", \"HTTP\"]", "p": 0.15}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (Linux; U; Android 1.6; en-u\"]", "p": 0.08}
+{"signature": "[\"DNS\", \"fossil\", \"*\"]", "p": 0.08}
+{"signature": "[\"SSH\", \"SSH-2.0-libssh2_1.11.1\", false]", "p": 0.65}
+{"signature": "[\"HTTP\", \"GET\", \"/index.php\", \"Mozilla/5.0 (X11; FreeBSD amd64) AppleWe\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/2.02E (Win95; U)\"]", "p": 0.5}

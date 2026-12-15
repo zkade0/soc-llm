@@ -1,0 +1,14 @@
+real team-host series flagged, by destination role (old rule -> J1 -> J1b):
+  unknown        458 ->   768 -> 616
+  red              2 ->    12 -> 12
+  team             4 ->     4 -> 4
+  not red/C2, J1: 462 -> 772 (+67%; criterion <= +25%)
+  not red/C2, J1b: 462 -> 620 (+34%; criterion <= +25%)
+
+jitter injection on 0 team -> C2 series detected on the real logs (3 seeds each); 0 become < 20 min under the collapse harness and can never pass:
+  j      old rule (collapse)   J1b (collapse)     J1b (fair)
+  0                           n/a (no team->C2 beacon pairs)
+  0.25                        n/a (no team->C2 beacon pairs)
+  0.5                         n/a (no team->C2 beacon pairs)
+  0.75                        n/a (no team->C2 beacon pairs)
+  1.0                         n/a (no team->C2 beacon pairs)

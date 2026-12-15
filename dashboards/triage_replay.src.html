@@ -1,0 +1,257 @@
+<title>Triage Replay</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a SOC triage console. Left: a clean host topology (plain nodes, thin edges, a severity ring when the model
+   scores a host). Right: the triage queue — a ranked table that fills and re-orders as the recording replays. Single
+   dark theme by choice (projected in a dark room); muted steel/amber/brick severity, no glow, no moving particles. */
+:root{
+  --bg:#0d1117; --panel:#151b23; --panel2:#11161d; --line:#242c37; --line2:#303a47;
+  --ink:#dbe2ea; --mut:#8a94a1; --dim:#5a6573; --accent:#4c88c4;
+  --sev0:#3b4653; --sev-lo:#4b7fa6; --sev-md:#c09a3e; --sev-hi:#c25a48;
+  --f:"Inter",ui-sans-serif,system-ui,sans-serif; --m:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  color-scheme:dark;
+}
+html,body{height:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--f);font-size:14px;line-height:1.45;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:14px}
+.wrap{max-width:1500px;margin:0 auto;display:flex;flex-direction:column;gap:12px;min-height:calc(100% - 2px)}
+header{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:12px}
+.ttl{flex:1 1 360px;min-width:0}
+h1{font:600 18px var(--f);margin:0;letter-spacing:.01em}
+.sub{color:var(--mut);font-size:12.5px;margin:2px 0 0;max-width:72ch}
+.seg{display:inline-flex;border:1px solid var(--line2);border-radius:7px;overflow:hidden}
+.seg button{background:var(--panel);border:0;border-right:1px solid var(--line2);color:var(--mut);font:600 13px var(--f);padding:7px 13px;cursor:pointer}
+.seg button:last-child{border-right:0}
+.seg button[aria-pressed="true"]{background:var(--accent);color:#07121d}
+.ctrl{display:flex;gap:7px;align-items:center}
+.btn{background:var(--panel);border:1px solid var(--line2);color:var(--ink);font:600 13px var(--f);padding:7px 12px;border-radius:7px;cursor:pointer}
+.btn:hover{border-color:var(--accent)} .btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#reveal[aria-pressed="true"]{background:#3a2420;border-color:var(--sev-hi);color:#f0cabf}
+.kpis{display:flex;flex-wrap:wrap;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:9px;overflow:hidden}
+.kpi{background:var(--panel);padding:9px 16px;flex:1 1 150px;min-width:120px}
+.kpi b{display:block;font:600 21px var(--m);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.kpi span{color:var(--mut);font-size:11px;letter-spacing:.04em;text-transform:uppercase}
+main{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(330px,1fr);gap:12px;flex:1 1 auto;min-height:460px}
+.stage{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;min-width:0;min-height:430px}
+canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.sevkey{position:absolute;right:12px;top:10px;display:flex;gap:13px;align-items:center;font-size:11.5px;color:var(--mut);pointer-events:none;flex-wrap:wrap;justify-content:flex-end;max-width:70%}
+.sevkey i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:5px;vertical-align:0}
+aside{background:var(--panel);border:1px solid var(--line);border-radius:10px;display:flex;flex-direction:column;min-width:0;overflow:hidden}
+.ah{padding:11px 14px 10px;border-bottom:1px solid var(--line)}
+.ah h2{font:600 14px var(--f);margin:0}
+.ah p{color:var(--mut);font-size:12px;margin:3px 0 0}
+.alarm{margin:10px 12px 0;border:1px solid var(--sev-hi);background:#2a1a17;border-radius:8px;padding:9px 11px;display:none}
+.alarm.on{display:block}
+.alarm b{color:var(--sev-hi);font:700 11px var(--f);letter-spacing:.07em;text-transform:uppercase}
+.alarm div{font-size:12.5px;margin-top:3px;color:var(--ink)}
+.truth{margin:10px 12px 0;border-left:3px solid var(--sev-hi);padding:3px 0 3px 9px;font-size:12.5px;color:var(--mut);display:none}
+.truth.on{display:block}
+.qhead{display:grid;grid-template-columns:26px 48px 1fr;gap:9px;padding:8px 12px 6px;color:var(--dim);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase}
+ol{list-style:none;margin:0;padding:0 8px 8px;display:flex;flex-direction:column;gap:3px;overflow:auto;flex:1 1 0;min-height:0}
+li{display:grid;grid-template-columns:26px 48px 1fr;gap:9px;align-items:center;padding:6px 6px;border-radius:6px;border:1px solid transparent}
+li.fresh{background:var(--panel2)}
+li.hit{border-color:var(--sev-hi);background:#241613}
+.rk{font:500 13px var(--m);color:var(--dim);text-align:right;font-variant-numeric:tabular-nums}
+.pv{font:600 13px var(--m);text-align:center;border-radius:4px;padding:3px 0;color:#0b0f14}
+.tx{min-width:0}
+.tx .p{font-weight:600;font-size:13px;overflow-wrap:anywhere}
+.tx .p .tag{font:700 10px var(--f);letter-spacing:.05em;text-transform:uppercase;color:var(--sev-hi);margin-left:6px}
+.tx .t{font:12px var(--m);color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.empty{padding:10px 6px;color:var(--mut);font-size:13px}
+.tip{position:absolute;z-index:5;max-width:280px;background:#0b1016;border:1px solid var(--line2);border-radius:7px;padding:7px 10px;font-size:12px;color:var(--ink);pointer-events:none;box-shadow:0 6px 20px -8px #000}
+.tip b{display:block;font-size:12.5px;margin-bottom:2px}
+.tip span{color:var(--mut)}
+li[title]{cursor:help}
+footer{color:var(--dim);font-size:11.5px;border-top:1px solid var(--line);padding-top:9px}
+@media (max-width:900px){main{grid-template-columns:minmax(0,1fr)}.stage{min-height:360px}}
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="ttl">
+      <h1 id="title">Triage Replay</h1>
+      <p class="sub" id="who">A recorded capture, replayed. Each host is a node; the small model scores every distinct event as it appears and ranks them in the queue on the right.</p>
+    </div>
+    <div class="seg" role="group" aria-label="Scenario">
+      <button id="t-lumma" aria-pressed="true">Office laptop</button>
+      <button id="t-arp" aria-pressed="false">Hospital devices</button>
+      <button id="t-breach" aria-pressed="false">Web server breach</button>
+    </div>
+    <div class="ctrl">
+      <button class="btn" id="play">Play</button>
+      <button class="btn" id="spd">10&times;</button>
+      <button class="btn" id="reveal" aria-pressed="false">Reveal ground truth</button>
+    </div>
+  </header>
+
+  <div class="kpis">
+    <div class="kpi"><b id="clock">00:00</b><span>capture time</span></div>
+    <div class="kpi"><b id="nev">0</b><span>events processed</span></div>
+    <div class="kpi"><b id="nask">0</b><span>distinct events scored</span></div>
+    <div class="kpi" id="arpbox" hidden><b id="narp">0</b><span>ARP msgs &middot; unknown host</span></div>
+  </div>
+
+  <main>
+    <div class="stage">
+      <canvas id="cv" aria-label="Host topology; node outline shows the model's highest suspicion score for that host"></canvas>
+      <div class="tip" id="tip" hidden></div>
+      <div class="sevkey">
+        <span><i style="background:var(--sev0)"></i>not scored</span>
+        <span><i style="background:var(--sev-lo)"></i>low</span>
+        <span><i style="background:var(--sev-md)"></i>medium</span>
+        <span><i style="background:var(--sev-hi)"></i>high</span>
+      </div>
+    </div>
+    <aside>
+      <div class="ah">
+        <h2>Triage queue &mdash; Qwen3.5-4B</h2>
+        <p id="hint">Highest P(malicious) at the top. This is the shortlist an analyst reads first.</p>
+      </div>
+      <div class="alarm" id="alarm"><b>Rule alert &middot; high</b><div id="alarmtx"></div></div>
+      <div class="truth" id="truth"></div>
+      <div class="qhead"><span>#</span><span>score</span><span>event</span></div>
+      <ol id="list"></ol>
+    </aside>
+  </main>
+  <footer id="foot">Real captures, replayed at speed: malware-traffic-analysis.net 2026-01-31 &middot; IoMT-TrafficData (Zenodo 8116338, CC-BY). Scores from Qwen3.5-4B via soc_pcap.py. Only playback speed is simulated.</footer>
+</div>
+
+<script type="application/json" id="data">__DATA__</script>
+<script>
+(() => {
+const D = JSON.parse(document.getElementById("data").textContent);
+const $ = id => document.getElementById(id);
+const cv = $("cv"), ctx = cv.getContext("2d");
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const V = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const SEV = {0:V("--sev0"), lo:V("--sev-lo"), md:V("--sev-md"), hi:V("--sev-hi")};
+const SPEEDS = {lumma:[5,10,20], arp:[30,60,120], breach:[150,400,900]};
+let S, key="lumma", sim=0, idx=0, playing=false, speedI=1, reveal=false, last=0;
+let asked=[], best={}, edges=new Map(), eactive=new Map(), arpN=0, alarmOn=false, W=0, H=0, pos={};
+
+const col = p => p==null ? SEV[0] : p<0.3 ? SEV.lo : p<0.5 ? SEV.md : SEV.hi;
+const fmt = t => { t=Math.max(0,Math.floor(t)); return String(Math.floor(t/60)).padStart(2,"0")+":"+String(t%60).padStart(2,"0"); };
+const lerp = (a,b,t)=>a+(b-a)*t;
+
+function layout(){
+  const r = cv.parentElement.getBoundingClientRect(), dpr = devicePixelRatio||1;
+  W=r.width; H=r.height; cv.width=W*dpr; cv.height=H*dpr; ctx.setTransform(dpr,0,0,dpr,0,0);
+  pos={}; const ins=S.nodes.filter(n=>n[3]==="inside"), out=S.nodes.filter(n=>n[3]==="outside");
+  const top=50, bot=H-52;
+  if(out.length){
+    const xi=W*0.26, xo=W*0.72;
+    ins.forEach((n,i)=>pos[n[0]]={x:xi+(i%2?1:-1)*W*0.045, y:lerp(top+14,bot,ins.length>1?i/(ins.length-1):0.5)});
+    out.forEach((n,i)=>pos[n[0]]={x:xo+(i%2?W*0.09:-W*0.02), y:lerp(top,bot,out.length>1?i/(out.length-1):0.5)});
+  } else {
+    const cx=W*0.5, cy=(top+bot)/2, R=Math.min(W*0.3,(bot-top)*0.44);
+    ins.forEach((n,i)=>{ const a=-Math.PI/2+i*2*Math.PI/ins.length; pos[n[0]]={x:cx+R*Math.cos(a)*1.3, y:cy+R*Math.sin(a)}; });
+  }
+}
+
+function buildEdges(){
+  edges=new Map();
+  for(const e of S.events){ if(!e[2]||e[1]===e[2]) continue; const k=e[1]<e[2]?e[1]+"|"+e[2]:e[2]+"|"+e[1]; edges.set(k,(edges.get(k)||0)+1); }
+}
+
+function load(k){
+  key=k; S=D[k]; speedI=1; $("spd").innerHTML=SPEEDS[k][speedI]+"&times;";
+  ["lumma","arp","breach"].forEach(x=>$("t-"+x).setAttribute("aria-pressed",k===x));
+  $("title").textContent=S.story.title;
+  $("who").textContent=S.story.who+" Each host is a node; the model scores every distinct event as it appears and ranks them at right.";
+  $("arpbox").hidden=!S.arp; $("truth").textContent="Ground truth: "+S.story.truth;
+  buildEdges(); layout(); jumpEnd(); setPlaying(false);
+}
+
+function reset(){ sim=0; idx=0; asked=[]; best={}; eactive=new Map(); arpN=0; alarmOn=false; $("alarm").classList.remove("on"); renderList(); }
+
+function spawn(e){
+  const [t,a,b,p,newq,plain,tech]=e;
+  if(p!=null && a!=null){ best[a]=Math.max(best[a]??-1,p); if(b!=null) best[b]=Math.max(best[b]??-1,p); }
+  if(b!=null && a!==b){ const k=a<b?a+"|"+b:b+"|"+a; eactive.set(k,1); }
+  if(newq){ asked.push({p,plain,tech,node:b||a}); renderList(plain); }
+}
+
+function jumpEnd(){ reset(); while(idx<S.events.length){ spawn(S.events[idx]); idx++; } sim=S.t1; updArp(true); renderList(); draw(); hud(); }
+
+function updArp(final){
+  if(!S.arp) return;
+  arpN=Math.round(S.arp.attacker*Math.min(1,sim/S.t1));
+  const others=Object.entries(S.arp).filter(([k])=>k!=="attacker").map(([,v])=>v).sort((a,b)=>a-b);
+  const med=others[Math.floor(others.length/2)]||1;
+  if(!alarmOn && arpN>=1000 && arpN>=100*med){ alarmOn=true; $("alarm").classList.add("on");
+    $("alarmtx").textContent=`ARP flood from 10.10.10.252 — ${S.arp.attacker.toLocaleString()} ARP messages over the hour vs a median ${med} per host. Signature of an ARP-spoofing tool.`; }
+}
+
+function renderList(fresh){
+  const top=[...asked].sort((a,b)=>b.p-a.p).slice(0, key==="lumma"?12:10);
+  const L=$("list"); L.textContent="";
+  if(!top.length){ const li=document.createElement("li"); li.innerHTML='<span></span><span></span><div class="empty">Press Play — the queue fills as events are scored.</div>'; L.append(li); return; }
+  top.forEach((r,i)=>{ const li=document.createElement("li"), hit=reveal&&S.bad.includes(r.node);
+    if(hit) li.className="hit"; else if(fresh&&r.plain===fresh) li.className="fresh";
+    li.innerHTML=`<span class="rk">${i+1}</span><span class="pv" style="background:${col(r.p)}">${r.p.toFixed(2)}</span><div class="tx"><div class="p"></div><div class="t"></div></div>`;
+    const pe=li.querySelector(".p"); pe.textContent=r.plain;
+    if(hit){ const s=document.createElement("span"); s.className="tag"; s.textContent=key==="lumma"?"the stealer":"the attacker"; pe.append(s); }
+    li.querySelector(".t").textContent=r.tech; const f=(S.facts||{})[r.node]; if(f) li.title=f; L.append(li); });
+}
+
+function hud(){ $("clock").textContent=fmt(sim); $("nev").textContent=idx.toLocaleString(); $("nask").textContent=asked.length; if(S.arp)$("narp").textContent=arpN.toLocaleString(); }
+
+function node(n){
+  const P=pos[n[0]], hub=["laptop","server","attacker"].includes(n[0]), r=hub?26:20;
+  const b=best[n[0]], sev=col(b===undefined?null:b), bad=reveal&&S.bad.includes(n[0]);
+  ctx.beginPath(); ctx.arc(P.x,P.y,r,0,7); ctx.fillStyle=bad?"#2a1613":"#1b222b"; ctx.fill();
+  ctx.lineWidth=b===undefined?1.4:3; ctx.strokeStyle=bad?SEV.hi:(b===undefined?"#3b4653":sev); ctx.stroke();
+  if(bad){ ctx.lineWidth=1; ctx.strokeStyle=SEV.hi; ctx.beginPath(); ctx.arc(P.x,P.y,r+4,0,7); ctx.globalAlpha=.5; ctx.stroke(); ctx.globalAlpha=1; }
+  ctx.textAlign="center"; ctx.fillStyle=V("--ink"); ctx.font="600 13px Inter, system-ui, sans-serif";
+  const y=P.y+r+15; ctx.fillText(n[1],P.x,y);
+  ctx.fillStyle=bad?SEV.hi:V("--mut"); ctx.font="11.5px Inter, system-ui, sans-serif";
+  ctx.fillText(bad?(key==="lumma"?"malware infrastructure":key==="breach"?"attacker infrastructure":"unknown / hostile"):n[2], P.x, y+15);
+}
+
+function draw(){
+  ctx.clearRect(0,0,W,H);
+  const hasOut=S.nodes.some(n=>n[3]==="outside"), maxW=Math.max(1,...edges.values());
+  ctx.textAlign="left"; ctx.font="600 11px Inter, system-ui, sans-serif"; ctx.fillStyle=V("--dim");
+  if(hasOut){ const mid=W*0.5;
+    ctx.strokeStyle=V("--line"); ctx.setLineDash([4,5]); ctx.beginPath(); ctx.moveTo(mid,40); ctx.lineTo(mid,H-16); ctx.stroke(); ctx.setLineDash([]);
+    ctx.fillText("INSIDE THE NETWORK",18,26); ctx.fillText("THE INTERNET",mid+14,26);
+  } else { ctx.fillText("ONE LOCAL SUBNET — EVERY HOST REACHES EVERY OTHER",18,26); }
+  for(const [k,w] of edges){ const [a,b]=k.split("|"); if(!pos[a]||!pos[b]) continue;
+    const act=eactive.get(k)||0;
+    ctx.beginPath(); ctx.moveTo(pos[a].x,pos[a].y); ctx.lineTo(pos[b].x,pos[b].y);
+    ctx.lineWidth=0.6+1.8*Math.log10(1+w)/Math.log10(1+maxW);
+    ctx.strokeStyle=act>0.05?`rgba(130,150,170,${0.25+0.45*act})`:"rgba(70,82,96,0.4)"; ctx.stroke();
+  }
+  S.nodes.forEach(node);
+}
+
+function frame(now){
+  if(!playing){ last=now; return; }
+  const dt=Math.min(0.1,(now-last)/1000); last=now;
+  sim+=dt*SPEEDS[key][speedI];
+  while(idx<S.events.length && S.events[idx][0]<=sim){ spawn(S.events[idx]); idx++; }
+  for(const [k,v] of eactive){ const nv=v-dt*0.7; nv<=0?eactive.delete(k):eactive.set(k,nv); }
+  updArp(); hud(); draw();
+  if(sim>=S.t1){ sim=S.t1; setPlaying(false); hud(); draw(); return; }
+  requestAnimationFrame(frame);
+}
+
+function setPlaying(v){ playing=v; $("play").textContent=v?"Pause":(sim>=S.t1?"Replay":"Play"); if(v){ last=performance.now(); requestAnimationFrame(frame); } }
+$("play").onclick=()=>{ if(reduce){ jumpEnd(); return; } if(!playing&&sim>=S.t1){ reset(); hud(); } setPlaying(!playing); };
+$("spd").onclick=()=>{ speedI=(speedI+1)%3; $("spd").innerHTML=SPEEDS[key][speedI]+"&times;"; };
+$("reveal").onclick=()=>{ reveal=!reveal; $("reveal").setAttribute("aria-pressed",reveal); $("truth").classList.toggle("on",reveal); renderList(); draw();
+  const b=document.querySelector("li.hit"); if(b) b.scrollIntoView({block:"nearest",behavior:reduce?"auto":"smooth"}); };
+$("t-lumma").onclick=()=>load("lumma"); $("t-arp").onclick=()=>load("arp"); $("t-breach").onclick=()=>load("breach");
+document.addEventListener("keydown",e=>{ if(e.target.tagName==="BUTTON")return; if(e.key===" "){e.preventDefault();$("play").click();} if(e.key==="r"||e.key==="R")$("reveal").click(); });
+function nodeAt(mx,my){ for(const n of S.nodes){ const P=pos[n[0]]; if(!P) continue; const hub=["laptop","server","attacker"].includes(n[0]), r=hub?26:20; if((mx-P.x)**2+(my-P.y)**2<=(r+7)**2) return n; } return null; }
+cv.addEventListener("mousemove",e=>{ const rc=cv.getBoundingClientRect(), mx=e.clientX-rc.left, my=e.clientY-rc.top, n=nodeAt(mx,my), tip=$("tip");
+  if(n && (S.facts||{})[n[0]]){ tip.innerHTML=`<b>${n[1]}</b><span>${S.facts[n[0]]}</span>`; tip.hidden=false;
+    const tw=tip.offsetWidth||220, x=Math.min(mx+14, cv.clientWidth-tw-6), y=Math.min(my+12, cv.clientHeight-tip.offsetHeight-6); tip.style.left=Math.max(6,x)+"px"; tip.style.top=Math.max(6,y)+"px"; cv.style.cursor="help"; }
+  else { tip.hidden=true; cv.style.cursor="default"; } });
+cv.addEventListener("mouseleave",()=>{ $("tip").hidden=true; });
+new ResizeObserver(()=>{ if(S){ layout(); draw(); } }).observe(cv.parentElement);
+load("lumma");
+})();
+</script>

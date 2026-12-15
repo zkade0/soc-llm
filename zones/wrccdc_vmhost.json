@@ -1,0 +1,8 @@
+{
+  "name": "WRCCDC 2024-25 VM-host captures",
+  "defended": ["10.100.0.0/16", "192.168.220.0/24"],
+  "unit": "network",
+  "unit_label": "defended network",
+  "known_infra": [],
+  "notes": "2024 / 2025 archives are captured on each VM host, before the team firewall's NAT: team machines appear at their inside addresses 192.168.220.0/24 (the same /24 behind every team, so teams cannot be told apart inside) as well as at 10.100.1xx.x outside. Both are defended. 'internal' = 192.168.220.x <-> 192.168.220.x (east-west)."
+}

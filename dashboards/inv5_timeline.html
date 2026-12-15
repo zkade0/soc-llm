@@ -1,0 +1,613 @@
+<meta name="dash-one-writer">
+<style>
+  .tl { display: grid; gap: var(--cds-gap-xl); font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+  .tl-head { display: grid; gap: var(--cds-gap-sm); }
+  .tl-title { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; }
+  .tl-lede { margin: 0; max-width: 72ch; line-height: 1.55; }
+  .tl-lede b { font-variant-numeric: tabular-nums; }
+  .tl-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--cds-gap-md); }
+  .tl-tile { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); display: grid; gap: var(--cds-gap-xs); align-content: start; }
+  .tl-tile-label { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .tl-tile-value { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; }
+  .tl-section { display: grid; gap: var(--cds-gap-sm); min-width: 0; }
+  .tl-h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; }
+  .tl-sub { margin: 0; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); max-width: 78ch; line-height: 1.5; }
+  .tl-sel { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 3; display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm); align-items: center; background: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-sm) var(--cds-pad-md); font-size: var(--cds-font-size-caption); }
+  .tl-sel b { font-variant-numeric: tabular-nums; }
+  .tl-btn { font: inherit; font-size: var(--cds-font-size-caption); padding: 2px 10px; border-radius: 999px; border: 1px solid var(--color-border-line); background: var(--color-panel); color: var(--color-fg); cursor: pointer; }
+  .tl-btn:focus-visible { outline: 2px solid var(--color-fg); outline-offset: 2px; }
+  .tl-chart { position: relative; min-height: 420px; min-width: 0; }
+  .tl-teams, .tl-map, .tl-chain { position: relative; min-height: 360px; min-width: 0; }
+  .tl svg text { font-family: var(--font-anthropic-sans); font-size: var(--cds-font-size-caption); fill: var(--cds-text-secondary); }
+  .tl svg .tl-row-label { fill: var(--color-fg); }
+  .tl svg .tl-stage { fill: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
+  .tl svg .tl-hit { cursor: pointer; }
+  .tl svg .tl-picked { fill: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
+  .tl-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: var(--cds-pad-sm) var(--cds-pad-md); font-size: var(--cds-font-size-caption); color: var(--color-fg); white-space: nowrap; z-index: 4; }
+  .tl-legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); align-items: center; }
+  .tl-key { display: inline-flex; align-items: center; gap: var(--cds-gap-xs); }
+  .tl-swatch { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+  .tl-fail { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); padding: var(--cds-pad-md) 0; }
+  .tl-scroll { overflow-x: auto; min-width: 0; }
+  .tl-table { border-collapse: collapse; width: 100%; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+  .tl-table th { text-align: left; font-weight: var(--cds-font-weight-medium); color: var(--color-fg-muted); padding: 6px 8px; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+  .tl-table td { padding: 6px 8px; border-bottom: 1px solid var(--color-border-line); vertical-align: top; }
+  .tl-table td.num, .tl-table th.num { text-align: right; }
+  .tl-mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; word-break: break-all; }
+  .tl-notes { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); line-height: 1.6; max-width: 80ch; }
+  .tl-notes summary { cursor: pointer; color: var(--color-fg); }
+  .tl-notes ul { padding-left: 1.2em; }
+</style>
+
+<section class="tl" id="overview">
+  <div class="tl-head">
+    <h1 class="tl-title">inv5 attack timeline</h1>
+    <p class="tl-lede" id="takeaway">Red's first DCSync (dumping the domain's password hashes) came at <b data-draw="firstDump" data-source="summary" data-field="first_dump" data-row="0">—</b> UTC. It dumped <b data-draw="dcs" data-source="summary" data-field="dcs" data-row="0">—</b> domain controllers in <b data-draw="rounds" data-source="summary" data-field="rounds" data-row="0">—</b> separate rounds, returning to the same one up to <b data-draw="maxRounds" data-source="summary" data-field="max_rounds" data-row="0">—</b> times, and used ZeroLogon to reset the password of <b data-draw="zlDcs" data-source="summary" data-field="zerologon_dcs" data-row="0">—</b> of them, starting at <b data-draw="zlFirst" data-source="summary" data-field="zerologon_first" data-row="0">—</b> UTC. <b data-draw="nAtk" data-source="day" data-field="attackers" data-row="0">—</b> attacker hosts touched <b data-draw="nTeams" data-source="day" data-field="teams" data-row="0">—</b> teams.</p>
+  </div>
+
+  <div class="tl-tiles" id="tiles">
+    <div class="tl-tile"><span class="tl-tile-label">First DCSync (UTC)</span><span class="tl-tile-value" data-draw="tFirst" data-source="summary" data-field="first_dump" data-row="0">—</span></div>
+    <div class="tl-tile"><span class="tl-tile-label">Domain controllers dumped</span><span class="tl-tile-value" data-draw="tDcs" data-source="summary" data-field="dcs" data-row="0">—</span></div>
+    <div class="tl-tile"><span class="tl-tile-label">DCSync rounds, all DCs</span><span class="tl-tile-value" data-draw="tRounds" data-source="summary" data-field="rounds" data-row="0">—</span></div>
+    <div class="tl-tile"><span class="tl-tile-label">DCs reset with ZeroLogon</span><span class="tl-tile-value" data-draw="tZl" data-source="summary" data-field="zerologon_dcs" data-row="0">—</span></div>
+    <div class="tl-tile"><span class="tl-tile-label">Attacker hosts</span><span class="tl-tile-value" data-draw="tAtk" data-source="day" data-field="attackers" data-row="0">—</span></div>
+  </div>
+
+  <div class="tl-sel" id="selection" aria-live="polite">
+    <span>Showing <b data-draw="selTime">—</b>, <b data-draw="selTeam">—</b>.</span>
+    <span class="tl-sub">Drag across the first chart to pick a time window; click a team in the second to focus on it.</span>
+    <button class="tl-btn" type="button" id="tl-clear">Clear selection</button><span data-draw="clearBtn"></span>
+  </div>
+
+  <div class="tl-section" id="activity">
+    <h2 class="tl-h2">Every kind of malicious activity, in 5-minute steps</h2>
+    <p class="tl-sub">One row per kind of activity, grouped by attack stage. A darker cell is a busier 5 minutes for that row; each row is scaled to its own busiest moment so rows with very different volumes read side by side. The number at the end of a row is its total for the day. Drag across the rows to select a time window.</p>
+    <div class="tl-chart" data-draw="swim" data-source="activity cat_totals" role="img" aria-label="Swimlane chart of 14 kinds of malicious activity across the inv5 competition day in 5-minute steps"></div>
+  </div>
+
+  <div class="tl-section" id="teams">
+    <h2 class="tl-h2">How far the attack got into each team, over time</h2>
+    <p class="tl-sub">One row per team. Each cell shows the most serious stage seen against that team in those 5 minutes, ordered recon, initial access, command and control, lateral movement, credential theft. Click a team to focus every view on it.</p>
+    <div class="tl-legend" data-draw="stageKey"></div>
+    <div class="tl-teams" data-draw="teamGrid" data-source="detail" role="img" aria-label="Per-team matrix of the most serious attack stage over time"></div>
+  </div>
+
+  <div class="tl-section" id="map">
+    <h2 class="tl-h2">Who attacked whom</h2>
+    <p class="tl-sub">Attacker hosts on the left, teams on the right, for the selected window and team. A link's width is the number of events (square-root scale) and its color the stage that made up most of them. The 14 busiest attackers are shown; the rest are grouped as "other attackers".</p>
+    <div class="tl-map" data-draw="attackMap" data-source="detail" role="img" aria-label="Links from attacker hosts to the teams they targeted"></div>
+  </div>
+
+  <div class="tl-section" id="attackers">
+    <h2 class="tl-h2">Attacker hosts</h2>
+    <p class="tl-sub">Whole-day figures for every attacker host. Rows that were not active in the selected window or against the selected team are hidden. "Why flagged" says how the host was identified as an attacker.</p>
+    <div class="tl-scroll">
+      <table class="tl-table" data-source="attackers" data-row-key="attacker">
+        <thead><tr><th data-field="attacker">Host</th><th data-field="attacker_kind">Why flagged</th><th data-field="first_utc">First (UTC)</th><th data-field="last_utc">Last (UTC)</th><th class="num" data-field="teams">Teams</th><th data-field="techniques">Main activity</th><th class="num" data-field="events">Events</th></tr></thead>
+        <tbody data-draw="atkRows"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="tl-section" id="chain">
+    <h2 class="tl-h2">Each domain controller: hash dumps and ZeroLogon resets</h2>
+    <p class="tl-sub">One row per team's domain controller. Each dot is a DCSync round (calls less than 10 minutes apart), sized by its number of calls; a full dump is about 34 calls. A diamond is a ZeroLogon reset of that controller's machine password.</p>
+    <div class="tl-legend"><span class="tl-key"><span class="tl-swatch" style="border-radius: 50%" data-draw="dotKey"></span>DCSync round</span><span class="tl-key"><span class="tl-swatch" style="transform: rotate(45deg); background: var(--cds-chart-status-critical)"></span>ZeroLogon reset</span></div>
+    <div class="tl-chain" data-draw="chain" data-source="dc_chain" role="img" aria-label="Per domain controller timeline of DCSync rounds and ZeroLogon resets"></div>
+  </div>
+
+  <div class="tl-section" id="linux">
+    <h2 class="tl-h2">Linux servers: red's own commands</h2>
+    <p class="tl-sub">Each team's .175 web server ran an app with a command-execution backdoor (<span class="tl-mono">/admin/api/debug/exec?cmd=</span>). Red used it over plain HTTP, so the captures hold every command it typed. Each dot is one distinct command, placed at the first time red ran it and sized by how many team servers it ran on. Hover a dot to read the command.</p>
+    <p class="tl-lede" id="linux-takeaway">Red ran <b data-draw="lxN" data-source="lx" data-field="commands" data-row="0">—</b> distinct commands through the backdoor, starting at <b data-draw="lxFirst" data-source="lx" data-field="first" data-row="0">—</b> UTC. Its password change locked users out on up to <b data-draw="lxTake" data-source="lx" data-field="takeover_hosts" data-row="0">—</b> servers at once, and its sabotage of the scored app reached up to <b data-draw="lxSab" data-source="lx" data-field="sabotage_hosts" data-row="0">—</b> servers.</p>
+    <div class="tl-legend" data-draw="phaseKey"></div>
+    <div class="tl-map" data-draw="linuxDots" data-source="linux_cmds" role="img" aria-label="Commands red ran on Linux servers, by attack phase and time"></div>
+    <div class="tl-scroll">
+      <table class="tl-table" data-source="linux_cmds" data-row-key="command">
+        <thead><tr><th data-field="first_utc">First (UTC)</th><th data-field="phase">Phase</th><th data-field="command">Command</th><th class="num" data-field="hosts">Servers</th><th class="num" data-field="times">Times run</th></tr></thead>
+        <tbody data-draw="linuxRows"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="tl-section" id="firewall">
+    <h2 class="tl-h2">Firewalls: did they keep red out?</h2>
+    <p class="tl-sub">The captures sit outside each team's firewall, so they show what got through it. One row per team: a darker cell means more of red's connections completed in those 5 minutes. A firewall that shut red out would leave its row empty while the scoring engine still got through; hover a cell for both. Connections that never completed are left out, since most are probes of closed ports rather than firewall blocks.</p>
+    <p class="tl-lede" id="fw-takeaway">In the last hour of the day red still completed connections into <b data-draw="fwLate" data-source="fw" data-field="teams_reached_last_hour" data-row="0">—</b> of <b data-draw="fwTeams" data-source="fw" data-field="teams" data-row="0">—</b> teams. Against the firewalls themselves, red made <b data-draw="fwGw" data-source="fw" data-field="gw_attempts" data-row="0">—</b> SSH attempts on the teams' gateways; <b data-draw="fwGwOk" data-source="fw" data-field="gw_succeeded" data-row="0">—</b> succeeded.</p>
+    <div class="tl-teams" data-draw="fwGrid" data-source="firewall" role="img" aria-label="Red's completed connections into each team over time"></div>
+    <details class="tl-notes">
+      <summary>SSH attempts on each team's gateway</summary>
+      <div class="tl-scroll">
+        <table class="tl-table" data-source="fw_ssh" data-row-key="team">
+          <thead><tr><th data-field="team">Team</th><th data-field="gateway">Gateway</th><th data-field="first_utc">First (UTC)</th><th class="num" data-field="attempts">Attempts</th><th class="num" data-field="succeeded">Succeeded</th></tr></thead>
+          <tbody data-draw="gwRows"></tbody>
+        </table>
+      </div>
+    </details>
+  </div>
+
+  <div class="tl-section" id="malware">
+    <h2 class="tl-h2">What the C2 servers handed out</h2>
+    <p class="tl-sub">Executables that team hosts downloaded from red's C2 servers with PowerShell, recovered from the packet captures and hashed. Identity is confirmed from each binary's own contents, not only its name.</p>
+    <div class="tl-scroll">
+      <table class="tl-table" data-source="binaries" data-row-key="file">
+        <thead><tr><th data-field="file">File</th><th data-field="identity">What it is</th><th data-field="first_utc">First (UTC)</th><th data-field="fetched_by">Downloaded by</th><th class="num" data-field="bytes">Bytes</th><th data-field="sha256">SHA-256</th></tr></thead>
+        <tbody data-draw="binRows"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <details class="tl-notes" id="notes">
+    <summary>How the activity was identified</summary>
+    <ul>
+      <li>Everything here comes from rules on the network logs, not from a model. Attacker hosts are the red team's known addresses (netmap), the C2 servers, hosts that used attack-tool user agents, and hosts caught doing Active Directory attacks.</li>
+      <li>DCSync is a replication request (DRSUAPI DRSGetNCChanges) from outside the controller's own team: an attacker copying every password hash. ZeroLogon (CVE-2020-1472) is a flood of Netlogon authentication attempts followed by a machine-password reset.</li>
+      <li>Logins count only from attacker hosts as Administrator or as a machine account (a name ending in $). About 19,000 logins as "moomoo" and "ceo" are the scoring engine checking services and are left out.</li>
+      <li>Beacons are counted as events, so that row's total is far larger than the others; its color is scaled to its own peak like every row.</li>
+      <li>A team is the third number of the team host's address (10.100.<i>team</i>.x). Activity with no team host involved is left out of the team views.</li>
+      <li>The capture only sees traffic crossing into a team's network. Anything that stayed inside one team, such as a workstation talking to its own domain controller, is not in these logs.</li>
+    </ul>
+  </details>
+</section>
+
+<script>
+  window.TL = window.TL || {t0: null, t1: null, team: null};
+  window.TL_STAGES = ['Recon', 'Initial access', 'Command & control', 'Lateral movement', 'Credential theft'];
+  window.TL_SWIM_STAGES = ['Recon', 'Initial access', 'Credential theft', 'Lateral movement', 'Command & control'];
+  window.tlColor = (stage) => dash.colors[Math.max(0, window.TL_STAGES.indexOf(stage)) % dash.colors.length];
+  window.tlRedraw = (skip) => ['swim', 'teamGrid', 'attackMap', 'atkRows', 'chain', 'linuxDots', 'linuxRows', 'fwGrid', 'selTime', 'selTeam', 'clearBtn'].forEach((n) => { if (n !== skip) dash.draw(n); });
+  window.tlInSel = (t, team) => {
+    const S = window.TL;
+    if (S.t0 != null && (t < S.t0 || t >= S.t1)) return false;
+    if (S.team != null && team != null && +team !== S.team) return false;
+    return true;
+  };
+
+  dash.calc('summary', {
+    inputs: ['dc_chain'],
+    title: 'DCSync and ZeroLogon summary',
+    description: 'First DCSync, controllers dumped, number of rounds, most rounds on one controller, and ZeroLogon resets.',
+    fn: (chain) => {
+      const dumps = chain.filter((r) => r.action === 'DCSync dump');
+      const resets = chain.filter((r) => r.action === 'ZeroLogon reset');
+      if (!dumps.length) return [];
+      const byDc = d3.rollup(dumps, (v) => v.length, (r) => r.dc);
+      return [{
+        first_dump: d3.min(dumps, (r) => r.at).slice(11, 16), dcs: byDc.size, rounds: dumps.length, max_rounds: d3.max(byDc.values()),
+        zerologon_dcs: new Set(resets.map((r) => r.dc)).size,
+        zerologon_first: resets.length ? d3.min(resets, (r) => r.at).slice(11, 16) : '—',
+      }];
+    },
+  });
+
+  dash.calc('day', {
+    inputs: ['detail'],
+    title: 'Attacker hosts and teams touched',
+    description: 'Distinct attacker hosts in the activity, and distinct teams they reached.',
+    fn: (detail) => [{
+      attackers: new Set(detail.filter((r) => r.attacker).map((r) => r.attacker)).size,
+      teams: new Set(detail.filter((r) => +r.team >= 0).map((r) => +r.team)).size,
+    }],
+  });
+
+  dash.calc('cat_totals', {
+    inputs: ['activity'],
+    title: 'Total events per kind of activity',
+    description: 'Sum of the 5-minute counts for each kind of activity over the day.',
+    fn: (activity) => Array.from(d3.rollup(activity, (v) => d3.sum(v, (r) => +r.events), (r) => r.category), ([category, events]) => ({category, events})),
+  });
+
+  dash.calc('attackers', {
+    inputs: ['detail'],
+    title: 'Attacker hosts, whole day',
+    description: 'Per attacker host: how it was flagged, first and last activity, teams reached, its three biggest kinds of activity, and total events.',
+    fn: (detail) => Array.from(d3.group(detail.filter((r) => r.attacker), (r) => r.attacker), ([attacker, rs]) => {
+      const byCat = Array.from(d3.rollup(rs, (v) => d3.sum(v, (r) => +r.events), (r) => r.category)).sort((a, b) => b[1] - a[1]);
+      return {
+        attacker, attacker_kind: rs[0].attacker_kind,
+        first_utc: d3.min(rs, (r) => r.bin_start).slice(11, 16), last_utc: d3.max(rs, (r) => r.bin_start).slice(11, 16),
+        teams: new Set(rs.filter((r) => +r.team >= 0).map((r) => +r.team)).size,
+        techniques: byCat.slice(0, 3).map((c) => c[0]).join('; '),
+        events: d3.sum(rs, (r) => +r.events),
+      };
+    }).sort((a, b) => b.events - a.events),
+  });
+
+  const fmtN = d3.format(',');
+  const hhmm = d3.utcFormat('%H:%M');
+  window.tlSummary = (el, src, field) => {
+    const s = dash.data(src);
+    el.textContent = s.status === 'ok' && s.data && s.data[0] ? String(s.data[0][field]) : '—';
+  };
+  [['firstDump', 'summary', 'first_dump'], ['tFirst', 'summary', 'first_dump'], ['dcs', 'summary', 'dcs'], ['tDcs', 'summary', 'dcs'],
+   ['rounds', 'summary', 'rounds'], ['tRounds', 'summary', 'rounds'], ['maxRounds', 'summary', 'max_rounds'], ['zlDcs', 'summary', 'zerologon_dcs'],
+   ['tZl', 'summary', 'zerologon_dcs'], ['zlFirst', 'summary', 'zerologon_first'], ['nAtk', 'day', 'attackers'], ['tAtk', 'day', 'attackers'],
+   ['nTeams', 'day', 'teams']].forEach(([name, src, field]) => dash.draw(name, (el) => window.tlSummary(el, src, field)));
+
+  dash.draw('selTime', (el) => { const S = window.TL; el.textContent = S.t0 == null ? 'the whole day' : `${hhmm(new Date(S.t0))}–${hhmm(new Date(S.t1))} UTC`; });
+  dash.draw('selTeam', (el) => { const S = window.TL; el.textContent = S.team == null ? 'all teams' : `team ${S.team}`; });
+  dash.draw('clearBtn', () => {
+    const S = window.TL;
+    document.querySelectorAll('#tl-clear').forEach((b) => { b.disabled = S.t0 == null && S.team == null; });
+  });
+  document.querySelectorAll('#tl-clear').forEach((b) => b.addEventListener('click', () => {
+    const S = window.TL; S.t0 = S.t1 = null; S.team = null; window.tlRedraw();
+  }));
+  dash.draw('dotKey', (el) => { el.style.background = dash.colors[0]; });
+  dash.draw('stageKey', (el) => {
+    el.replaceChildren(...window.TL_STAGES.map((s) => {
+      const k = document.createElement('span'); k.className = 'tl-key';
+      const sw = document.createElement('span'); sw.className = 'tl-swatch'; sw.style.background = window.tlColor(s);
+      k.append(sw, document.createTextNode(s)); return k;
+    }));
+  });
+
+  window.tlTip = (box) => {
+    let tip = box.querySelector(':scope > .tl-tip');
+    if (!tip) { tip = document.createElement('div'); tip.className = 'tl-tip'; tip.hidden = true; box.appendChild(tip); }
+    return {
+      show(ev, lines) {
+        tip.replaceChildren(...lines.map((l, i) => { const d = document.createElement('div'); d.textContent = l; if (i === 0) d.style.fontWeight = '600'; return d; }));
+        tip.hidden = false;
+        const b = box.getBoundingClientRect(); const x = ev.clientX - b.left, y = ev.clientY - b.top;
+        tip.style.left = Math.max(0, Math.min(x + 12, b.width - tip.offsetWidth)) + 'px'; tip.style.top = (y + 14) + 'px';
+      },
+      hide() { tip.hidden = true; },
+    };
+  };
+  window.tlFail = (el, status) => {
+    el.replaceChildren();
+    if (status === 'loading') { el.classList.add('dash-skeleton'); return; }
+    el.classList.remove('dash-skeleton');
+    const p = document.createElement('div'); p.className = 'tl-fail'; p.textContent = status === 'error' ? 'Failed to load' : '—'; el.appendChild(p);
+  };
+  window.tlAxis = (svg, x, y, W) => {
+    const ax = svg.append('g').attr('transform', `translate(0,${y})`).call(d3.axisBottom(x).ticks(d3.utcHour.every(W < 560 ? 2 : 1)).tickFormat(d3.utcFormat('%H:%M')).tickSizeOuter(0));
+    ax.select('.domain').style('stroke', 'var(--cds-chart-axis)'); ax.selectAll('line').style('stroke', 'var(--cds-chart-axis)');
+  };
+</script>
+
+<script>
+  const parse = d3.utcParse('%Y-%m-%dT%H:%M:%SZ'), fmtN = d3.format(','), hhmm = d3.utcFormat('%H:%M');
+  dash.draw('swim', (el) => {
+    const a = dash.data('activity'), t = dash.data('cat_totals');
+    if (a.status !== 'ok' || !a.data.length) { window.tlFail(el, a.status); return; }
+    el.classList.remove('dash-skeleton');
+    const rows = a.data.map((r) => ({...r, t: +parse(r.bin_start), events: +r.events}));
+    const totals = new Map((t.status === 'ok' ? t.data : []).map((r) => [r.category, r.events]));
+    const firstT = (c) => d3.min(rows.filter((r) => r.category === c && r.events), (r) => r.t);
+    const cats = [];
+    window.TL_SWIM_STAGES.forEach((s) => {
+      const inStage = Array.from(new Set(rows.filter((r) => r.stage === s).map((r) => r.category))).sort((x, y) => firstT(x) - firstT(y));
+      if (inStage.length) cats.push({stage: s}, ...inStage.map((c) => ({cat: c, stage: s})));
+    });
+    const W = el.clientWidth || 600, padR = 78, labelH = 15, stripH = 14, rowGap = 8, stageH = 24, axisH = 22;
+    let y = 0; const layout = cats.map((c) => { const top = y; y += c.cat ? labelH + stripH + rowGap : stageH; return {...c, top}; });
+    const H = y + axisH;
+    const bins = Array.from(new Set(rows.map((r) => r.t))).sort((p, q) => p - q);
+    const x = d3.scaleUtc().domain([new Date(bins[0]), new Date(bins[bins.length - 1] + 300000)]).range([0, W - padR]);
+    const cw = Math.max(1, (W - padR) / bins.length);
+    el.replaceChildren();
+    const svg = d3.select(el).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', 'Swimlane chart of malicious activity by kind and time');
+    const tip = window.tlTip(el);
+    layout.forEach((c) => {
+      if (!c.cat) { svg.append('text').attr('class', 'tl-stage').attr('x', 0).attr('y', c.top + 17).text(c.stage); return; }
+      const g = svg.append('g').attr('transform', `translate(0,${c.top})`);
+      g.append('text').attr('class', 'tl-row-label').attr('x', 0).attr('y', 11).text(c.cat);
+      const rr = rows.filter((r) => r.category === c.cat); const max = d3.max(rr, (r) => r.events) || 1;
+      g.append('rect').attr('x', 0).attr('y', labelH).attr('width', W - padR).attr('height', stripH).style('fill', 'var(--cds-chart-grid)').style('opacity', 0.35);
+      g.selectAll('rect.cell').data(rr.filter((r) => r.events > 0)).join('rect').attr('class', 'cell')
+        .attr('x', (r) => x(r.t)).attr('y', labelH).attr('width', cw + 0.5).attr('height', stripH)
+        .style('fill', window.tlColor(c.stage)).style('opacity', (r) => (window.tlInSel(r.t, null) ? 1 : 0.25) * (0.15 + 0.85 * Math.sqrt(r.events / max)));
+      g.append('text').attr('x', W - padR + 8).attr('y', labelH + 11).attr('data-source', 'cat_totals').attr('data-field', 'events')
+        .attr('data-where', 'category=' + encodeURIComponent(c.cat)).text(totals.has(c.cat) ? fmtN(totals.get(c.cat)) : '');
+      g.append('rect').attr('x', 0).attr('y', labelH).attr('width', W - padR).attr('height', stripH).style('fill', 'transparent')
+        .on('pointermove', (ev) => {
+          const tb = Math.floor((+x.invert(d3.pointer(ev, g.node())[0])) / 300000) * 300000;
+          const r = rr.find((q) => q.t === tb);
+          tip.show(ev, [`${hhmm(new Date(tb))}–${hhmm(new Date(tb + 300000))} UTC`, c.cat, `${fmtN(r ? r.events : 0)} events`]);
+        })
+        .on('pointerleave', () => tip.hide());
+    });
+    const brush = d3.brushX().extent([[0, 0], [W - padR, y]])
+      .on('end', (ev) => {
+        if (!ev.sourceEvent) return;
+        const S = window.TL;
+        if (!ev.selection) { S.t0 = S.t1 = null; }
+        else {
+          const [a0, a1] = ev.selection.map((p) => +x.invert(p));
+          S.t0 = Math.floor(a0 / 300000) * 300000; S.t1 = Math.max(S.t0 + 300000, Math.ceil(a1 / 300000) * 300000);
+        }
+        window.tlRedraw();
+      });
+    const bg = svg.append('g').attr('class', 'tl-brush').call(brush);
+    bg.selectAll('.selection').style('fill', 'var(--color-fg)').style('fill-opacity', 0.08).style('stroke', 'var(--color-fg)');
+    bg.select('.overlay').style('cursor', 'crosshair');
+    if (window.TL.t0 != null) bg.call(brush.move, [x(new Date(window.TL.t0)), x(new Date(window.TL.t1))]);
+    window.tlAxis(svg, x, y + 2, W);
+  });
+</script>
+
+<script>
+  const parse = d3.utcParse('%Y-%m-%dT%H:%M:%SZ'), fmtN = d3.format(','), hhmm = d3.utcFormat('%H:%M');
+  dash.draw('teamGrid', (el) => {
+    const d = dash.data('detail');
+    if (d.status !== 'ok' || !d.data.length) { window.tlFail(el, d.status); return; }
+    el.classList.remove('dash-skeleton');
+    const rank = (s) => window.TL_STAGES.indexOf(s);
+    const rows = d.data.filter((r) => +r.team >= 0).map((r) => ({t: +parse(r.bin_start), team: +r.team, stage: r.stage, events: +r.events, category: r.category}));
+    const teams = Array.from(new Set(rows.map((r) => r.team))).sort((a, b) => a - b);
+    const cell = d3.rollup(rows, (v) => ({stage: v.reduce((m, r) => (rank(r.stage) > rank(m) ? r.stage : m), v[0].stage), events: d3.sum(v, (r) => r.events),
+      cats: Array.from(d3.rollup(v, (w) => d3.sum(w, (r) => r.events), (r) => r.category)).sort((p, q) => q[1] - p[1]).slice(0, 3)}), (r) => r.team, (r) => r.t);
+    const allT = d3.extent(rows, (r) => r.t);
+    const W = el.clientWidth || 600, left = 64, rowH = 14, gap = 2, axisH = 22;
+    const H = teams.length * (rowH + gap) + axisH;
+    const x = d3.scaleUtc().domain([new Date(allT[0]), new Date(allT[1] + 300000)]).range([left, W - 6]);
+    const cw = Math.max(1, (W - 6 - left) / ((allT[1] - allT[0]) / 300000 + 1));
+    el.replaceChildren();
+    const svg = d3.select(el).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', 'Most serious attack stage per team over time');
+    const tip = window.tlTip(el); const S = window.TL;
+    teams.forEach((tm, i) => {
+      const y = i * (rowH + gap);
+      const g = svg.append('g').attr('class', 'tl-hit').attr('transform', `translate(0,${y})`)
+        .on('click', () => { S.team = S.team === tm ? null : tm; window.tlRedraw(); });
+      g.append('rect').attr('x', 0).attr('y', 0).attr('width', W).attr('height', rowH).style('fill', 'transparent');
+      g.append('text').attr('class', S.team === tm ? 'tl-picked' : 'tl-row-label').attr('x', 0).attr('y', rowH - 3).text(`Team ${tm}`);
+      const m = cell.get(tm) || new Map();
+      g.selectAll('rect.c').data(Array.from(m)).join('rect').attr('class', 'c')
+        .attr('x', ([t]) => x(new Date(t))).attr('y', 0).attr('width', cw + 0.4).attr('height', rowH)
+        .style('fill', ([, v]) => window.tlColor(v.stage))
+        .style('opacity', ([t]) => ((S.team == null || S.team === tm) && window.tlInSel(t, null)) ? 0.9 : 0.15)
+        .on('pointermove', (ev, [t, v]) => tip.show(ev, [`Team ${tm} · ${hhmm(new Date(t))} UTC`, `Furthest stage: ${v.stage}`, ...v.cats.map(([c, n]) => `${c}: ${fmtN(n)}`)]))
+        .on('pointerleave', () => tip.hide());
+    });
+    window.tlAxis(svg, x, teams.length * (rowH + gap) + 2, W);
+  });
+</script>
+
+<script>
+  const parse = d3.utcParse('%Y-%m-%dT%H:%M:%SZ'), fmtN = d3.format(',');
+  dash.draw('attackMap', (el) => {
+    const d = dash.data('detail');
+    if (d.status !== 'ok' || !d.data.length) { window.tlFail(el, d.status); return; }
+    el.classList.remove('dash-skeleton');
+    const rows = d.data.filter((r) => r.attacker && +r.team >= 0 && window.tlInSel(+parse(r.bin_start), +r.team));
+    el.replaceChildren();
+    if (!rows.length) { const p = document.createElement('div'); p.className = 'tl-fail'; p.textContent = 'No attacker activity in this selection.'; el.appendChild(p); return; }
+    const byAtk = Array.from(d3.rollup(rows, (v) => d3.sum(v, (r) => +r.events), (r) => r.attacker)).sort((a, b) => b[1] - a[1]);
+    const top = new Set(byAtk.slice(0, 14).map((a) => a[0]));
+    const kind = new Map(rows.map((r) => [r.attacker, r.attacker_kind]));
+    const key = (a) => (top.has(a) ? a : 'other attackers');
+    const links = Array.from(d3.rollup(rows, (v) => {
+      const st = Array.from(d3.rollup(v, (w) => d3.sum(w, (r) => +r.events), (r) => r.stage)).sort((p, q) => q[1] - p[1]);
+      return {events: d3.sum(v, (r) => +r.events), stage: st[0][0]};
+    }, (r) => key(r.attacker), (r) => +r.team)).flatMap(([a, m]) => Array.from(m, ([tm, v]) => ({a, tm, ...v})));
+    const atks = Array.from(new Set(links.map((l) => l.a))).sort((p, q) => d3.sum(links.filter((l) => l.a === q), (l) => l.events) - d3.sum(links.filter((l) => l.a === p), (l) => l.events));
+    const teams = Array.from(new Set(links.map((l) => l.tm))).sort((p, q) => p - q);
+    const W = el.clientWidth || 600, rowA = 22, rowT = 14, padT = 8;
+    const H = Math.max(atks.length * rowA, teams.length * rowT) + padT * 2;
+    const svg = d3.select(el).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', 'Links from attacker hosts to targeted teams');
+    const meas = svg.append('g'); const lw = d3.max(atks, (a) => meas.append('text').text(a).node().getComputedTextLength()) || 90; meas.remove();
+    const xL = Math.ceil(lw) + 10, xR = W - 62;
+    const yA = d3.scalePoint().domain(atks).range([padT + rowA / 2, H - padT - rowA / 2]).padding(atks.length === 1 ? 0.5 : 0);
+    const yT = d3.scalePoint().domain(teams).range([padT + rowT / 2, H - padT - rowT / 2]).padding(teams.length === 1 ? 0.5 : 0);
+    const wS = d3.scaleSqrt().domain([0, d3.max(links, (l) => l.events) || 1]).range([0.6, 14]);
+    const tip = window.tlTip(el);
+    svg.append('g').selectAll('path').data(links.sort((p, q) => q.events - p.events)).join('path')
+      .attr('d', (l) => { const y0 = yA(l.a), y1 = yT(l.tm), mx = (xL + xR) / 2; return `M${xL},${y0} C${mx},${y0} ${mx},${y1} ${xR},${y1}`; })
+      .style('fill', 'none').style('stroke', (l) => window.tlColor(l.stage)).style('stroke-opacity', 0.55).style('stroke-width', (l) => wS(l.events))
+      .on('pointermove', (ev, l) => tip.show(ev, [`${l.a} → team ${l.tm}`, `${fmtN(l.events)} events`, `Mostly: ${l.stage}`]))
+      .on('pointerleave', () => tip.hide());
+    svg.append('g').selectAll('text').data(atks).join('text').attr('class', 'tl-row-label').attr('x', xL - 6).attr('y', (a) => yA(a) + 4).attr('text-anchor', 'end').text((a) => a)
+      .on('pointermove', (ev, a) => tip.show(ev, [a, a === 'other attackers' ? `${byAtk.length - 14} more hosts` : (kind.get(a) || '')]))
+      .on('pointerleave', () => tip.hide());
+    svg.append('g').selectAll('text').data(teams).join('text').attr('class', (tm) => (window.TL.team === tm ? 'tl-picked tl-hit' : 'tl-row-label tl-hit'))
+      .attr('x', xR + 6).attr('y', (tm) => yT(tm) + 4).text((tm) => `Team ${tm}`)
+      .on('click', (ev, tm) => { window.TL.team = window.TL.team === tm ? null : tm; window.tlRedraw(); });
+  });
+</script>
+
+<script>
+  const parse = d3.utcParse('%Y-%m-%dT%H:%M:%SZ'), fmtN = d3.format(',');
+  dash.draw('atkRows', (tb) => {
+    const a = dash.data('attackers'), d = dash.data('detail');
+    if (a.status !== 'ok' || !a.data) { tb.replaceChildren(); return; }
+    const active = new Set((d.status === 'ok' ? d.data : []).filter((r) => r.attacker && window.tlInSel(+parse(r.bin_start), +r.team >= 0 ? +r.team : null)
+      && (window.TL.team == null || +r.team === window.TL.team)).map((r) => r.attacker));
+    tb.replaceChildren(...a.data.map((r) => {
+      const tr = document.createElement('tr'); tr.dataset.key = encodeURIComponent(r.attacker);
+      tr.hidden = !active.has(r.attacker);
+      [[r.attacker, 'tl-mono'], [r.attacker_kind, ''], [r.first_utc, ''], [r.last_utc, ''], [String(r.teams), 'num'], [r.techniques, ''], [fmtN(r.events), 'num']]
+        .forEach(([v, cls]) => { const td = document.createElement('td'); td.textContent = v; if (cls) td.className = cls; tr.appendChild(td); });
+      return tr;
+    }));
+  });
+
+  dash.draw('binRows', (tb) => {
+    const b = dash.data('binaries');
+    if (b.status !== 'ok') { tb.replaceChildren(); return; }
+    tb.replaceChildren(...b.data.map((r) => {
+      const tr = document.createElement('tr'); tr.dataset.key = encodeURIComponent(r.file);
+      [[r.file, 'tl-mono'], [r.identity, ''], [r.first_utc, ''], [r.fetched_by, ''], [fmtN(+r.bytes), 'num'], [r.sha256, 'tl-mono']]
+        .forEach(([v, cls]) => { const td = document.createElement('td'); td.textContent = v; if (cls) td.className = cls; tr.appendChild(td); });
+      return tr;
+    }));
+  });
+</script>
+
+<script>
+  const parse = d3.utcParse('%Y-%m-%dT%H:%M:%SZ'), fmtN = d3.format(',');
+  dash.draw('chain', (el) => {
+    const c = dash.data('dc_chain'), a = dash.data('activity');
+    if (c.status !== 'ok' || !c.data.length) { window.tlFail(el, c.status); return; }
+    el.classList.remove('dash-skeleton');
+    const rows = c.data.map((r) => ({...r, t: parse(r.at), calls: +r.calls, team: +r.team}));
+    const dcs = Array.from(new Set(rows.map((r) => r.dc))).sort((p, q) => +p.split('.')[2] - +q.split('.')[2]);
+    const W = el.clientWidth || 600, rowH = 22, top = 6, axisH = 22;
+    el.replaceChildren();
+    const svg = d3.select(el).append('svg').attr('width', '100%').attr('role', 'img').attr('aria-label', 'DCSync rounds and ZeroLogon resets per domain controller over time');
+    const meas = svg.append('g'); const lw = d3.max(dcs, (d) => meas.append('text').text(`Team ${d.split('.')[2]}`).node().getComputedTextLength()) || 60; meas.remove();
+    const left = Math.ceil(lw) + 12, H = top + dcs.length * rowH + axisH;
+    svg.attr('viewBox', `0 0 ${W} ${H}`);
+    let dom;
+    if (a.status === 'ok' && a.data.length) { const ts = a.data.map((r) => parse(r.bin_start)); dom = [d3.min(ts), new Date(+d3.max(ts) + 300000)]; }
+    else dom = d3.extent(rows, (r) => r.t);
+    const x = d3.scaleUtc().domain(dom).range([left, W - 12]);
+    const yy = d3.scaleBand().domain(dcs).range([top, top + dcs.length * rowH]);
+    const r = d3.scaleSqrt().domain([1, d3.max(rows, (q) => q.calls) || 1]).range([2.5, 8]);
+    const on = (q) => window.tlInSel(+q.t, q.team);
+    const tip = window.tlTip(el);
+    svg.append('g').selectAll('line').data(x.ticks(d3.utcHour.every(1))).join('line')
+      .attr('x1', (d) => x(d)).attr('x2', (d) => x(d)).attr('y1', top).attr('y2', top + dcs.length * rowH).style('stroke', 'var(--cds-chart-grid)');
+    dcs.forEach((d) => {
+      const cy = yy(d) + rowH / 2, tm = +d.split('.')[2];
+      svg.append('text').attr('class', window.TL.team === tm ? 'tl-picked' : 'tl-row-label').attr('x', 0).attr('y', cy + 4).text(`Team ${tm}`);
+      svg.append('line').attr('x1', left).attr('x2', W - 12).attr('y1', cy).attr('y2', cy).style('stroke', 'var(--cds-chart-grid)');
+    });
+    svg.selectAll('circle').data(rows.filter((q) => q.action === 'DCSync dump')).join('circle')
+      .attr('cx', (q) => x(q.t)).attr('cy', (q) => yy(q.dc) + rowH / 2).attr('r', (q) => r(q.calls))
+      .style('fill', dash.colors[0]).style('fill-opacity', (q) => (on(q) ? 0.8 : 0.12)).style('stroke', 'var(--color-bg)').style('stroke-width', 1)
+      .on('pointermove', (ev, q) => tip.show(ev, [`DCSync round ${q.round} · ${q.time_utc} UTC`, `Team ${q.team} DC ${q.dc}`, `${fmtN(q.calls)} replication calls`]))
+      .on('pointerleave', () => tip.hide());
+    svg.selectAll('path.zl').data(rows.filter((q) => q.action === 'ZeroLogon reset')).join('path').attr('class', 'zl')
+      .attr('d', d3.symbol(d3.symbolDiamond, 70)).attr('transform', (q) => `translate(${x(q.t)},${yy(q.dc) + rowH / 2})`)
+      .style('fill', 'var(--cds-chart-status-critical)').style('opacity', (q) => (on(q) ? 1 : 0.15)).style('stroke', 'var(--color-bg)').style('stroke-width', 1)
+      .on('pointermove', (ev, q) => tip.show(ev, [`ZeroLogon reset · ${q.time_utc} UTC`, `Team ${q.team} DC ${q.dc}`, `${fmtN(q.calls)} password-set calls`]))
+      .on('pointerleave', () => tip.hide());
+    window.tlAxis(svg, x, top + dcs.length * rowH + 2, W);
+  });
+</script>
+
+<script>
+  window.TL_PHASES = ['Recon', 'Implant', 'Credential & secret hunting', 'Account takeover', 'Persistence', 'Reverse shell', 'Lateral movement', 'Sabotage'];
+  window.tlPhaseColor = (p) => dash.colors[Math.max(0, window.TL_PHASES.indexOf(p)) % dash.colors.length];
+  dash.calc('lx', {
+    inputs: ['linux_cmds'],
+    title: 'Linux backdoor summary',
+    description: 'Distinct commands, first command, and the most servers reached by a password-change and by a sabotage command.',
+    fn: (cmds) => cmds.length ? [{
+      commands: cmds.length, first: d3.min(cmds, (r) => r.first_at).slice(11, 16),
+      takeover_hosts: d3.max(cmds.filter((r) => r.phase === 'Account takeover'), (r) => +r.hosts) || 0,
+      sabotage_hosts: d3.max(cmds.filter((r) => r.phase === 'Sabotage'), (r) => +r.hosts) || 0,
+    }] : [],
+  });
+  dash.calc('fw', {
+    inputs: ['firewall', 'fw_ssh'],
+    title: 'Firewall summary',
+    description: 'Teams red still completed connections into during the last hour, and SSH attempts on the teams’ gateways.',
+    fn: (fwRows, ssh) => {
+      if (!fwRows.length) return [];
+      const last = d3.max(fwRows, (r) => r.bin_start); const cut = new Date(Date.parse(last) - 55 * 60000).toISOString().slice(0, 19) + 'Z';
+      const att = fwRows.filter((r) => r.actor === 'attacker');
+      return [{
+        teams: new Set(fwRows.map((r) => +r.team)).size,
+        teams_reached_last_hour: new Set(att.filter((r) => r.bin_start >= cut && +r.established > 0).map((r) => +r.team)).size,
+        gw_attempts: d3.sum(ssh, (r) => +r.attempts), gw_succeeded: d3.sum(ssh, (r) => +r.succeeded),
+      }];
+    },
+  });
+  [['lxN', 'lx', 'commands'], ['lxFirst', 'lx', 'first'], ['lxTake', 'lx', 'takeover_hosts'], ['lxSab', 'lx', 'sabotage_hosts'],
+   ['fwLate', 'fw', 'teams_reached_last_hour'], ['fwTeams', 'fw', 'teams'], ['fwGw', 'fw', 'gw_attempts'], ['fwGwOk', 'fw', 'gw_succeeded']]
+    .forEach(([name, src, field]) => dash.draw(name, (el) => window.tlSummary(el, src, field)));
+  dash.draw('phaseKey', (el) => {
+    el.replaceChildren(...window.TL_PHASES.map((p) => {
+      const k = document.createElement('span'); k.className = 'tl-key';
+      const sw = document.createElement('span'); sw.className = 'tl-swatch'; sw.style.borderRadius = '50%'; sw.style.background = window.tlPhaseColor(p);
+      k.append(sw, document.createTextNode(p)); return k;
+    }));
+  });
+</script>
+
+<script>
+  const parse = d3.utcParse('%Y-%m-%dT%H:%M:%SZ'), fmtN = d3.format(','), hhmm = d3.utcFormat('%H:%M');
+  dash.draw('linuxDots', (el) => {
+    const c = dash.data('linux_cmds'), a = dash.data('activity');
+    if (c.status !== 'ok' || !c.data.length) { window.tlFail(el, c.status); return; }
+    el.classList.remove('dash-skeleton');
+    const rows = c.data.map((r) => ({...r, t: parse(r.first_at), hosts: +r.hosts, times: +r.times}));
+    const phases = window.TL_PHASES.filter((p) => rows.some((r) => r.phase === p));
+    const W = el.clientWidth || 600, rowH = 30, top = 8, axisH = 22;
+    el.replaceChildren();
+    const svg = d3.select(el).append('svg').attr('width', '100%').attr('role', 'img').attr('aria-label', 'Red commands on Linux servers by phase over time');
+    const meas = svg.append('g'); const lw = d3.max(phases, (p) => meas.append('text').text(p).node().getComputedTextLength()) || 120; meas.remove();
+    const left = Math.min(Math.ceil(lw) + 12, W * 0.4), H = top + phases.length * rowH + axisH;
+    svg.attr('viewBox', `0 0 ${W} ${H}`);
+    let dom;
+    if (a.status === 'ok' && a.data.length) { const ts = a.data.map((r) => parse(r.bin_start)); dom = [d3.min(ts), new Date(+d3.max(ts) + 300000)]; }
+    else dom = d3.extent(rows, (r) => r.t);
+    const x = d3.scaleUtc().domain(dom).range([left, W - 12]);
+    const y = d3.scaleBand().domain(phases).range([top, top + phases.length * rowH]);
+    const r = d3.scaleSqrt().domain([1, d3.max(rows, (q) => q.hosts) || 1]).range([3, 11]);
+    const tip = window.tlTip(el);
+    phases.forEach((p) => {
+      const cy = y(p) + rowH / 2;
+      svg.append('text').attr('class', 'tl-row-label').attr('x', 0).attr('y', cy + 4).text(p);
+      svg.append('line').attr('x1', left).attr('x2', W - 12).attr('y1', cy).attr('y2', cy).style('stroke', 'var(--cds-chart-grid)');
+    });
+    const jitter = (q) => ((q.command.length * 7) % 9 - 4);
+    svg.selectAll('circle').data(rows.sort((p, q) => q.hosts - p.hosts)).join('circle')
+      .attr('cx', (q) => x(q.t)).attr('cy', (q) => y(q.phase) + rowH / 2 + jitter(q)).attr('r', (q) => r(q.hosts))
+      .style('fill', (q) => window.tlPhaseColor(q.phase)).style('fill-opacity', (q) => (window.tlInSel(+q.t, null) ? 0.75 : 0.12))
+      .style('stroke', 'var(--color-bg)').style('stroke-width', 1)
+      .on('pointermove', (ev, q) => tip.show(ev, [`${q.first_utc} UTC · ${q.phase}`, q.command.length > 90 ? q.command.slice(0, 90) + '…' : q.command, `${fmtN(q.hosts)} servers, run ${fmtN(q.times)} times`]))
+      .on('pointerleave', () => tip.hide());
+    window.tlAxis(svg, x, top + phases.length * rowH + 2, W);
+  });
+  dash.draw('linuxRows', (tb) => {
+    const c = dash.data('linux_cmds');
+    if (c.status !== 'ok') { tb.replaceChildren(); return; }
+    tb.replaceChildren(...c.data.map((r) => {
+      const tr = document.createElement('tr'); tr.dataset.key = encodeURIComponent(r.command);
+      tr.hidden = !window.tlInSel(+parse(r.first_at), null);
+      [[r.first_utc, ''], [r.phase, ''], [r.command, 'tl-mono'], [fmtN(+r.hosts), 'num'], [fmtN(+r.times), 'num']]
+        .forEach(([v, cls]) => { const td = document.createElement('td'); td.textContent = v; if (cls) td.className = cls; tr.appendChild(td); });
+      return tr;
+    }));
+  });
+  dash.draw('gwRows', (tb) => {
+    const c = dash.data('fw_ssh');
+    if (c.status !== 'ok') { tb.replaceChildren(); return; }
+    tb.replaceChildren(...c.data.map((r) => {
+      const tr = document.createElement('tr'); tr.dataset.key = encodeURIComponent(String(r.team));
+      [[String(r.team), ''], [r.gateway, 'tl-mono'], [r.first_utc, ''], [fmtN(+r.attempts), 'num'], [fmtN(+r.succeeded), 'num']]
+        .forEach(([v, cls]) => { const td = document.createElement('td'); td.textContent = v; if (cls) td.className = cls; tr.appendChild(td); });
+      return tr;
+    }));
+  });
+  dash.draw('fwGrid', (el) => {
+    const f = dash.data('firewall');
+    if (f.status !== 'ok' || !f.data.length) { window.tlFail(el, f.status); return; }
+    el.classList.remove('dash-skeleton');
+    const rows = f.data.map((r) => ({t: +parse(r.bin_start), team: +r.team, actor: r.actor, est: +r.established, blk: +r.blocked}));
+    const teams = Array.from(new Set(rows.map((r) => r.team))).sort((p, q) => p - q);
+    const key = (r) => `${r.team}|${r.t}`;
+    const red = new Map(), sco = new Map();
+    rows.forEach((r) => { const m = r.actor === 'attacker' ? red : sco; const o = m.get(key(r)) || {est: 0, blk: 0}; o.est += r.est; o.blk += r.blk; m.set(key(r), o); });
+    const allT = d3.extent(rows, (r) => r.t);
+    const W = el.clientWidth || 600, left = 64, rowH = 14, gap = 2, axisH = 22;
+    const H = teams.length * (rowH + gap) + axisH;
+    const x = d3.scaleUtc().domain([new Date(allT[0]), new Date(allT[1] + 300000)]).range([left, W - 6]);
+    const cw = Math.max(1, (W - 6 - left) / ((allT[1] - allT[0]) / 300000 + 1));
+    const max = d3.max(Array.from(red.values()), (o) => o.est) || 1;
+    el.replaceChildren();
+    const svg = d3.select(el).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', 'Red completed connections per team over time');
+    const tip = window.tlTip(el); const S = window.TL;
+    teams.forEach((tm, i) => {
+      const y0 = i * (rowH + gap);
+      const g = svg.append('g').attr('class', 'tl-hit').attr('transform', `translate(0,${y0})`).on('click', () => { S.team = S.team === tm ? null : tm; window.tlRedraw(); });
+      g.append('rect').attr('x', left).attr('y', 0).attr('width', W - 6 - left).attr('height', rowH).style('fill', 'var(--cds-chart-grid)').style('opacity', 0.3);
+      g.append('text').attr('class', S.team === tm ? 'tl-picked' : 'tl-row-label').attr('x', 0).attr('y', rowH - 3).text(`Team ${tm}`);
+      const cells = Array.from(red).filter(([k, o]) => +k.split('|')[0] === tm && o.est > 0).map(([k, o]) => ({t: +k.split('|')[1], ...o}));
+      g.selectAll('rect.c').data(cells).join('rect').attr('class', 'c')
+        .attr('x', (c) => x(new Date(c.t))).attr('y', 0).attr('width', cw + 0.4).attr('height', rowH)
+        .style('fill', 'var(--cds-chart-status-critical)')
+        .style('opacity', (c) => ((S.team == null || S.team === tm) && window.tlInSel(c.t, null) ? 1 : 0.25) * (0.15 + 0.85 * Math.sqrt(c.est / max)))
+        .on('pointermove', (ev, c) => {
+          const sc = sco.get(`${tm}|${c.t}`) || {est: 0, blk: 0};
+          tip.show(ev, [`Team ${tm} · ${hhmm(new Date(c.t))} UTC`, `Red: ${fmtN(c.est)} completed, ${fmtN(c.blk)} not completed`, `Scoring engine: ${fmtN(sc.est)} completed, ${fmtN(sc.blk)} not completed`]);
+        })
+        .on('pointerleave', () => tip.hide());
+    });
+    window.tlAxis(svg, x, teams.length * (rowH + gap) + 2, W);
+  });
+</script>

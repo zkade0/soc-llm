@@ -1,0 +1,14 @@
+217 chunks to analyze: quals 39, invitationals2 28, invitationals3 34, invitationals4 47, invitationals5 32, invitationals6 37
+
+== W1: hour-batch analyst vs per-host teacher on the same seed-200 plants ==
+  quals            plants  46: recall 67% (per-host teacher 91%) | other hosts flagged 25.4%, of those the rules don't alarm on 19.5% | truncated chunks 2
+  invitationals2   plants  44: recall 82% (per-host teacher 86%) | other hosts flagged 12.4%, of those the rules don't alarm on 9.6% | truncated chunks 4
+  invitationals3   plants  50: recall 82% (per-host teacher 74%) | other hosts flagged 17.8%, of those the rules don't alarm on 15.5% | truncated chunks 0
+  invitationals4   plants  45: recall 71% (per-host teacher 84%) | other hosts flagged 19.0%, of those the rules don't alarm on 16.1% | truncated chunks 5
+  invitationals5   plants  50: recall 68% (per-host teacher 66%) | other hosts flagged 11.9%, of those the rules don't alarm on 11.0% | truncated chunks 0
+  invitationals6   plants  48: recall 71% (per-host teacher 83%) | other hosts flagged 22.1%, of those the rules don't alarm on 15.2% | truncated chunks 2
+
+  pooled recall, hour-batch analyst:       73% [66%-80%]
+  pooled recall, per-host teacher (same):  81% [72%-88%]
+  other hosts flagged (all):               19% [15%-22%]
+  other hosts flagged (rules don't alarm): 15% [12%-17%]   <- vs 37 % for the per-host teacher (R1, ordinary hosts)

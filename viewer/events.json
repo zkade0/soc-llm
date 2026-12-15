@@ -1,0 +1,14 @@
+[
+ {
+  "id": "invitationals5",
+  "name": "WRCCDC 2026 Invitational 5",
+  "date": "2025-12-20",
+  "file": "data/invitationals5.json"
+ },
+ {
+  "id": "invitationals5-v6",
+  "name": "WRCCDC 2026 Invitational 5 (v6, with incident review)",
+  "date": "2025-12-20",
+  "file": "data/invitationals5-v6.json"
+ }
+]

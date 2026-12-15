@@ -1,0 +1,74 @@
+== 1. event types, old (presentation, Zeek only) vs new (same code + Suricata) ==
+  HTTP               1,105,055   1,416,694  (+311,639)
+  WEIRD                601,229     155,493  (-445,736)
+  CONN                 172,960     172,959  (-1)
+  DNS                  122,665     122,665
+  PROTO-MISMATCH        75,380      75,377  (-3)
+  ALERT                      0     142,813  <- Suricata
+  H2                         0     133,889  <- Suricata
+  SSH                   63,699      63,699
+  SSL                   59,438      59,438
+  NTLM                  20,007      20,007
+  SMTP                  15,704      15,704
+  DCE_RPC               12,773      12,773
+  FILE                   9,780       9,780
+  NOTICE                 4,365       4,365
+  SMB                        0         345  <- Suricata
+  RDP                       91          91
+  KERBEROS                  48          48
+  LDAP_SEARCH                7           7
+  total              2,263,201   2,406,147
+
+== 2. what Suricata adds: 142,813 ALERT events ==
+    58,066  Potentially Bad Traffic
+    45,054  Device Retrieving External IP Address Detected
+    15,502  Generic Protocol Command Decode
+    10,597  Misc activity
+     6,298  Attempted Information Leak  [attack]
+     5,029  Information Leak  [attack]
+       914  Not Suspicious Traffic
+       480  Attempted Administrator Privilege Gain  [attack]
+       310  access to a potentially vulnerable web application
+       239  Detection of a Network Scan  [attack]
+       232  Web Application Attack  [attack]
+        75  Potential Corporate Privacy Violation
+  attack-category alerts by source role: team 6,675, unlisted 4,154, red 1,345, c2 110
+  other-category alerts by source role: team 116,942, unlisted 8,129, c2 2,823, red 2,635
+  top attack-category signatures:
+     4,050  ET SCAN Potential SSH Scan  (Attempted Information Leak)
+     2,527  ET ATTACK_RESPONSE Possible /etc/passwd via HTTP (linux style)  (Information Leak)
+     2,501  ET ATTACK_RESPONSE passwd file Outbound from WEB SERVER Linux  (Information Leak)
+     1,085  GPL WEB_SERVER 403 Forbidden  (Attempted Information Leak)
+       523  ET SCAN Non-Allowed Host Tried to Connect to MySQL Server  (Attempted Information Leak)
+       375  ET SCAN Potential VNC Scan 5800-5820  (Attempted Information Leak)
+       264  ET HUNTING Suspicious Chmod Usage in URI (Inbound)  (Attempted Administrator Privilege Gain)
+       181  ET WEB_SERVER Fake Googlebot UA 2 Inbound  (Detection of a Network Scan)
+       150  ET WEB_SERVER Possible SQL Injection DELETE FROM in HTTP Request Body  (Attempted Administrator Privilege Gain)
+       132  ET WEB_SERVER PHP Possible php Remote File Inclusion Attempt  (Web Application Attack)
+
+== 3. scoring-engine rule on hand-labelled host-sweep rows (corrected labels) ==
+  rule: >= 10 teams, service ports only, >= 50% established, and NO red evidence -> benign scoring engine
+  40 labelled host-sweep rows (0 malicious)
+  red evidence                       benign calls  precision  mal. caught  accuracy
+  Zeek only (today)                            40       100%          0/0      100%
+  + any Suricata alert                          0       nan%          0/0        0%
+  + attack-category alerts only                 1       100%          0/0        2%
+
+== 4. Suricata alone as a triage score, 199 hand labels (R5 deferred baseline) ==
+  score of a signature = strongest alert raised BY any of its source hosts that day (severity 1 -> 1.0,
+  2 -> 0.67, 3 -> 0.33, none -> 0); 'attack' = attack-category alerts only
+                                sample AUC              whole-day AUC            flagged  DeLong vs 4B (sample)
+  4B (cold)                     0.758 [0.672-0.836]     0.973 [0.939-0.991]          199  
+  Suricata, any alerts          0.759 [0.664-0.843]     0.923 [0.883-0.951]          189  +0.001, p=0.984
+  Suricata, attack alerts       0.767 [0.681-0.846]     0.919 [0.874-0.950]          105  +0.009, p=0.824
+  max(4B, Suricata attack)      0.772 [0.683-0.849]     0.917 [0.870-0.950]          199  +0.013, p=0.726
+
+== 5. the 4B's p_context with Suricata signatures added (S1: no net AUC regression) ==
+  244 Suricata signatures; 4B verdicts for 244
+  4B >= 0.9 on 78 of them; >= 0.5 on 135
+  check: recomputed p_context matches the stored value on 199/199 labelled signatures
+                                    sample AUC              whole-day AUC           
+  4B p_malicious (unchanged)        0.758 [0.672-0.836]     0.973 [0.939-0.991]     
+  4B p_context, Zeek only           0.768 [0.681-0.844]     0.976 [0.941-0.993]     
+  4B p_context, + Suricata          0.772 [0.689-0.848]     0.976 [0.940-0.993]     
+  p_context + Suricata vs Zeek only: +0.004 AUC, DeLong p=0.62; 29 of 199 labelled scores changed

@@ -1,0 +1,499 @@
+{"signature": "[\"HTTP\", \"GET\", \"/scene\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/manager\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/catalog\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/ISECommon\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/saludybelleza\", \"feroxbuster/2.13.1\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (Windows NT; Windows NT 10.0\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/usr\", \"feroxbuster/2.13.1\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/newspics\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/know\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/miramar\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/Infobridge\", \"feroxbuster/2.13.1\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/enciclopedia\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/Counters\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/expeditions\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"SSL\", \"hscollectedforms.net\", 443, null, null, false]", "p": 0.03}
+{"signature": "[\"HTTP\", \"GET\", \"/fuploadcss\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/SlideShows\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"DNS\", \"akagtm.org\", \"AAAA\"]", "p": 0.88}
+{"signature": "[\"HTTP\", \"POST\", \"/sso/login\", \"curl/8.14.1\", \"email=rNdN@star-bars.local&pw=T\"]", "p": 0.94}
+{"signature": "[\"HTTP\", \"GET\", \"/jonathan\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"KERBEROS\", \"AP\", 49667]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/avisos\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/assets/img/logo.svg\", \"Mozilla/5.0 (X11; Linux x86_64; rv:140.0\"]", "p": 0.08}
+{"signature": "[\"DNS\", \"temu.com\", \"A\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/Australia\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"DNS\", \"nhl.com\", \"AAAA\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/gaestebuch\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/gosite\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/webmail/plugins/enigma/enigma.min.js\", \"Mozilla/5.0 (Windows NT 10.0; Win64; x64\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/compaq\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/userpoints\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/scrollers\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"PROTO-MISMATCH\", \"GSSAPI\", \"10.100.129.105:49667\"]", "p": 0.2}
+{"signature": "[\"HTTP\", \"GET\", \"/SPECIAL\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/timetable\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/city-guide\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/OCR\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/websites\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/webmail/program/js/publickey.min.js\", \"Mozilla/5.0 (Windows NT 10.0; Win64; x64\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/85\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/javas\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/castellaro\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/ado\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/web-dev\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"NTLM\", \"yoda\", 445]", "p": 0.92}
+{"signature": "[\"HTTP\", \"GET\", \"/SName\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (X11; U; Linux i686; en-US; \"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/reactivate\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"RDP\", \"Tat10ine\", 3389]", "p": 0.84}
+{"signature": "[\"HTTP\", \"GET\", \"/student-life\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/korzina\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/savannah\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"DNS\", \"cicku.me\", \"A\"]", "p": 0.03}
+{"signature": "[\"HTTP\", \"GET\", \"/forgotpassword\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/propfinder\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/coneco\", \"feroxbuster/2.13.1\"]", "p": 0.95}
+{"signature": "[\"HTTP\", \"GET\", \"/cables\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/sklad\", \"feroxbuster/2.13.1\"]", "p": 0.95}
+{"signature": "[\"HTTP\", \"GET\", \"/cloaking\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/prism\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"CONN\", \"normal\", [\"3389/tcp\", \"5985/tcp\", \"5986/tcp\"]]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/menufiles\", \"feroxbuster/2.13.1\"]", "p": 0.93}
+{"signature": "[\"HTTP\", \"GET\", \"4/os/Packages/k/kernel-core-5.14.0-611.24.1.el9_7.x86_64.rpm\", \"libdnf (Rocky Linux 9.6; generic; Linux.\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/1283\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/rk\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"NTLM\", \"administrator\", 135]", "p": 0.9}
+{"signature": "[\"HTTP\", \"GET\", \"/LogError\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"WEIRD\", \"empty_http_request\"]", "p": 0.6}
+{"signature": "[\"SSL\", \"nelreports.net\", 443, null, null, false]", "p": 0.85}
+{"signature": "[\"DNS\", \"edu\", \"A\"]", "p": 0.08}
+{"signature": "[\"HTTP\", \"GET\", \"/v7\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/AName\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/posting\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/_Catalog\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/ktai\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/email_marketing\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"DCE_RPC\", \"srvsvc\", 445]", "p": 0.92}
+{"signature": "[\"HTTP\", \"GET\", \"/gos\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/year\", \"feroxbuster/2.13.1\"]", "p": 0.95}
+{"signature": "[\"HTTP\", \"GET\", \"/Jim\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/codesearch\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/cda\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/homelife\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/755\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/taurus-horoscope\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/bkoff\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/page_\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/icons_middle\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/metlife\", \"feroxbuster/2.13.1\"]", "p": 0.95}
+{"signature": "[\"HTTP\", \"GET\", \"/SEOtools\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/annex\", \"feroxbuster/2.13.1\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/testwww\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/pulse\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/style_images\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/haeuser\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"026/01/44628999_adf1834f8d3f13e2cf79eadc8787115b9c017f62.cab\", \"Windows-Update-Agent/10.0.10011.16384 Cl\"]", "p": 0.02}
+{"signature": "[\"CONN\", \"port-scan\", \"10.100.106.201\"]", "p": 0.201}
+{"signature": "[\"HTTP\", \"GET\", \"/APP\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/Context\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/webservice\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/dwnlds\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/pass\", \"feroxbuster/2.13.1\"]", "p": 0.95}
+{"signature": "[\"HTTP\", \"GET\", \"/unknown\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/liceupdfs_liceu\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"POST\", \"/sso/login\", \"curl/8.14.1\", \"email=smalone@star-bars.local&pw=kMzaQ!p\"]", "p": 0.95}
+{"signature": "[\"HTTP\", \"GET\", \"/diecast\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/spoff\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"DNS\", \"ultradns.com\", \"AAAA\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/dml\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/par\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/PSA\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/comics\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/kleinanzeigen\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/incentives\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/glossary2\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/vacature\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/0\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/site-settings\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/star-bars/starbars-mail/src/branch/main/README.md\", \"Mozilla/5.0 (Windows NT 10.0; Win64; x64\"]", "p": 0.86}
+{"signature": "[\"HTTP\", \"GET\", \"/ASPincludes\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"SSH\", \"SSH-2.0-OpenSSH_10.0\", null]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/philadelphia\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"WEIRD\", \"QUIC_spurious_short_header_packet_threshold_crossed\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/jeff\", \"feroxbuster/2.13.1\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/srv\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/farms\", \"feroxbuster/2.13.1\"]", "p": 0.95}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"MOT-L7v/08.B7.5DR MIB/2.2.1 Profile/MIDP\"]", "p": 0.08}
+{"signature": "[\"HTTP\", \"GET\", \"/898\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/getid\", \"feroxbuster/2.13.1\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/pop_ups\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/shop-bin\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/tarpit\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/eprice\", \"feroxbuster/2.13.1\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/db_conn\", \"feroxbuster/2.13.1\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/star-bars/starbars-mail.git/info/refs\", \"git/2.47.3\"]", "p": 0.08}
+{"signature": "[\"HTTP\", \"GET\", \"/_Img\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/1178\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/habitat\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/yms\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"NOTICE\", \"Traceroute::Detected\"]", "p": 0.25}
+{"signature": "[\"HTTP\", \"GET\", \"/json\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/Oldsite\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/attwireless\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"PROTO-MISMATCH\", \"RDPEUDP\", \"10.100.145.11:3389\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/thestore\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/banners2\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/zine\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/snippetmaster\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/ExternalPages\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/hilary\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/chelyabinsk\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"DNS\", \"googletagservices.com\", \"A\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/university\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"WMm7iQQUaDfg67Y7+F8Rhvv+YXsIiGX0TkICEAddqnoihP0XyzPdLdLX14s=\", \"Microsoft-CryptoAPI/10.0\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/WFS\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"SSL\", \"hs-analytics.net\", 443, null, null, false]", "p": 0.03}
+{"signature": "[\"HTTP\", \"GET\", \"/musings\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"DNS\", \"newegg.com\", \"A\"]", "p": 0.03}
+{"signature": "[\"KERBEROS\", \"TGS\", 88]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/pennsylvania\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/accm\", \"feroxbuster/2.13.1\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/faqs\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/risorse\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/mysqldumper\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/lts\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/debian/pool/main/l/less/less_590-2.1~deb12u2_amd64.deb\", \"Debian APT-HTTP/1.3 (2.6.1)\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/AdminGetAd\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/wp-postviews\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/wp1\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"NTLM\", \"palpatine\", 445]", "p": 0.92}
+{"signature": "[\"HTTP\", \"GET\", \"/Category\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/Email_Blast\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/ARPServlet\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/wood\", \"feroxbuster/2.13.1\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/Jokes\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/dev1\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"SSL\", \"duckduckgo.com\", 443, null, null, false]", "p": 0.08}
+{"signature": "[\"HTTP\", \"GET\", \"/IP\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/gba\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/ktml2\", \"feroxbuster/2.13.1\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/modelli\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.100.130.9\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/gnu\", \"feroxbuster/2.13.1\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/ranking\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"CONN\", \"normal\", [\"0/icmp\", \"134/icmp\", \"547/udp\"]]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/nassau\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/sec_id\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/mytools\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"SMTP\", \"None\", 25]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/MemberRides\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/portal_emerson\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/ptshowguide\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/interests\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/minopontedeume\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/CampaignStat\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/tula\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"CONN\", \"normal\", [\"445/tcp\", \"53/udp\", \"80/tcp\"]]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/548\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"DNS\", \"ntp.org\", null]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/lang-br\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/dictionnaires\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"026/01/44629008_53ad4d44ac6c8e0ec348d7fccd8754635322c6f0.cab\", \"Windows-Update-Agent/10.0.10011.16384 Cl\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (iPhone; U; CPU like Mac OS \"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/wimpy\", \"feroxbuster/2.13.1\"]", "p": 0.95}
+{"signature": "[\"CONN\", \"normal\", [\"123/udp\", \"443/tcp\", \"80/tcp\"]]", "p": 0.5}
+{"signature": "[\"SSL\", \"facebook.net\", 443, null, null, false]", "p": 0.08}
+{"signature": "[\"DNS\", \"awsdns-04.com\", \"A\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/dialogcentral\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/anglais-francais\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"POST\", \"/webmail/\", \"Mozilla/5.0 (Windows NT 10.0; Win64; x64\", \"_mbox=INBOX&_folderlist=N&_quota=N&_list\"]", "p": 0.03}
+{"signature": "[\"HTTP\", \"GET\", \"/0-12\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/content_images\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/no_cache\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"DNS\", \"icann.org\", \"AAAA\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/complaints\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/4414\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/construccion\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/dictionaries\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"SSL\", \"sftcdn.net\", 443, null, null, false]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/regcat\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/payfororder\", \"feroxbuster/2.13.1\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/lien\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.100.112.11\"]", "p": 0.07}
+{"signature": "[\"HTTP\", \"GET\", \"/uppages\", \"feroxbuster/2.13.1\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/plesk-stat\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/keepalive\", \"feroxbuster/2.13.1\"]", "p": 0.95}
+{"signature": "[\"WEIRD\", \"window_recision\"]", "p": 0.4}
+{"signature": "[\"DNS\", \"self.com\", \"AAAA\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/bateau\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/sem2\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/TESTING\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/dbtest\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/sanluis\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/registrar\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/rp/5G-y4HuXxEruhZl-TRrO7_-OVOg.gz.js\", \"Mozilla/5.0 (Windows NT 10.0; WOW64; Tri\"]", "p": 0.01}
+{"signature": "[\"HTTP\", \"GET\", \"/newpussy\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/izle\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/det\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/feeder\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/_Address\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/myscripts\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/updates\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/customer_images\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/documentacion\", \"feroxbuster/2.13.1\"]", "p": 0.96}
+{"signature": "[\"FTP\", \"hutt\", 21]", "p": 0.5}
+{"signature": "[\"KERBEROS\", \"AS\", 88]", "p": 0.15}
+{"signature": "[\"HTTP\", \"GET\", \"/commento\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/BD\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/file_download\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/chewie\", \"Mozilla/5.0 (Windows NT 10.0; Win64; x64\"]", "p": 0.1}
+{"signature": "[\"HTTP\", \"GET\", \"/jeffrey\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"POST\", \"/sso/login\", \"curl/8.14.1\", \"email=jango@star-bars.local&pw=Cavalry.d\"]", "p": 0.9}
+{"signature": "[\"DNS\", \"akamaistream.net\", \"A\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/new_step_2\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/yonetici\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/hot_ai-church\", \"feroxbuster/2.13.1\"]", "p": 0.95}
+{"signature": "[\"HTTP\", \"GET\", \"/k1\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/helicopter\", \"feroxbuster/2.13.1\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/tiscali\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"DNS\", \"jsdelivr.net\", \"A\"]", "p": 0.03}
+{"signature": "[\"HTTP\", \"GET\", \"/pgdcode\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"FILE\", \"application/vnd.ms-cab-compressed\", \"HTTP\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Vodafone/1.0/V802SE/SEJ001 Browser/SEMC-\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/Reservations\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"POST\", \"/api/default/_search_stream\", \"Mozilla/5.0 (Macintosh; Intel Mac OS X 1\", \"{\\\"query\\\":{\\\"sql\\\":\\\"select * from \\\\\\\"pfsense\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/distribuidores\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/US-FEDERAL-cODE\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/phpmail\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/hj\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/Advertising\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"FTP\", \"smalone\", 21]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/_language\", \"feroxbuster/2.13.1\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/realestate\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/hpltc\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/sendit\", \"feroxbuster/2.13.1\"]", "p": 0.95}
+{"signature": "[\"FILE\", \"application/x-gzip\", \"HTTP\"]", "p": 0.68}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"SonyEricssonK310iv/R4DA Browser/NetFront\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/ava\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/coke\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/allconnect\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/Processor\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/mvc\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/UploadPic\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"CONN\", \"normal\", [\"547/udp\"]]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/auction\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/yonet\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/outsource\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"FILE\", \"application/x-xz\", \"HTTP\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/jobboerse\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/bnb\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/SaleFreight\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/apps1\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/1489\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/IPDetector\", \"feroxbuster/2.13.1\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/showbanner\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/bjp\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/Sitecore\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/zencart\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/dealeronly\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/terms-conditions\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"CONN\", \"port-scan\", \"10.100.137.201\"]", "p": 0.5}
+{"signature": "[\"DNS\", \"msauth.net\", \"HTTPS\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"026/01/44629498_468898d884ff3484786856e3197ddca21bf44296.cab\", \"Windows-Update-Agent/10.0.10011.16384 Cl\"]", "p": 0.01}
+{"signature": "[\"HTTP\", \"GET\", \"/portugues-ingles\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/bannerads\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"SSL\", \"quay.io\", 443, null, null, false]", "p": 0.04}
+{"signature": "[\"HTTP\", \"GET\", \"/old-website\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/com_poll\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"DNS\", \"awsdns-15.com\", \"A\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/aduploads_in\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/journalist\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/geometry\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/assets/css/theme-auto.css\", \"Mozilla/5.0 (X11; Linux x86_64; rv:144.0\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/mapquest\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/itineraries\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/backadmin\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/customavatars\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/icons/blank.gif\", \"Mozilla/5.0 (Windows NT 10.0; Win64; x64\"]", "p": 0.03}
+{"signature": "[\"HTTP\", \"POST\", \"/sso/login\", \"curl/8.14.1\", \"email=strooperN@star-bars.local&pw=KWvku\"]", "p": 0.86}
+{"signature": "[\"HTTP\", \"GET\", \"/keskustelu\", \"feroxbuster/2.13.1\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/codes\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/cobrandoct\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/textos\", \"feroxbuster/2.13.1\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/eBay\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/Workshop\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"CONN\", \"port-scan\", \"10.234.234.234\"]", "p": 0.96}
+{"signature": "[\"DNS\", \"udel.edu\", \"AAAA\"]", "p": 0.08}
+{"signature": "[\"HTTP\", \"GET\", \"/prs\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"DNS\", \"facebook.com\", \"HTTPS\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/pnr\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/config\", \"Mozilla/5.0 (Macintosh; Intel Mac OS X 1\"]", "p": 0.8}
+{"signature": "[\"HTTP\", \"GET\", \"/isis\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/506\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"NOTICE\", \"SSH::Password_Guessing\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/websvc\", \"feroxbuster/2.13.1\"]", "p": 0.96}
+{"signature": "[\"SSL\", \"inmobi.com\", 443, null, null, false]", "p": 0.1}
+{"signature": "[\"HTTP\", \"GET\", \"/batterie\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"DCE_RPC\", \"IActivation\", 135]", "p": 0.9}
+{"signature": "[\"HTTP\", \"GET\", \"/agreement\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"DNS\", \"smaato.net\", \"A\"]", "p": 0.2}
+{"signature": "[\"HTTP\", \"POST\", \"/sso/login\", \"curl/8.14.1\", \"email=woody@star-bars.local&pw=JN!NS@LQ\"]", "p": 0.78}
+{"signature": "[\"HTTP\", \"GET\", \"/pressrelease\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"DCE_RPC\", \"drsuapi\", 49668]", "p": 0.95}
+{"signature": "[\"HTTP\", \"GET\", \"/__old\", \"feroxbuster/2.13.1\"]", "p": 0.95}
+{"signature": "[\"HTTP\", \"GET\", \"/viaje\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/api/settings/public\", \"Mozilla/5.0 (Macintosh; Intel Mac OS X 1\"]", "p": 0.1}
+{"signature": "[\"HTTP\", \"GET\", \"/denuncia-publica\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/ilove\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/acount\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/signals\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/QPolling\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/cache_tech\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.100.129.2\"]", "p": 0.5}
+{"signature": "[\"RDP\", \"administrator\", 3389]", "p": 0.9}
+{"signature": "[\"HTTP\", \"GET\", \"/p3p\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/pruna\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/litera\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/apache2-default\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/64\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/imgres\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/horror\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/canadatrigo\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/acad\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/tsbmailer\", \"feroxbuster/2.13.1\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/onboarding\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/stamps\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/privado\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/edit_\", \"feroxbuster/2.13.1\"]", "p": 0.95}
+{"signature": "[\"NOTICE\", \"SSL::Invalid_Server_Cert\"]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/css2\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/listings\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/cbn\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/tempdev\", \"feroxbuster/2.13.1\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/Scripts_old\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/wanttorent\", \"feroxbuster/2.13.1\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/playlist\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/productfinder\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/unterhaltung\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/proverka\", \"feroxbuster/2.13.1\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/home_images\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/moderator\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/relpage\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/19\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/wstat7\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/my_cache\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (Linux; Android 5.1.1; Coolp\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/passcgi\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/dropzone\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/index.html\", \"Mozilla/5.0 (compatible; Nmap Scripting \"]", "p": 0.95}
+{"signature": "[\"HTTP\", \"GET\", \"/camps\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/707\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/kate-middleton\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"RDP\", \"plantera\", 3389]", "p": 0.78}
+{"signature": "[\"HTTP\", \"GET\", \"/2005_privi\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/blue\", \"feroxbuster/2.13.1\"]", "p": 0.95}
+{"signature": "[\"HTTP\", \"GET\", \"/fr-CA\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"026/01/44628968_4882254ca8c5e6d23c1d0397eb7d074a2faa5808.cab\", \"Windows-Update-Agent/10.0.10011.16384 Cl\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/gsk\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"DNS\", \"fbcdn.net\", \"AAAA\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/iam\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/student_services\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"FTP\", \"palpatine\", 21]", "p": 0.86}
+{"signature": "[\"SSH\", \"SSH-2.0-paramiko_4.0.0\", null]", "p": 0.82}
+{"signature": "[\"HTTP\", \"GET\", \"/urls\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/Resumes\", \"feroxbuster/2.13.1\"]", "p": 0.95}
+{"signature": "[\"HTTP\", \"GET\", \"/unattend\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/email-manager\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/teetimes\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/interesnoe\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"PROTO-MISMATCH\", \"GSSAPI\", \"10.100.100.9:54228\"]", "p": 0.2}
+{"signature": "[\"HTTP\", \"POST\", \"/sso/login\", \"curl/8.14.1\", \"email=strooperN@star-bars.local&pw=sNJNY\"]", "p": 0.85}
+{"signature": "[\"HTTP\", \"GET\", \"/podcast\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/counter\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/whoweare\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/mvhs\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"SMTP\", \"localhost\", 25]", "p": 0.5}
+{"signature": "[\"HTTP\", \"GET\", \"/shopportal\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/idiomas\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"CONN\", \"host-sweep\", \"10.251.186.213\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/campanha\", \"feroxbuster/2.13.1\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/buildasong\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/_Resources\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"SSL\", \"s-microsoft.com\", 443, \"ok\", null, false]", "p": 0.02}
+{"signature": "[\"DNS\", \"pubmatic.com\", \"HTTPS\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/toledo\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/resize\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/timer\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/checkout_success\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/suggestcart\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/datum\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/taa\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/mata\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"SSH\", \"SSH-2.0-OpenSSH_10.0p2 Debian-7\", null]", "p": 0.15}
+{"signature": "[\"HTTP\", \"GET\", \"/rollovers\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"SSH\", \"SSH-2.0-OpenSSH_10.2p1 Debian-2\", true]", "p": 0.82}
+{"signature": "[\"HTTP\", \"GET\", \"/new-step-2\", \"feroxbuster/2.13.1\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/ModernCF2\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/prihlaseni\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (iPhone; CPU iPhone OS 13_1 \"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/vids\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/GetAd\", \"feroxbuster/2.13.1\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/WordPress\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/site56\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/mycookies\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/newmedia\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"NTLM\", \"c3po\", 445]", "p": 0.92}
+{"signature": "[\"DNS\", \"sloppyjoe.online\", \"AAAA\"]", "p": 0.95}
+{"signature": "[\"HTTP\", \"GET\", \"/palm\", \"feroxbuster/2.13.1\"]", "p": 0.93}
+{"signature": "[\"HTTP\", \"GET\", \"/Panel\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/fsm\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/mls_photos\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/e107_admin\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"HEAD\", \"estreamingservice/files/dee7eaef-9590-4350-b0f1-243d31335117\", \"Microsoft BITS/7.8\"]", "p": 0.01}
+{"signature": "[\"HTTP\", \"GET\", \"/out_click\", \"feroxbuster/2.13.1\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/tac\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/webmail/\", \"Mozilla/5.0 (X11; Linux x86_64; rv:147.0\"]", "p": 0.1}
+{"signature": "[\"HTTP\", \"GET\", \"/pa3\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/careers2\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/portal_install\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/1438\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"LDAP_SEARCH\", \"None\", 389]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/delegaciones\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/AEC\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/chongqing\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/monet\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/YUI\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/nhobe\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/ftpdir\", \"feroxbuster/2.13.1\"]", "p": 0.95}
+{"signature": "[\"HTTP\", \"GET\", \"/app_data\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/credit\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/e_news_show\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/Version\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (SymbianOS/9.2; U; Series60/\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/evps\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/custompage\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/rings\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/\", \"Mozilla/5.0 (Linux; Android 12; SM-G970U\"]", "p": 0.05}
+{"signature": "[\"HTTP\", \"GET\", \"/Archivos\", \"feroxbuster/2.13.1\"]", "p": 0.95}
+{"signature": "[\"HTTP\", \"GET\", \"/natalie\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"CONN\", \"normal\", [\"446/tcp\", \"53/udp\"]]", "p": 0.9}
+{"signature": "[\"HTTP\", \"GET\", \"/altdotcom\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/k3soft\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/firewall\", \"feroxbuster/2.13.1\"]", "p": 0.96}
+{"signature": "[\"HTTP\", \"GET\", \"/formdata\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/iq\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/shared_gfx\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/NewSite\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/innovate\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"DNS\", \"adobedtm.com\", \"HTTPS\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/corporate\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"DNS\", \"scarymommy.com\", \"AAAA\"]", "p": 0.02}
+{"signature": "[\"HTTP\", \"GET\", \"/LTC\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/Artwork\", \"feroxbuster/2.13.1\"]", "p": 0.98}
+{"signature": "[\"HTTP\", \"GET\", \"/144\", \"feroxbuster/2.13.1\"]", "p": 0.97}
+{"signature": "[\"HTTP\", \"GET\", \"/securearea\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/CMS_Admin\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/mobiili\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/Ford\", \"feroxbuster/2.13.1\"]", "p": 0.99}
+{"signature": "[\"HTTP\", \"GET\", \"/internal/saved_query/_count\", \"Mozilla/5.0 (X11; Linux x86_64; rv:146.0\"]", "p": 0.2}

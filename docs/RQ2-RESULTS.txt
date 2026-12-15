@@ -1,0 +1,40 @@
+== RQ2 on the inv5 hand labels: 199 signatures, 49 malicious; menu AB (debiased) primary ==
+   configs measured: 9 of 9
+
+  config   model                               cov  AUC AB [95% CI]       whole-day              D AUC     P     R    F1   FPR  s/sig peak GB short GB
+  w4-kvF   mlx-community/Qwen3.5-4B-4bit      1.00  0.761 [0.676-0.837]   0.974 [0.941-0.990]    0.754  0.36  0.71  0.48  0.41  0.337   14.09      nan
+  w4-kv8   mlx-community/Qwen3.5-4B-4bit      1.01  0.758 [0.671-0.836]   0.973 [0.939-0.990]    0.756  0.36  0.71  0.48  0.42  0.337   13.88      nan
+  w4-kv4   mlx-community/Qwen3.5-4B-4bit      1.00  0.753 [0.664-0.832]   0.974 [0.941-0.990]    0.758  0.38  0.69  0.49  0.37  0.337   13.79      nan
+  w8-kvF   mlx-community/Qwen3.5-4B-8bit      1.00  0.754 [0.661-0.828]   0.975 [0.944-0.990]    0.741  0.36  0.76  0.49  0.43  0.335   16.13      nan
+  w8-kv8   mlx-community/Qwen3.5-4B-8bit      1.00  0.753 [0.660-0.828]   0.975 [0.942-0.990]    0.740  0.37  0.76  0.50  0.41  0.335   15.98      nan
+  w8-kv4   mlx-community/Qwen3.5-4B-8bit      1.00  0.758 [0.666-0.830]   0.975 [0.947-0.991]    0.745  0.38  0.71  0.50  0.37  0.335   15.90      nan
+  w16-kvF  mlx-community/Qwen3.5-4B-bf16      1.00  0.754 [0.660-0.831]   0.975 [0.942-0.990]    0.740  0.34  0.78  0.47  0.49  0.291   20.07      nan
+  w16-kv8  mlx-community/Qwen3.5-4B-bf16      1.00  0.754 [0.659-0.829]   0.974 [0.942-0.990]    0.744  0.35  0.80  0.48  0.49  0.292   19.92      nan
+  w16-kv4  mlx-community/Qwen3.5-4B-bf16      1.00  0.754 [0.660-0.830]   0.975 [0.946-0.990]    0.738  0.37  0.80  0.50  0.45  0.292   19.84      nan
+
+  paired vs w4-kvF (AB): ΔAUC, 95 % paired bootstrap CI, DeLong p
+    w4-kv8    -0.003  [-0.010, +0.003]  p = 0.307
+    w4-kv4    -0.008  [-0.018, +0.002]  p = 0.122
+    w8-kvF    -0.007  [-0.029, +0.015]  p = 0.526
+    w8-kv8    -0.007  [-0.030, +0.016]  p = 0.523
+    w8-kv4    -0.003  [-0.026, +0.021]  p = 0.810
+    w16-kvF   -0.006  [-0.029, +0.016]  p = 0.562
+    w16-kv8   -0.007  [-0.028, +0.016]  p = 0.536
+    w16-kv4   -0.007  [-0.032, +0.018]  p = 0.568
+
+  PRIMARY (pre-registered; 'no meaningful loss' if the CI's lower bound > -0.03; Holm over the two):
+    P2 KV cache: w4-kv4 − w4-kvF = -0.008 [-0.018, +0.002], DeLong p = 0.122 (Holm 0.245) -> no meaningful loss
+    P1 weights: w16-kvF − w4-kvF = -0.006 [-0.029, +0.016], DeLong p = 0.562 (Holm 0.562) -> no meaningful loss
+
+  LONG ARM — needle in a window (menu D, one pass): AUC per size (n = 20 windows: 10 with a malicious needle)
+  (sizes are nominal; real tokens: 1k = ~2.2k, 4k = ~8.5k, 16k = ~33k, probes 32k = 66k and 65k = 135k)
+  config       1k AUC  s/win    4k AUC  s/win   16k AUC  s/win           32k probe           65k probe
+  w4-kvF        0.755    6.7     0.585   27.3       OOM                        OOM                 OOM
+  w4-kv8        0.745    6.7     0.620   28.4       OOM                        OOM                 OOM
+  w4-kv4        0.730    6.7     0.715   28.4       OOM                        OOM                 OOM
+  w8-kvF        0.860    6.6     0.695   27.2       OOM                        OOM                 OOM
+  w8-kv8        0.730    6.7     0.730   28.0       OOM                        OOM                 OOM
+  w8-kv4        0.735    6.7     0.600   28.1       OOM                        OOM                 OOM
+  w16-kvF       0.855    5.1     0.715   28.9       OOM                        OOM                 OOM
+  w16-kv8       0.870    5.2     0.735   29.0       OOM                        OOM                 OOM
+  w16-kv4       0.835    5.2     0.525   29.1       OOM                        OOM                 OOM

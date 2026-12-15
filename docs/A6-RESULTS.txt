@@ -1,0 +1,10 @@
+== A6 on inv5's 199 hand labels (49 malicious; non-HTTP 100) — Qwen3.5-4B one-token ==
+
+  arm                                     sample AUC            whole-day AUC          non-HTTP   HTTP
+  A  plain (production)                   0.754 [0.668-0.830]   0.974 [0.939-0.991]       0.483  0.871
+  FH A5 facts + direction + host type     0.787 [0.705-0.861]   0.979 [0.952-0.993]       0.618  0.882
+  FX FH + deep pcap facts                 0.817 [0.733-0.892]   0.975 [0.946-0.993]       0.718  0.880
+
+  PRIMARY  FX − FH: 0.817 − 0.787 = +0.030, DeLong p = 0.0921 -> not supported
+  FX − A: 0.817 − 0.754 = +0.063, p = 0.0788
+  non-HTTP FX − FH: 0.718 − 0.618, p = 0.0187

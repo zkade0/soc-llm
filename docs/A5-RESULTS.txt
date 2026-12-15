@@ -1,0 +1,26 @@
+== A5 on inv5's 199 hand labels (49 malicious; non-HTTP 100) — Qwen3.5-4B one-token ==
+
+  arm                               sample AUC            whole-day AUC          non-HTTP   HTTP
+  A  plain (production)             0.754 [0.668-0.830]   0.974 [0.939-0.991]       0.483  0.871
+  F  + verified facts               0.799 [0.719-0.869]   0.983 [0.961-0.995]       0.618  0.911
+  FC + facts + context paragraph    0.843 [0.764-0.911]   0.980 [0.952-0.995]       0.801  0.876
+  FD + facts + explicit direction   0.790 [0.707-0.861]   0.981 [0.957-0.994]       0.610  0.895
+  FH + facts + direction + host type0.787 [0.705-0.861]   0.979 [0.952-0.993]       0.618  0.882
+  cloud (no facts)                  0.868 [0.794-0.931]   0.985 [0.969-0.995]       0.810  0.914
+
+  PRIMARY  F − A: 0.799 − 0.754 = +0.046, DeLong p = 0.0984 -> not supported
+  FC − A: 0.843 − 0.754 = +0.089, p = 0.0105
+  FC − F: 0.843 − 0.799 = +0.044, p = 0.0717
+  FD − F: 0.790 − 0.799 = -0.010, p = 0.3489
+  FD − A: 0.790 − 0.754 = +0.036, p = 0.2091
+  FH − FD: 0.787 − 0.790 = -0.003, p = 0.7472
+  FH − A: 0.787 − 0.754 = +0.033, p = 0.2260
+  non-HTTP F − A: 0.618 − 0.483, p = 0.0023
+
+  secondary — agreement with the cloud's call (the cloud saw no facts), five events:
+    quals            n 498: A 0.988  F 0.985  FC 0.979  FD 0.981  FH 0.973
+    invitationals2   n 499: A 0.863  F 0.835  FC 0.777  FD 0.804  FH 0.774
+    invitationals3   n 500: A 0.793  F 0.951  FC 0.928  FD 0.941  FH 0.941
+    invitationals4   n 500: A 0.851  F 0.872  FC 0.771  FD 0.860  FH 0.787
+    invitationals6   n 499: A 0.986  F 0.985  FC 0.981  FD 0.985  FH 0.985
+    pooled F − A: 0.940 − 0.916 = +0.024, p = 0.0000
