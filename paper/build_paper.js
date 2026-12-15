@@ -218,7 +218,7 @@ const BODY = [
 ];
 
 const ACK = "The author thanks the project advisor, Glen Sagers, and the WRCCDC organizers for publishing the competition's packet captures.";
-const AVAIL = "The source code, pre-registrations and result files cited in this paper (e.g. `rq2.py`, `docs/RQ2-RESULTS.txt`) are in the author's project repository, which is **not yet public** at the time of writing; it is available from the author on request and is intended to be released later. The packet captures are public [16]; the Zeek logs, events and hand labels derived from them are kept with the repository and shared on the same terms.";
+const AVAIL = "The source code, pre-registrations, result files, hand labels and derived data cited in this paper (e.g. `rq2.py`, `docs/RQ2-RESULTS.txt`) are available in the project\u2019s public repository [32]. The packet captures are public [16]. The larger per-event working data (Zeek logs and events, about 16 GB) is available from the author on request.";
 const AI_USE = "**AI-use disclosure.** Anthropic\u2019s Claude was used as a coding and writing assistant: to write and debug analysis code and to draft and edit text, including this paper. The research questions, design and conclusions are the author\u2019s, and every reported number comes from code and data the author reviewed.";
 
 const REFS = [
@@ -253,6 +253,7 @@ const REFS = [
   "VirusTotal, “YARA: The pattern matching swiss knife,” github.com/VirusTotal/yara.",
   "C. Zheng, H. Zhou, F. Meng, J. Zhou, and M. Huang, “Large language models are not robust multiple choice selectors,” in Proc. Int. Conf. Learn. Represent. (ICLR), 2024 (arXiv:2309.03882).",
   "P. Wang et al., “Large language models are not fair evaluators,” in Proc. 62nd Annu. Meeting Assoc. Comput. Linguist. (ACL), vol. 1, 2024, pp. 9440–9450.",
+  "K. Zobel, “SOC-LLM: Code, pre-registrations, results and derived data,” GitHub repository, 2026. [Online]. Available: https://github.com/zkade0/soc-llm",
 ];
 
 // ---------- assemble ----------
